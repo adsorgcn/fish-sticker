@@ -102,8 +102,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262237119/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Шилов Денис Сергеевич, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/151940114"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28234788/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Corey Lange, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/18465800"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 4,
+     "shape": 3,
+     "stickerQuality": 4
+    },
+    "note": "Male fancy guppy form; spotted fan tail matches references."
    }
   },
   {
@@ -146,8 +173,28 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579652344/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Staphyleaceae, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/320584457"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 4,
+     "shape": 3,
+     "stickerQuality": 4
+    },
+    "note": "Blue stripe eye-to-adipose and red rear half correct; body slightly deep."
    }
   },
   {
@@ -190,8 +237,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726757288/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Scott A. Smith, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/396217392"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418725346/medium.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Lisa Biasillo, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/235445329"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 3,
+     "color": 3,
+     "shape": 4,
+     "stickerQuality": 4
+    },
+    "note": "Black-marble aquarium form; vertical barring and trailing ventrals correct."
    }
   },
   {
@@ -234,8 +308,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355856060/medium.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) John Van Veldhuizen, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/201575754"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318021472/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Adamthedeertracker, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/182402143"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 3,
+     "color": 4,
+     "shape": 4,
+     "stickerQuality": 3
+    },
+    "note": "Common torpedo form (v2; v1 rejected for fancy round body). Minor speckle artifacts on flank."
    }
   },
   {

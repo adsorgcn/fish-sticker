@@ -17,38 +17,46 @@
   {
    "id": "poecilia-reticulata",
    "scientificName": "Poecilia reticulata",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 530
   },
   {
    "id": "paracheirodon-innesi",
    "scientificName": "Paracheirodon innesi",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 459
   },
   {
    "id": "pterophyllum-scalare",
    "scientificName": "Pterophyllum scalare",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 781,
+   "height": 1000
   },
   {
    "id": "carassius-auratus",
    "scientificName": "Carassius auratus",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 426
   },
   {
    "id": "danio-rerio",

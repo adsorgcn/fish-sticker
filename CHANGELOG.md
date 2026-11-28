@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Batch 1 stickers (4) produced with iNaturalist CC-licensed reference photographs and reviewed against the rubric in `docs/how-the-stickers-are-made.md`: guppy, neon tetra, angelfish, goldfish — all `final`. Goldfish v1 was rejected (fancy round body) and regenerated as the common torpedo form. Reference sources and review scores are recorded per species in `data/species.json`.
+- Progress: 5 of 12 pilot stickers produced (1 `draft` + 4 `final`), 7 `pending`.
+
 ## v0.1.0 — 2026-11-28
 
 - Repository created (public, empty) by the project owner; scaffold committed by Muse.
