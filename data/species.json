@@ -699,15 +699,16 @@
     "iucn": null
    },
    "sticker": {
-    "file": null,
+    "file": "stickers/Perciformes/Acanthuridae/Paracanthurus_hepatus.webp",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 100,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": null,
-     "page": null,
-     "license": null
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/236660317",
+     "author": "(c) Mélina, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
    }
   },
@@ -769,15 +770,16 @@
     "iucn": null
    },
    "sticker": {
-    "file": null,
+    "file": "stickers/Perciformes/Pomacentridae/Chromis_viridis.webp",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 95,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": null,
-     "page": null,
-     "license": null
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/143799755",
+     "author": "(c) Ashley Parr, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
    }
   },
@@ -839,15 +841,16 @@
     "iucn": null
    },
    "sticker": {
-    "file": null,
+    "file": "stickers/Perciformes/Callionymidae/Synchiropus_splendidus.webp",
     "kind": "ai-illustration",
-    "reviewScore": null,
-    "meetsQualityBar": false,
+    "reviewScore": 100,
+    "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": null,
-     "page": null,
-     "license": null
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/137212844",
+     "author": "(c) François Libert, some rights reserved (CC BY-NC-SA)",
+     "license": "cc-by-nc-sa"
     }
    }
   }

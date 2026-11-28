@@ -14,9 +14,9 @@
 
 由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。数据里的每个物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
 
-> **试点版（v0.2.0）。** 数据里有 12 种，贴纸做了 9 张（8 张审核通过 `final`，1 张 `draft`）。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。结构、授权与管线已定型——年轻的只有覆盖量。
+> **试点版（v0.2.1）。** 数据里有 12 种，贴纸 12 张全做完（11 张审核通过 `final`，1 张 `draft`）。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。结构、授权与管线已定型——年轻的只有覆盖量。
 
-![6 个目的 9 张贴纸](previews/hero.webp)
+![6 个目的 12 张贴纸](previews/hero.webp)
 
 **AI 生成，且每个文件都写明了。** 每张贴纸文件都内嵌 XMP/IPTC 元数据，声明它是 AI 生成的插图而非照片（IPTC Digital Source Type `trainedAlgorithmicMedia`）、由 AI 审核者对照参考照片审核过、可能有误、授权方式，并附回链到本仓库。
 
@@ -74,9 +74,17 @@ const url = idx.cdn + s.file;  // 贴纸 URL
 
 <img src="previews/families/callichthyidae.webp" alt="美鲶科贴纸" width="100%">
 
-### 雀鲷科 · *Pomacentridae* — 1 种
+### 雀鲷科 · *Pomacentridae* — 2 种
 
 <img src="previews/families/pomacentridae.webp" alt="雀鲷科贴纸" width="100%">
+
+### 刺尾鱼科 · *Acanthuridae* — 1 种
+
+<img src="previews/families/acanthuridae.webp" alt="刺尾鱼科贴纸" width="100%">
+
+### 鼠䲗科 · *Callionymidae* — 1 种
+
+<img src="previews/families/callionymidae.webp" alt="鼠䲗科贴纸" width="100%">
 
 ### 每个目一张
 
@@ -121,13 +129,12 @@ const url = idx.cdn + s.file;  // 贴纸 URL
 ## 覆盖进度
 
 - 数据里有 **12 种**：淡水 8 种、海水 4 种；6 目 9 科。
-- 已做 **9 张贴纸**：8 张 `final`（审核通过），1 张 `draft`（斗鱼——在参考照片板流程建立之前生成的，标 draft，等配照片重做）。
-- 还剩 **3 种**：蓝吊、青魔、绿麒麟。
+- 已做 **12 张贴纸**：11 张 `final`（审核通过），1 张 `draft`（斗鱼——在参考照片板流程建立之前生成的，标 draft，等配照片重做）。试点集已完整。
 - 名称目前有 **3 个语种**；名称表的结构就是按鸟类库的长法预留的。
 
 ## 贴纸怎么做、质量如何
 
-每张贴纸以真实物种的参考照片板（iNaturalist 的 CC 授权观察照片）为依据生成，统一侧面标准姿势、绿幕，再抠图、加白边，然后由第二位 AI 审核者对照照片按五项打分：辨识度（必须满分）、花纹、颜色、体型、工艺。已完成的 8 张得分 90–100（满分 100），平均 96——审核者是 AI 不是鱼类学家，分数的含义是「查过」，不是「鉴定过」。至今 9 次生成里有 1 次被整张拒收（金鱼画错了体型）并重做。完整方法、实际提示词和经验教训见 [docs/how-the-stickers-are-made.zh-Hans.md](docs/how-the-stickers-are-made.zh-Hans.md)。
+每张贴纸以真实物种的参考照片板（iNaturalist 的 CC 授权观察照片）为依据生成，统一侧面标准姿势、绿幕，再抠图、加白边，然后由第二位 AI 审核者对照照片按五项打分：辨识度（必须满分）、花纹、颜色、体型、工艺。已完成的 11 张得分 90–100（满分 100），平均 96——审核者是 AI 不是鱼类学家，分数的含义是「查过」，不是「鉴定过」。至今 12 次生成里有 1 次被整张拒收（金鱼画错了体型）并重做。完整方法、实际提示词和经验教训见 [docs/how-the-stickers-are-made.zh-Hans.md](docs/how-the-stickers-are-made.zh-Hans.md)。
 
 ## 关于参考照片
 

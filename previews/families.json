@@ -45,9 +45,24 @@
  },
  "Pomacentridae": {
   "file": "previews/families/pomacentridae.webp",
+  "count": 2,
+  "species": [
+   "Amphiprion_ocellaris",
+   "Chromis_viridis"
+  ]
+ },
+ "Acanthuridae": {
+  "file": "previews/families/acanthuridae.webp",
   "count": 1,
   "species": [
-   "Amphiprion_ocellaris"
+   "Paracanthurus_hepatus"
+  ]
+ },
+ "Callionymidae": {
+  "file": "previews/families/callionymidae.webp",
+  "count": 1,
+  "species": [
+   "Synchiropus_splendidus"
   ]
  }
 }

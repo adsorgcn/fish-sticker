@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.1 — 2026-11-28
+
+- Pilot set complete: the last 3 stickers (blue tang, blue-green chromis, mandarinfish) produced with iNaturalist references and reviewed `final` (100 / 95 / 100). 12 of 12 pilot species now have stickers: 11 `final`, 1 `draft` (betta).
+- The green chromis is the first magenta-screen sticker: `scripts/make_sticker.py` now takes a key-color argument (`green|magenta`), as anticipated in the method doc.
+- Previews rebuilt for 12 stickers (hero, header, two new family plates: Acanthuridae, Callionymidae; Pomacentridae plate now 2 species).
+- README counts updated in English and Simplified Chinese; the other 10 language READMEs still carry the v0.2.0 counts and are refreshed in batches.
+
 ## v0.2.0 — 2026-11-28
 
 Restructured to mirror huashu-bird-sticker one-to-one (same layout, fish for birds), per the project owner's direction:

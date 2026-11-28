@@ -14,9 +14,9 @@
 
 By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Every species in the data has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
 
-> **Pilot release (v0.2.0).** 12 species are in the data; 9 stickers are made (8 reviewed `final`, 1 `draft`). The counts in this README are the real counts in [`data/`](data/) today and grow with every batch. The structure, licensing and pipeline are final — only the coverage is young.
+> **Pilot release (v0.2.1).** 12 species are in the data; all 12 stickers are made (11 reviewed `final`, 1 `draft`). The counts in this README are the real counts in [`data/`](data/) today and grow with every batch. The structure, licensing and pipeline are final — only the coverage is young.
 
-![9 stickers from 6 fish orders](previews/hero.webp)
+![12 stickers from 6 fish orders](previews/hero.webp)
 
 **AI-generated, and every file says so.** Each sticker file carries XMP/IPTC metadata stating that it is an AI-generated illustration, not a photograph (IPTC Digital Source Type `trainedAlgorithmicMedia`), that it was reviewed against reference photographs by an AI reviewer and may contain errors, the license, and a link back to this repository.
 
@@ -74,9 +74,17 @@ A new fish on your GitHub profile, blog or Notion page every day. Paste this lin
 
 <img src="previews/families/callichthyidae.webp" alt="Armored catfish stickers" width="100%">
 
-### Damselfishes · *Pomacentridae* — 1 species
+### Damselfishes · *Pomacentridae* — 2 species
 
 <img src="previews/families/pomacentridae.webp" alt="Damselfish stickers" width="100%">
+
+### Surgeonfishes · *Acanthuridae* — 1 species
+
+<img src="previews/families/acanthuridae.webp" alt="Surgeonfish stickers" width="100%">
+
+### Dragonets · *Callionymidae* — 1 species
+
+<img src="previews/families/callionymidae.webp" alt="Dragonet stickers" width="100%">
 
 ### One from each order
 
@@ -121,13 +129,12 @@ A record looks like this (names shortened):
 ## Coverage
 
 - **12 species** in the data: 8 freshwater, 4 marine; 6 orders, 9 families.
-- **9 stickers made**: 8 `final` (passed review), 1 `draft` (the betta — generated before the reference-board step existed, kept as draft until it is redone with photographs).
-- **3 species waiting**: blue tang, blue-green chromis, mandarinfish.
+- **12 stickers made**: 11 `final` (passed review), 1 `draft` (the betta — generated before the reference-board step existed, kept as draft until it is redone with photographs). The pilot set is complete.
 - Names in **3 languages** so far; the names table is built to grow exactly like the bird library's did.
 
 ## How the stickers were made, and how good they are
 
-Each sticker is generated from a board of reference photographs of the real species (CC-licensed iNaturalist observations), in a standard side-profile pose on a green screen, then keyed out, given its white outline, and scored by a second AI reviewer against the photographs on five points: identification (must be perfect), pattern, color, shape, and craft. The 8 finished stickers score 90–100 of 100, averaging 96 — and the reviewer is an AI, not an ichthyologist, so the scores mean "checked", not "certified". One generation in nine so far was rejected outright (a goldfish drawn as the wrong body form) and remade. The full method, the actual prompts, and what we learned are in [docs/how-the-stickers-are-made.md](docs/how-the-stickers-are-made.md).
+Each sticker is generated from a board of reference photographs of the real species (CC-licensed iNaturalist observations), in a standard side-profile pose on a green screen, then keyed out, given its white outline, and scored by a second AI reviewer against the photographs on five points: identification (must be perfect), pattern, color, shape, and craft. The 11 finished stickers score 90–100 of 100, averaging 96 — and the reviewer is an AI, not an ichthyologist, so the scores mean "checked", not "certified". One generation in twelve so far was rejected outright (a goldfish drawn as the wrong body form) and remade. The full method, the actual prompts, and what we learned are in [docs/how-the-stickers-are-made.md](docs/how-the-stickers-are-made.md).
 
 ## About the reference photos
 
