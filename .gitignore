@@ -1,0 +1,21 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Working files for sticker production (only final WebP files are committed)
+work/
+tmp/
+*.tmp
+
+# Raw generation output before cutout/review
+stickers-raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/

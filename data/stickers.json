@@ -1,0 +1,117 @@
+{
+ "version": "0.1.0",
+ "updated": "2026-11-28",
+ "count": 12,
+ "stickers": [
+  {
+   "id": "betta-splendens",
+   "scientificName": "Betta splendens",
+   "path": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+   "status": "draft",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 661
+  },
+  {
+   "id": "poecilia-reticulata",
+   "scientificName": "Poecilia reticulata",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "paracheirodon-innesi",
+   "scientificName": "Paracheirodon innesi",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "pterophyllum-scalare",
+   "scientificName": "Pterophyllum scalare",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "carassius-auratus",
+   "scientificName": "Carassius auratus",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "danio-rerio",
+   "scientificName": "Danio rerio",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "mikrogeophagus-ramirezi",
+   "scientificName": "Mikrogeophagus ramirezi",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "corydoras-aeneus",
+   "scientificName": "Corydoras aeneus",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "amphiprion-ocellaris",
+   "scientificName": "Amphiprion ocellaris",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "paracanthurus-hepatus",
+   "scientificName": "Paracanthurus hepatus",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "chromis-viridis",
+   "scientificName": "Chromis viridis",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  },
+  {
+   "id": "synchiropus-splendidus",
+   "scientificName": "Synchiropus splendidus",
+   "path": null,
+   "status": "pending",
+   "format": "webp",
+   "license": "CC BY 4.0",
+   "aiGenerated": true
+  }
+ ]
+}

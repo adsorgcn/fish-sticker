@@ -1,0 +1,550 @@
+{
+ "dataset": "fish-sticker species data",
+ "version": "0.1.0",
+ "updated": "2026-11-28",
+ "taxonomySource": "GBIF Backbone Taxonomy via GBIF species match API, accessed 2026-11-28; see docs/data-sources-and-licensing.md",
+ "license": "Data files in this repository are MIT licensed, except fields sourced from CC BY works, which remain CC BY 4.0 with attribution in NOTICE.md. Care fields are original editorial content of this project.",
+ "count": 12,
+ "species": [
+  {
+   "id": "betta-splendens",
+   "scientificName": "Betta splendens",
+   "authority": "Regan, 1910",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Osphronemidae",
+    "genus": "Betta"
+   },
+   "names": {
+    "en": "Siamese fighting fish",
+    "zh-Hans": "暹罗斗鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Thailand and Indochina; shallow rice paddies and slow waters",
+   "care": {
+    "maxSizeCm": 6,
+    "minTankLiters": 20,
+    "temperatureC": [
+     24,
+     28
+    ],
+    "ph": [
+     6.0,
+     7.5
+    ],
+    "temperament": "aggressive; males must be kept singly",
+    "diet": "carnivore",
+    "difficulty": "beginner",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2393998,
+    "worms": null
+   },
+   "sticker": {
+    "path": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+    "status": "draft"
+   },
+   "reference": null,
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 3,
+     "color": 4,
+     "shape": 3,
+     "stickerQuality": 4
+    },
+    "note": "Pilot pipeline proof; generated from written description without a photographic reference board, so reference is null and status stays draft pending photographic check."
+   }
+  },
+  {
+   "id": "poecilia-reticulata",
+   "scientificName": "Poecilia reticulata",
+   "authority": "Peters, 1859",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Cyprinodontiformes",
+    "family": "Poeciliidae",
+    "genus": "Poecilia"
+   },
+   "names": {
+    "en": "Guppy",
+    "zh-Hans": "孔雀鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Northeastern South America; streams and pools",
+   "care": {
+    "maxSizeCm": 5,
+    "minTankLiters": 20,
+    "temperatureC": [
+     22,
+     28
+    ],
+    "ph": [
+     6.8,
+     7.8
+    ],
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2350050,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "paracheirodon-innesi",
+   "scientificName": "Paracheirodon innesi",
+   "authority": "(Myers, 1936)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Characiformes",
+    "family": "Characidae",
+    "genus": "Paracheirodon"
+   },
+   "names": {
+    "en": "Neon tetra",
+    "zh-Hans": "霓虹灯鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Amazon basin (Peru, Brazil, Colombia); blackwater streams",
+   "care": {
+    "maxSizeCm": 3,
+    "minTankLiters": 40,
+    "temperatureC": [
+     21,
+     27
+    ],
+    "ph": [
+     5.5,
+     7.0
+    ],
+    "temperament": "peaceful; schooling",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": 10,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2353909,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "pterophyllum-scalare",
+   "scientificName": "Pterophyllum scalare",
+   "authority": "(Schultze, 1823)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Cichlidae",
+    "genus": "Pterophyllum"
+   },
+   "names": {
+    "en": "Angelfish",
+    "zh-Hans": "神仙鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Amazon basin; slow rivers with submerged roots",
+   "care": {
+    "maxSizeCm": 15,
+    "minTankLiters": 200,
+    "temperatureC": [
+     24,
+     28
+    ],
+    "ph": [
+     6.0,
+     7.5
+    ],
+    "temperament": "semi-aggressive; territorial when breeding",
+    "diet": "omnivore",
+    "difficulty": "intermediate",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 5208518,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "carassius-auratus",
+   "scientificName": "Carassius auratus",
+   "authority": "(Linnaeus, 1758)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Cypriniformes",
+    "family": "Cyprinidae",
+    "genus": "Carassius"
+   },
+   "names": {
+    "en": "Goldfish",
+    "zh-Hans": "金鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Domesticated in China from East Asian carp",
+   "care": {
+    "maxSizeCm": 20,
+    "minTankLiters": 150,
+    "temperatureC": [
+     18,
+     23
+    ],
+    "ph": [
+     7.0,
+     8.0
+    ],
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 4286942,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "danio-rerio",
+   "scientificName": "Danio rerio",
+   "authority": "(Hamilton, 1822)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Cypriniformes",
+    "family": "Cyprinidae",
+    "genus": "Danio"
+   },
+   "names": {
+    "en": "Zebrafish",
+    "zh-Hans": "斑马鱼"
+   },
+   "environment": "freshwater",
+   "origin": "South Asia (India, Bangladesh); streams and rice fields",
+   "care": {
+    "maxSizeCm": 5,
+    "minTankLiters": 40,
+    "temperatureC": [
+     18,
+     26
+    ],
+    "ph": [
+     6.5,
+     7.5
+    ],
+    "temperament": "peaceful; schooling",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": 6,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 9797255,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "mikrogeophagus-ramirezi",
+   "scientificName": "Mikrogeophagus ramirezi",
+   "authority": "(Myers & Harry, 1948)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Cichlidae",
+    "genus": "Mikrogeophagus"
+   },
+   "names": {
+    "en": "German blue ram",
+    "zh-Hans": "荷兰凤凰"
+   },
+   "environment": "freshwater",
+   "origin": "Orinoco basin (Venezuela, Colombia); savanna streams",
+   "care": {
+    "maxSizeCm": 5,
+    "minTankLiters": 80,
+    "temperatureC": [
+     26,
+     30
+    ],
+    "ph": [
+     5.0,
+     7.0
+    ],
+    "temperament": "peaceful",
+    "diet": "omnivore",
+    "difficulty": "intermediate",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2373104,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "corydoras-aeneus",
+   "scientificName": "Corydoras aeneus",
+   "authority": "(Gill, 1858)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Siluriformes",
+    "family": "Callichthyidae",
+    "genus": "Corydoras"
+   },
+   "names": {
+    "en": "Bronze corydoras",
+    "zh-Hans": "青铜鼠鱼"
+   },
+   "environment": "freshwater",
+   "origin": "Amazon basin and northern South America; shallow streams",
+   "care": {
+    "maxSizeCm": 7,
+    "minTankLiters": 80,
+    "temperatureC": [
+     22,
+     26
+    ],
+    "ph": [
+     6.0,
+     7.5
+    ],
+    "temperament": "peaceful; schooling bottom-dweller",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": 6,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2342606,
+    "worms": null
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "amphiprion-ocellaris",
+   "scientificName": "Amphiprion ocellaris",
+   "authority": "Cuvier, 1830",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Pomacentridae",
+    "genus": "Amphiprion"
+   },
+   "names": {
+    "en": "Common clownfish",
+    "zh-Hans": "公子小丑鱼"
+   },
+   "environment": "marine",
+   "origin": "Indo-Pacific reefs; lives with host sea anemones",
+   "care": {
+    "maxSizeCm": 8,
+    "minTankLiters": 80,
+    "temperatureC": [
+     24,
+     27
+    ],
+    "ph": [
+     7.8,
+     8.4
+    ],
+    "temperament": "peaceful; pairs are territorial",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 5212106,
+    "worms": 278400
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "paracanthurus-hepatus",
+   "scientificName": "Paracanthurus hepatus",
+   "authority": "(Linnaeus, 1766)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Acanthuridae",
+    "genus": "Paracanthurus"
+   },
+   "names": {
+    "en": "Blue tang",
+    "zh-Hans": "蓝吊"
+   },
+   "environment": "marine",
+   "origin": "Indo-Pacific coral reefs",
+   "care": {
+    "maxSizeCm": 30,
+    "minTankLiters": 400,
+    "temperatureC": [
+     24,
+     27
+    ],
+    "ph": [
+     8.1,
+     8.4
+    ],
+    "temperament": "semi-aggressive",
+    "diet": "herbivore",
+    "difficulty": "intermediate",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2379534,
+    "worms": 219676
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "chromis-viridis",
+   "scientificName": "Chromis viridis",
+   "authority": "(Cuvier, 1830)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Pomacentridae",
+    "genus": "Chromis"
+   },
+   "names": {
+    "en": "Blue-green chromis",
+    "zh-Hans": "青魔"
+   },
+   "environment": "marine",
+   "origin": "Indo-Pacific reefs; hovers over branching corals",
+   "care": {
+    "maxSizeCm": 8,
+    "minTankLiters": 150,
+    "temperatureC": [
+     24,
+     27
+    ],
+    "ph": [
+     8.1,
+     8.4
+    ],
+    "temperament": "peaceful; schooling",
+    "diet": "omnivore",
+    "difficulty": "beginner",
+    "minGroupSize": 5,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 5212219,
+    "worms": 212811
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  },
+  {
+   "id": "synchiropus-splendidus",
+   "scientificName": "Synchiropus splendidus",
+   "authority": "(Herre, 1927)",
+   "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": null,
+    "order": "Perciformes",
+    "family": "Callionymidae",
+    "genus": "Synchiropus"
+   },
+   "names": {
+    "en": "Mandarinfish",
+    "zh-Hans": "绿麒麟"
+   },
+   "environment": "marine",
+   "origin": "Western Pacific; sheltered lagoons and inshore reefs",
+   "care": {
+    "maxSizeCm": 6,
+    "minTankLiters": 200,
+    "temperatureC": [
+     24,
+     27
+    ],
+    "ph": [
+     8.1,
+     8.4
+    ],
+    "temperament": "peaceful; slow bottom-dweller",
+    "diet": "carnivore; needs live copepods",
+    "difficulty": "advanced",
+    "minGroupSize": null,
+    "source": "editorial; written for this project, see NOTICE.md"
+   },
+   "ids": {
+    "gbif": 2386640,
+    "worms": 273264
+   },
+   "sticker": {
+    "path": null,
+    "status": "pending"
+   }
+  }
+ ]
+}
