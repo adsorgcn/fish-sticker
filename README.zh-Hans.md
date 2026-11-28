@@ -1,64 +1,165 @@
-# fish-sticker（观赏鱼贴纸库）
+# 全球观赏鱼贴纸库
 
-**全球观赏鱼开放贴纸库——为每一种水族鱼类提供一张 AI 生成贴纸，并附结构化饲养数据。**
+<img src="previews/header.webp" alt="fish-sticker 试点集：斗鱼、孔雀鱼、霓虹灯鱼、神仙鱼、金鱼、斑马鱼、荷兰凤凰、鼠鱼、小丑鱼" width="100%">
 
-**当前状态：v0.1.0，项目骨架与试点批次。** 制作管线、数据字段与授权结构已经就位；首批 12 个试点物种已写入数据文件，贴纸从这批开始生产。下文所有数量都是 `data/` 里的真实计数，不是把目标写成成果。
+**adsorgcn 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。**
 
-**English**：[README.md](README.md) · **网站**：[fishalbum.com](https://fishalbum.com)
+[English](README.md) · **简体中文** · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
----
+<a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum-zh.webp" alt="Fish Album：每种观赏鱼，一张贴纸。fishalbum.com" width="100%"></a>
+
+**在 [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker) 看整个库的用法。** Fish Album 是基于这套贴纸的免费观赏鱼图鉴：按名字查任何物种，看它需要多大的缸、什么水、能和谁混养，买之前先核对饲养数据。
+
+**每天更新：[今日一鱼](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish)。** 每天一篇基于这些贴纸的短文：长得像的鱼怎么分、一个名字背后的来历、一个物种在家庭缸里真正需要什么。
+
+由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。数据里的每个物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
+
+> **试点版（v0.2.0）。** 数据里有 12 种，贴纸做了 9 张（8 张审核通过 `final`，1 张 `draft`）。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。结构、授权与管线已定型——年轻的只有覆盖量。
+
+![6 个目的 9 张贴纸](previews/hero.webp)
+
+**AI 生成，且每个文件都写明了。** 每张贴纸文件都内嵌 XMP/IPTC 元数据，声明它是 AI 生成的插图而非照片（IPTC Digital Source Type `trainedAlgorithmicMedia`）、由 AI 审核者对照参考照片审核过、可能有误、授权方式，并附回链到本仓库。
+
+**授权简述：** 贴纸按 [CC BY 4.0](LICENSE.md) 授权：可用于任何用途，包括商用、修改和再分发，只需署名 fish-sticker 并附仓库链接。数据为 MIT，第三方成分见 [NOTICE](NOTICE.md)。
 
 ## 一行代码用贴纸
 
+每张贴纸都经 jsDelivr CDN 分发（开启 CORS），可以直接放进网页：
+
 ```html
-<img src="https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp" alt="Betta splendens">
+<img src="https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp" alt="暹罗斗鱼" width="240">
 ```
 
-每张贴纸都是透明底 WebP（长边约 1000px），带白色描边（ die-cut 效果），经 jsDelivr CDN 免费分发（开启 CORS）。路径按分类学组织：
+按名字查鱼，加载 [`data/stickers.json`](data/stickers.json)（含学名、英文名、中文名、文件路径和 fishalbum.com 上的物种页）。全部语种的名字在 [`data/names.csv`](data/names.csv)。
 
+```js
+const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/data/stickers.json")).json();
+const s = idx.stickers.find(x => x.en === "Neon tetra");
+const url = idx.cdn + s.file;  // 贴纸 URL
 ```
-stickers/<目>/<科>/<属>_<种>.webp
+
+## 今日一鱼
+
+把下面这行贴进任何 Markdown 文件，你的 GitHub 主页、博客或 Notion 上每天一条新鱼：
+
+```markdown
+[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
 ```
+
+（`today.svg` 接口随 fishalbum.com 站点一同上线；每日一鱼已在已完成的贴纸中轮换。）
+
+## 图库
+
+### 丽鱼科 · *Cichlidae* — 2 种
+
+<img src="previews/families/cichlidae.webp" alt="丽鱼科贴纸" width="100%">
+
+### 鲤科 · *Cyprinidae* — 2 种
+
+<img src="previews/families/cyprinidae.webp" alt="鲤科贴纸" width="100%">
+
+### 丝足鲈科 · *Osphronemidae* — 1 种
+
+<img src="previews/families/osphronemidae.webp" alt="丝足鲈科贴纸" width="100%">
+
+### 花鳉科 · *Poeciliidae* — 1 种
+
+<img src="previews/families/poeciliidae.webp" alt="花鳉科贴纸" width="100%">
+
+### 脂鲤科 · *Characidae* — 1 种
+
+<img src="previews/families/characidae.webp" alt="脂鲤科贴纸" width="100%">
+
+### 美鲶科 · *Callichthyidae* — 1 种
+
+<img src="previews/families/callichthyidae.webp" alt="美鲶科贴纸" width="100%">
+
+### 雀鲷科 · *Pomacentridae* — 1 种
+
+<img src="previews/families/pomacentridae.webp" alt="雀鲷科贴纸" width="100%">
+
+### 每个目一张
+
+<img src="previews/orders.webp" alt="6 个目各一张贴纸" width="100%">
 
 ## 仓库内容
 
-| 路径 | 内容 |
+| | |
 |---|---|
-| `stickers/` | 贴纸本体，一种一张，按目、科分目录 |
-| `data/species.json` | 全量结构化数据：分类、名称、原产地与饲养数据（缸体大小、水温、pH、性情、食性、难度） |
-| `data/stickers.json` | 贴纸轻量索引（id、路径、状态、授权） |
-| `data/names.csv` | 多语种俗名（目前英文与简体中文，字段结构可扩展） |
-| `docs/` | [贴纸是怎么做出来的](docs/how-the-stickers-are-made.md) · [数据来源与授权](docs/data-sources-and-licensing.md) |
+| `stickers/<目>/<科>/<属_种>.webp` | 每种一张透明底贴纸，带白色描边，长边约 1,000 px |
+| `data/species.json` | 一物种一记录的完整数据集：分类、名称、ID、分布、习性、饲养数据、保护等级、贴纸及其来源。字段说明：[data/README.md](data/README.md) |
+| `data/species.csv` | 同上数据，扁平化供电子表格使用 |
+| `data/names.csv` | 数据集已有的全部语种名（目前英文、简体中文、繁体中文——列随数据增长） |
+| `data/languages.json` | 名称数据使用的语言代码表 |
+| `data/care-guide.zh-Hans.json` | 数据集中每个物种的中文饲养图鉴（外观、饲养、混养、注意），CC BY-SA 4.0 |
+
+记录长这样（名称有删节）：
+
+```json
+{
+  "id": "Betta_splendens",
+  "scientificName": "Betta splendens",
+  "authority": "Regan, 1909",
+  "taxonomy": {"system": "Catalogue of Life / GBIF Backbone", "seq": 1, "order": "Perciformes", "family": "Osphronemidae", "familyEnglish": "Gouramis", "genus": "Betta"},
+  "names": {"en": "Siamese fighting fish", "zh-Hans": "暹罗斗鱼", "zh-Hant": "暹羅鬥魚"},
+  "ids": {"gbif": "2393998", "worms": null},
+  "range": {"text": "Thailand and Indochina; shallow rice paddies and slow waters"},
+  "traits": {"maxLengthCm": 6, "habitat": "rice paddies, slow streams and shallow ponds", "trophicNiche": "carnivore", "primaryLifestyle": "freshwater"},
+  "care": {"minTankLiters": 20, "temperatureC": [24, 28], "ph": [6.0, 7.5], "temperament": "aggressive; males must be kept singly", "difficulty": "beginner", "minGroupSize": null},
+  "conservation": {"iucn": null},
+  "sticker": {
+    "file": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 90,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {"type": "none", "page": null, "license": null}
+  }
+}
+```
 
 ## 覆盖进度
 
-- 数据文件已有 **12 个试点物种**（淡水与海水），选的都是水族贸易里最常见的鱼：斗鱼、孔雀鱼、霓虹灯鱼、神仙鱼、金鱼、小丑鱼、蓝吊等。
-- 贴纸按这份名单逐种生产；每张贴纸的真实状态（`pending` / `draft` / `final`）见 `data/stickers.json`。
+- 数据里有 **12 种**：淡水 8 种、海水 4 种；6 目 9 科。
+- 已做 **9 张贴纸**：8 张 `final`（审核通过），1 张 `draft`（斗鱼——在参考照片板流程建立之前生成的，标 draft，等配照片重做）。
+- 还剩 **3 种**：蓝吊、青魔、绿麒麟。
+- 名称目前有 **3 个语种**；名称表的结构就是按鸟类库的长法预留的。
 
-长期目标与启发本项目的鸟类贴纸库同构：为水族贸易中的每一种观赏鱼做一张开放贴纸，并配上鱼友真正能用的数据。
+## 贴纸怎么做、质量如何
 
-## 为什么不止给名字，还给饲养数据
+每张贴纸以真实物种的参考照片板（iNaturalist 的 CC 授权观察照片）为依据生成，统一侧面标准姿势、绿幕，再抠图、加白边，然后由第二位 AI 审核者对照照片按五项打分：辨识度（必须满分）、花纹、颜色、体型、工艺。已完成的 8 张得分 90–100（满分 100），平均 96——审核者是 AI 不是鱼类学家，分数的含义是「查过」，不是「鉴定过」。至今 9 次生成里有 1 次被整张拒收（金鱼画错了体型）并重做。完整方法、实际提示词和经验教训见 [docs/how-the-stickers-are-made.zh-Hans.md](docs/how-the-stickers-are-made.zh-Hans.md)。
 
-鸟贴纸给个名字就够了；鱼贴纸要回答买鱼之前真正会问的问题：能长多大？要多大的缸？什么水温、什么 pH？会不会打架？因此每个物种记录都带本项目原创撰写的饲养字段，字段说明见 `data/README.md`。
+## 关于参考照片
 
-## 贴纸怎么做
+参考照片不属于本仓库。每张贴纸的数据记录里都写明其照片板来自哪条观察、摄影师是谁、照片是什么授权。若你是摄影师，认为某张贴纸对你的照片使用方式不当，请提 takedown issue——该贴纸会在 7 天内用其他参考重生成或删除。
 
-每张贴纸以真实物种的参考照片为依据由 AI 生成，按物种鉴别特征（鳍形、花纹、斑纹）核对，抠图后加统一白边，审核通过才标 `final`。完整方法——参考照片政策、标准姿势、审核量表、报错方式——见 [docs/how-the-stickers-are-made.md](docs/how-the-stickers-are-made.md)。
+## 直接使用
 
-这些贴纸是插图，不是图鉴图版。如果某张贴纸把你的鱼画错了，请提 [贴纸纠错 issue](../../issues)——这个库靠纠错变准。
+原始文件可直接加载：
 
-## 授权
+```
+https://raw.githubusercontent.com/adsorgcn/fish-sticker/main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp
+```
 
-- **贴纸：CC BY 4.0。** 可商用、可用于 App、视频等任何场景，注明出处链回本仓库即可。全文：[LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt)。
-- **数据：MIT**，但来自 CC BY 来源的字段仍为 CC BY 4.0。各来源条款与署名见 [NOTICE.md](NOTICE.md)。
-- 每张贴纸文件内嵌 XMP/IPTC 声明，标注为 AI 生成。
+```python
+import json
+species = json.load(open("data/species.json"))["species"]
+by_name = {s["scientificName"]: s for s in species}
+print(by_name["Betta splendens"]["names"]["zh-Hans"], by_name["Betta splendens"]["sticker"]["file"])
+```
 
-## 数据来源（简述）
+试点阶段仓库约 6 MB。只取数据和少量贴纸：
 
-分类骨架锚定 GBIF Backbone / Catalogue of Life（CC BY 4.0），并与鱼类学名的权威 Eschmeyer's Catalog of Fishes 交叉核对；海水物种另附 WoRMS AphiaID（CC BY）。饲养数据为本项目原创撰写。FishBase 仅作外链参考——其 CC BY-NC 授权与本项目的再分发不兼容，本仓库不转载 FishBase 数据。详情见 [docs/data-sources-and-licensing.md](docs/data-sources-and-licensing.md)。
+```bash
+git clone --filter=blob:none --sparse https://github.com/adsorgcn/fish-sticker
+cd fish-sticker && git sparse-checkout set data stickers/Perciformes
+```
 
-## 致谢与下架
+## 谁在用
 
-参考照片不存入本仓库；每张贴纸的参考来源记录在数据文件中。若您是摄影师，认为某张贴纸对您的照片使用方式不当，请提 [参考照片下架 issue](../../issues)，我们会在 7 天内更换该贴纸。
+- [fishalbum.com](https://fishalbum.com)——配套图鉴站，建在本库之上。
+- 在你的 App、网站、书或视频里用了这些贴纸？提个 issue，我们会把你列在这里——下方致谢的鸟类库，它的「谁在用」名单就是一个开放贴纸库长成的样子。
 
-本项目受花叔（alchaincyf）的开放鸟类贴纸库 [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) 启发，沿用其开放结构做鱼类版本，并为水族爱好者增加了饲养数据。
+## 致谢
+
+结构、授权模式与开放分发方式对标花叔（[alchaincyf](https://github.com/alchaincyf)）的 [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker)——本项目是它的鱼类对应版，在此致谢，未复制其任何内容。分类：Catalogue of Life / GBIF（CC BY 4.0），与 Eschmeyer's Catalog of Fishes（加州科学院）交叉核对；海水 ID：WoRMS（CC BY 4.0）。参考照片：iNaturalist 观察者，逐张在数据中署名。饲养数据：本项目原创撰写。

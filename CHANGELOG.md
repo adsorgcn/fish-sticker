@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.0 — 2026-11-28
+
+Restructured to mirror huashu-bird-sticker one-to-one (same layout, fish for birds), per the project owner's direction:
+
+- `README.md` / `README.zh-Hans.md` rewritten in the bird library's exact section order (header, language line, site banner, license-in-short, one-line use, Fish of the day, Gallery, What's inside, Coverage, How the stickers were made, About the reference photos, Use it, Used by, Credits); the other 10 language READMEs (zh-Hant, ja, ko, es, fr, de, pt, ru, ar) added as full translations.
+- `data/species.json` reshaped to the bird schema: top-level `{version, taxonomy, count, species}`; per record `id` is now `Genus_species`, with `taxonomy{system, seq, order, family, familyEnglish, genus}`, `zh{pinyin, order, family}`, `names{en, zh-Hans, zh-Hant}`, `ids{gbif, worms}`, `range`, `traits`, `care`, `conservation`, `sticker{file, kind, reviewScore (0–100), meetsQualityBar, license, reference{type, page, author, license}}`.
+- Added in the bird library's image: `data/species.csv`, `data/names.csv` (id-first), `data/languages.json`, `data/care-guide.zh-Hans.json` (the field-guide counterpart, CC BY-SA 4.0), `data/stickers.json` in its `{version, cdn, credit, count, stickers}` shape.
+- `previews/` built like the bird library's: `header.webp`, `hero.webp` + `hero.json`, `orders.webp` + `orders.json`, `families.json` + per-family plates, `fishalbum.webp` / `fishalbum-zh.webp` site banners.
+- `LICENSE.md` and `NOTICE.md` recast in the bird library's bilingual formats; `.zenodo.json` in its key shape; issue templates converted to bilingual `.yml` forms (`sticker-error`, `name-error`, `family-review`, `takedown`) matching its template set; `docs/how-the-stickers-are-made.md` + `.zh-Hans.md` restructured to its sections (The loop / Example prompt / A few things we learned / Limits).
+- All 9 produced stickers now carry embedded XMP/IPTC metadata (AI-generated, trainedAlgorithmicMedia, credit, license), as the bird library's do.
+- Review scores converted to the 0–100 scale: the 8 final stickers score 90–100 (mean 96); the betta stays `draft` (reviewScore 90, meetsQualityBar false — no reference board).
+
 ## Unreleased
 
 - Batch 1 stickers (4) produced with iNaturalist CC-licensed reference photographs and reviewed against the rubric in `docs/how-the-stickers-are-made.md`: guppy, neon tetra, angelfish, goldfish — all `final`. Goldfish v1 was rejected (fancy round body) and regenerated as the common torpedo form. Reference sources and review scores are recorded per species in `data/species.json`.

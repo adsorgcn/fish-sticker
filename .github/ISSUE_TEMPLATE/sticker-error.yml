@@ -1,0 +1,23 @@
+name: Sticker mistake / 贴纸画错了
+description: A sticker shows a wrong field mark, colour or shape / 贴纸的辨识特征、颜色或形态不对
+labels: [sticker-error]
+body:
+  - type: input
+    id: species
+    attributes:
+      label: Scientific name / 学名
+      placeholder: Betta splendens
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong / 哪里不对
+      description: e.g. "the tail should be a single forked fin, not double", "stripes should reach the tail" / 例如「尾巴应为单尾叉形」「条纹应延伸到尾柄」
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence / 依据
+      description: A link to a photo or description that shows the correct feature / 能说明正确特征的照片或描述的链接

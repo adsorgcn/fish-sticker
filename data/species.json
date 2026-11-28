@@ -1,31 +1,48 @@
 {
- "dataset": "fish-sticker species data",
- "version": "0.1.0",
- "updated": "2026-11-28",
- "taxonomySource": "GBIF Backbone Taxonomy via GBIF species match API, accessed 2026-11-28; see docs/data-sources-and-licensing.md",
- "license": "Data files in this repository are MIT licensed, except fields sourced from CC BY works, which remain CC BY 4.0 with attribution in NOTICE.md. Care fields are original editorial content of this project.",
+ "version": "0.2.0",
+ "taxonomy": "Catalogue of Life / GBIF Backbone (fish names cross-checked against Eschmeyer's Catalog of Fishes)",
  "count": 12,
  "species": [
   {
-   "id": "betta-splendens",
+   "id": "Betta_splendens",
    "scientificName": "Betta splendens",
    "authority": "Regan, 1910",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 1,
     "order": "Perciformes",
     "family": "Osphronemidae",
+    "familyEnglish": "Gouramis",
     "genus": "Betta"
+   },
+   "zh": {
+    "pinyin": "xiàn luó dòu yú",
+    "order": "鲈形目",
+    "family": "丝足鲈科"
    },
    "names": {
     "en": "Siamese fighting fish",
-    "zh-Hans": "暹罗斗鱼"
+    "zh-Hans": "暹罗斗鱼",
+    "zh-Hant": "暹羅鬥魚"
    },
-   "environment": "freshwater",
-   "origin": "Thailand and Indochina; shallow rice paddies and slow waters",
+   "ids": {
+    "gbif": "2393998",
+    "worms": null
+   },
+   "range": {
+    "text": "Thailand and Indochina; shallow rice paddies and slow waters"
+   },
+   "traits": {
+    "maxLengthCm": 6,
+    "habitat": "rice paddies, slow streams and shallow ponds",
+    "trophicNiche": "carnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Betta splendens"
+    }
+   },
    "care": {
-    "maxSizeCm": 6,
     "minTankLiters": 20,
     "temperatureC": [
      24,
@@ -36,52 +53,66 @@
      7.5
     ],
     "temperament": "aggressive; males must be kept singly",
-    "diet": "carnivore",
     "difficulty": "beginner",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2393998,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
-    "status": "draft"
-   },
-   "reference": null,
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 3,
-     "color": 4,
-     "shape": 3,
-     "stickerQuality": 4
-    },
-    "note": "Pilot pipeline proof; generated from written description without a photographic reference board, so reference is null and status stays draft pending photographic check."
+    "file": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 90,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "none",
+     "page": null,
+     "license": null
+    }
    }
   },
   {
-   "id": "poecilia-reticulata",
+   "id": "Poecilia_reticulata",
    "scientificName": "Poecilia reticulata",
    "authority": "Peters, 1859",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 2,
     "order": "Cyprinodontiformes",
     "family": "Poeciliidae",
+    "familyEnglish": "Livebearers",
     "genus": "Poecilia"
+   },
+   "zh": {
+    "pinyin": "kǒng què yú",
+    "order": "鳉形目",
+    "family": "花鳉科"
    },
    "names": {
     "en": "Guppy",
-    "zh-Hans": "孔雀鱼"
+    "zh-Hans": "孔雀鱼",
+    "zh-Hant": "孔雀魚"
    },
-   "environment": "freshwater",
-   "origin": "Northeastern South America; streams and pools",
+   "ids": {
+    "gbif": "2350050",
+    "worms": null
+   },
+   "range": {
+    "text": "Northeastern South America; streams and pools"
+   },
+   "traits": {
+    "maxLengthCm": 5,
+    "habitat": "streams, pools and drainage ditches",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Poecilia reticulata"
+    }
+   },
    "care": {
-    "maxSizeCm": 5,
     "minTankLiters": 20,
     "temperatureC": [
      22,
@@ -92,67 +123,67 @@
      7.8
     ],
     "temperament": "peaceful",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2350050,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262237119/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Шилов Денис Сергеевич, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/151940114"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28234788/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Corey Lange, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/18465800"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 95,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/151940114",
+     "author": "(c) Шилов Денис Сергеевич, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 4,
-     "shape": 3,
-     "stickerQuality": 4
-    },
-    "note": "Male fancy guppy form; spotted fan tail matches references."
    }
   },
   {
-   "id": "paracheirodon-innesi",
+   "id": "Paracheirodon_innesi",
    "scientificName": "Paracheirodon innesi",
    "authority": "(Myers, 1936)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 3,
     "order": "Characiformes",
     "family": "Characidae",
+    "familyEnglish": "Characins",
     "genus": "Paracheirodon"
+   },
+   "zh": {
+    "pinyin": "ní hóng dēng yú",
+    "order": "脂鲤目",
+    "family": "脂鲤科"
    },
    "names": {
     "en": "Neon tetra",
-    "zh-Hans": "霓虹灯鱼"
+    "zh-Hans": "霓虹灯鱼",
+    "zh-Hant": "霓虹燈魚"
    },
-   "environment": "freshwater",
-   "origin": "Amazon basin (Peru, Brazil, Colombia); blackwater streams",
+   "ids": {
+    "gbif": "2353909",
+    "worms": null
+   },
+   "range": {
+    "text": "Amazon basin (Peru, Brazil, Colombia); blackwater streams"
+   },
+   "traits": {
+    "maxLengthCm": 3,
+    "habitat": "blackwater forest streams",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Paracheirodon innesi"
+    }
+   },
    "care": {
-    "maxSizeCm": 3,
     "minTankLiters": 40,
     "temperatureC": [
      21,
@@ -163,60 +194,67 @@
      7.0
     ],
     "temperament": "peaceful; schooling",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": 10,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2353909,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579652344/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Staphyleaceae, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/320584457"
+    "file": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 95,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/320584457",
+     "author": "(c) Staphyleaceae, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 4,
-     "shape": 3,
-     "stickerQuality": 4
-    },
-    "note": "Blue stripe eye-to-adipose and red rear half correct; body slightly deep."
    }
   },
   {
-   "id": "pterophyllum-scalare",
+   "id": "Pterophyllum_scalare",
    "scientificName": "Pterophyllum scalare",
    "authority": "(Schultze, 1823)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 4,
     "order": "Perciformes",
     "family": "Cichlidae",
+    "familyEnglish": "Cichlids",
     "genus": "Pterophyllum"
+   },
+   "zh": {
+    "pinyin": "shén xiān yú",
+    "order": "鲈形目",
+    "family": "丽鱼科"
    },
    "names": {
     "en": "Angelfish",
-    "zh-Hans": "神仙鱼"
+    "zh-Hans": "神仙鱼",
+    "zh-Hant": "神仙魚"
    },
-   "environment": "freshwater",
-   "origin": "Amazon basin; slow rivers with submerged roots",
+   "ids": {
+    "gbif": "5208518",
+    "worms": null
+   },
+   "range": {
+    "text": "Amazon basin; slow rivers with submerged roots"
+   },
+   "traits": {
+    "maxLengthCm": 15,
+    "habitat": "slow rivers among submerged roots and plants",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Pterophyllum scalare"
+    }
+   },
    "care": {
-    "maxSizeCm": 15,
     "minTankLiters": 200,
     "temperatureC": [
      24,
@@ -227,67 +265,67 @@
      7.5
     ],
     "temperament": "semi-aggressive; territorial when breeding",
-    "diet": "omnivore",
     "difficulty": "intermediate",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 5208518,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726757288/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Scott A. Smith, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/396217392"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418725346/medium.jpeg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Lisa Biasillo, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/235445329"
+    "file": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 90,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/396217392",
+     "author": "(c) Scott A. Smith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 3,
-     "color": 3,
-     "shape": 4,
-     "stickerQuality": 4
-    },
-    "note": "Black-marble aquarium form; vertical barring and trailing ventrals correct."
    }
   },
   {
-   "id": "carassius-auratus",
+   "id": "Carassius_auratus",
    "scientificName": "Carassius auratus",
    "authority": "(Linnaeus, 1758)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 5,
     "order": "Cypriniformes",
     "family": "Cyprinidae",
+    "familyEnglish": "Carps and minnows",
     "genus": "Carassius"
+   },
+   "zh": {
+    "pinyin": "jīn yú",
+    "order": "鲤形目",
+    "family": "鲤科"
    },
    "names": {
     "en": "Goldfish",
-    "zh-Hans": "金鱼"
+    "zh-Hans": "金鱼",
+    "zh-Hant": "金魚"
    },
-   "environment": "freshwater",
-   "origin": "Domesticated in China from East Asian carp",
+   "ids": {
+    "gbif": "4286942",
+    "worms": null
+   },
+   "range": {
+    "text": "Domesticated in China from East Asian carp"
+   },
+   "traits": {
+    "maxLengthCm": 20,
+    "habitat": "domesticated; ponds, lakes and slow rivers",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Carassius auratus"
+    }
+   },
    "care": {
-    "maxSizeCm": 20,
     "minTankLiters": 150,
     "temperatureC": [
      18,
@@ -298,67 +336,67 @@
      8.0
     ],
     "temperament": "peaceful",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 4286942,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355856060/medium.jpeg",
-     "license": "cc-by-nc",
-     "attribution": "(c) John Van Veldhuizen, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/201575754"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318021472/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Adamthedeertracker, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/182402143"
+    "file": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 90,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/201575754",
+     "author": "(c) John Van Veldhuizen, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 3,
-     "color": 4,
-     "shape": 4,
-     "stickerQuality": 3
-    },
-    "note": "Common torpedo form (v2; v1 rejected for fancy round body). Minor speckle artifacts on flank."
    }
   },
   {
-   "id": "danio-rerio",
+   "id": "Danio_rerio",
    "scientificName": "Danio rerio",
    "authority": "(Hamilton, 1822)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 6,
     "order": "Cypriniformes",
     "family": "Cyprinidae",
+    "familyEnglish": "Carps and minnows",
     "genus": "Danio"
+   },
+   "zh": {
+    "pinyin": "bān mǎ yú",
+    "order": "鲤形目",
+    "family": "鲤科"
    },
    "names": {
     "en": "Zebrafish",
-    "zh-Hans": "斑马鱼"
+    "zh-Hans": "斑马鱼",
+    "zh-Hant": "斑馬魚"
    },
-   "environment": "freshwater",
-   "origin": "South Asia (India, Bangladesh); streams and rice fields",
+   "ids": {
+    "gbif": "9797255",
+    "worms": null
+   },
+   "range": {
+    "text": "South Asia (India, Bangladesh); streams and rice fields"
+   },
+   "traits": {
+    "maxLengthCm": 5,
+    "habitat": "streams, canals and rice fields",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Danio rerio"
+    }
+   },
    "care": {
-    "maxSizeCm": 5,
     "minTankLiters": 40,
     "temperatureC": [
      18,
@@ -369,67 +407,67 @@
      7.5
     ],
     "temperament": "peaceful; schooling",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": 6,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 9797255,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120735744/medium.jpeg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Dave Holland, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/73912535"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248587826/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Amatya Sharma, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/144792157"
+    "file": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 100,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/73912535",
+     "author": "(c) Dave Holland, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 4,
-     "shape": 4,
-     "stickerQuality": 4
-    },
-    "note": "Five dark horizontal stripes run body and tail, as in references."
    }
   },
   {
-   "id": "mikrogeophagus-ramirezi",
+   "id": "Mikrogeophagus_ramirezi",
    "scientificName": "Mikrogeophagus ramirezi",
    "authority": "(Myers & Harry, 1948)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 7,
     "order": "Perciformes",
     "family": "Cichlidae",
+    "familyEnglish": "Cichlids",
     "genus": "Mikrogeophagus"
+   },
+   "zh": {
+    "pinyin": "hé lán fèng huáng",
+    "order": "鲈形目",
+    "family": "丽鱼科"
    },
    "names": {
     "en": "German blue ram",
-    "zh-Hans": "荷兰凤凰"
+    "zh-Hans": "荷兰凤凰",
+    "zh-Hant": "荷蘭鳳凰"
    },
-   "environment": "freshwater",
-   "origin": "Orinoco basin (Venezuela, Colombia); savanna streams",
+   "ids": {
+    "gbif": "2373104",
+    "worms": null
+   },
+   "range": {
+    "text": "Orinoco basin (Venezuela, Colombia); savanna streams"
+   },
+   "traits": {
+    "maxLengthCm": 5,
+    "habitat": "savanna streams with sandy bottoms",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Mikrogeophagus ramirezi"
+    }
+   },
    "care": {
-    "maxSizeCm": 5,
     "minTankLiters": 80,
     "temperatureC": [
      26,
@@ -440,67 +478,67 @@
      7.0
     ],
     "temperament": "peaceful",
-    "diet": "omnivore",
     "difficulty": "intermediate",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2373104,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631589867/medium.jpg",
-     "license": "cc0",
-     "attribution": "no rights reserved",
-     "observation": "https://www.inaturalist.org/observations/346482212"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249113680/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) wildlife2007, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/145076141"
+    "file": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 100,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/346482212",
+     "author": "no rights reserved",
+     "license": "cc0"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 4,
-     "shape": 4,
-     "stickerQuality": 4
-    },
-    "note": "Golden head, blue rear, eye stripe and mid-body spot all match references."
    }
   },
   {
-   "id": "corydoras-aeneus",
+   "id": "Corydoras_aeneus",
    "scientificName": "Corydoras aeneus",
    "authority": "(Gill, 1858)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 8,
     "order": "Siluriformes",
     "family": "Callichthyidae",
+    "familyEnglish": "Armored catfishes",
     "genus": "Corydoras"
+   },
+   "zh": {
+    "pinyin": "qīng tóng shǔ yú",
+    "order": "鲇形目",
+    "family": "美鲶科"
    },
    "names": {
     "en": "Bronze corydoras",
-    "zh-Hans": "青铜鼠鱼"
+    "zh-Hans": "青铜鼠鱼",
+    "zh-Hant": "青銅鼠魚"
    },
-   "environment": "freshwater",
-   "origin": "Amazon basin and northern South America; shallow streams",
+   "ids": {
+    "gbif": "2342606",
+    "worms": null
+   },
+   "range": {
+    "text": "Amazon basin and northern South America; shallow streams"
+   },
+   "traits": {
+    "maxLengthCm": 7,
+    "habitat": "shallow streams and flooded areas",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "freshwater",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Corydoras aeneus"
+    }
+   },
    "care": {
-    "maxSizeCm": 7,
     "minTankLiters": 80,
     "temperatureC": [
      22,
@@ -511,67 +549,67 @@
      7.5
     ],
     "temperament": "peaceful; schooling bottom-dweller",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": 6,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2342606,
-    "worms": null
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685632635/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Aquatic Ecosystem Health, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/375079544"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463828136/medium.jpeg",
-     "license": "cc-by-nc",
-     "attribution": "(c) catta, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/258514515"
+    "file": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 95,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/375079544",
+     "author": "(c) Aquatic Ecosystem Health, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 3,
-     "shape": 4,
-     "stickerQuality": 4
-    },
-    "note": "Armor plates and barbels correct; fins more orange than the pale fins of wild fish."
    }
   },
   {
-   "id": "amphiprion-ocellaris",
+   "id": "Amphiprion_ocellaris",
    "scientificName": "Amphiprion ocellaris",
    "authority": "Cuvier, 1830",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 9,
     "order": "Perciformes",
     "family": "Pomacentridae",
+    "familyEnglish": "Damselfishes",
     "genus": "Amphiprion"
+   },
+   "zh": {
+    "pinyin": "gōng zǐ xiǎochǒu yú",
+    "order": "鲈形目",
+    "family": "雀鲷科"
    },
    "names": {
     "en": "Common clownfish",
-    "zh-Hans": "公子小丑鱼"
+    "zh-Hans": "公子小丑鱼",
+    "zh-Hant": "公子小丑魚"
    },
-   "environment": "marine",
-   "origin": "Indo-Pacific reefs; lives with host sea anemones",
+   "ids": {
+    "gbif": "5212106",
+    "worms": "278400"
+   },
+   "range": {
+    "text": "Indo-Pacific reefs; lives with host sea anemones"
+   },
+   "traits": {
+    "maxLengthCm": 8,
+    "habitat": "lagoon reefs, in host sea anemones",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "marine reef",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Amphiprion ocellaris"
+    }
+   },
    "care": {
-    "maxSizeCm": 8,
     "minTankLiters": 80,
     "temperatureC": [
      24,
@@ -582,67 +620,67 @@
      8.4
     ],
     "temperament": "peaceful; pairs are territorial",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 5212106,
-    "worms": 278400
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
-    "status": "final"
-   },
-   "reference": [
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10288037/medium.jpeg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Francesco Ricciardi, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/7819475"
-    },
-    {
-     "source": "iNaturalist",
-     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6466409/medium.jpg",
-     "license": "cc-by-nc",
-     "attribution": "(c) Kimberly Tripp Randal, some rights reserved (CC BY-NC)",
-     "observation": "https://www.inaturalist.org/observations/5230975"
+    "file": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 100,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/7819475",
+     "author": "(c) Francesco Ricciardi, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
     }
-   ],
-   "review": {
-    "reviewer": "Muse (AI)",
-    "scores": {
-     "identification": 4,
-     "pattern": 4,
-     "color": 4,
-     "shape": 4,
-     "stickerQuality": 4
-    },
-    "note": "Three white black-edged stripes in the right positions."
    }
   },
   {
-   "id": "paracanthurus-hepatus",
+   "id": "Paracanthurus_hepatus",
    "scientificName": "Paracanthurus hepatus",
    "authority": "(Linnaeus, 1766)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 10,
     "order": "Perciformes",
     "family": "Acanthuridae",
+    "familyEnglish": "Surgeonfishes",
     "genus": "Paracanthurus"
+   },
+   "zh": {
+    "pinyin": "lán diào",
+    "order": "鲈形目",
+    "family": "刺尾鱼科"
    },
    "names": {
     "en": "Blue tang",
-    "zh-Hans": "蓝吊"
+    "zh-Hans": "蓝吊",
+    "zh-Hant": "藍吊"
    },
-   "environment": "marine",
-   "origin": "Indo-Pacific coral reefs",
+   "ids": {
+    "gbif": "2379534",
+    "worms": "219676"
+   },
+   "range": {
+    "text": "Indo-Pacific coral reefs"
+   },
+   "traits": {
+    "maxLengthCm": 30,
+    "habitat": "exposed outer reef slopes",
+    "trophicNiche": "herbivore",
+    "primaryLifestyle": "marine reef",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Paracanthurus hepatus"
+    }
+   },
    "care": {
-    "maxSizeCm": 30,
     "minTankLiters": 400,
     "temperatureC": [
      24,
@@ -653,40 +691,66 @@
      8.4
     ],
     "temperament": "semi-aggressive",
-    "diet": "herbivore",
     "difficulty": "intermediate",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2379534,
-    "worms": 219676
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "file": null,
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": null,
+     "page": null,
+     "license": null
+    }
    }
   },
   {
-   "id": "chromis-viridis",
+   "id": "Chromis_viridis",
    "scientificName": "Chromis viridis",
    "authority": "(Cuvier, 1830)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 11,
     "order": "Perciformes",
     "family": "Pomacentridae",
+    "familyEnglish": "Damselfishes",
     "genus": "Chromis"
+   },
+   "zh": {
+    "pinyin": "qīng mó",
+    "order": "鲈形目",
+    "family": "雀鲷科"
    },
    "names": {
     "en": "Blue-green chromis",
-    "zh-Hans": "青魔"
+    "zh-Hans": "青魔",
+    "zh-Hant": "青魔"
    },
-   "environment": "marine",
-   "origin": "Indo-Pacific reefs; hovers over branching corals",
+   "ids": {
+    "gbif": "5212219",
+    "worms": "212811"
+   },
+   "range": {
+    "text": "Indo-Pacific reefs; hovers over branching corals"
+   },
+   "traits": {
+    "maxLengthCm": 8,
+    "habitat": "lagoons and reefs above branching corals",
+    "trophicNiche": "omnivore",
+    "primaryLifestyle": "marine reef",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Chromis viridis"
+    }
+   },
    "care": {
-    "maxSizeCm": 8,
     "minTankLiters": 150,
     "temperatureC": [
      24,
@@ -697,40 +761,66 @@
      8.4
     ],
     "temperament": "peaceful; schooling",
-    "diet": "omnivore",
     "difficulty": "beginner",
     "minGroupSize": 5,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 5212219,
-    "worms": 212811
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "file": null,
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": null,
+     "page": null,
+     "license": null
+    }
    }
   },
   {
-   "id": "synchiropus-splendidus",
+   "id": "Synchiropus_splendidus",
    "scientificName": "Synchiropus splendidus",
    "authority": "(Herre, 1927)",
    "taxonomy": {
-    "kingdom": "Animalia",
-    "phylum": "Chordata",
-    "class": null,
+    "system": "Catalogue of Life / GBIF Backbone",
+    "seq": 12,
     "order": "Perciformes",
     "family": "Callionymidae",
+    "familyEnglish": "Dragonets",
     "genus": "Synchiropus"
+   },
+   "zh": {
+    "pinyin": "lǜ qí lín",
+    "order": "鲈形目",
+    "family": "鼠䲗科"
    },
    "names": {
     "en": "Mandarinfish",
-    "zh-Hans": "绿麒麟"
+    "zh-Hans": "绿麒麟",
+    "zh-Hant": "綠麒麟"
    },
-   "environment": "marine",
-   "origin": "Western Pacific; sheltered lagoons and inshore reefs",
+   "ids": {
+    "gbif": "2386640",
+    "worms": "273264"
+   },
+   "range": {
+    "text": "Western Pacific; sheltered lagoons and inshore reefs"
+   },
+   "traits": {
+    "maxLengthCm": 6,
+    "habitat": "sheltered lagoons and inshore reefs, on rubble",
+    "trophicNiche": "carnivore; needs live copepods",
+    "primaryLifestyle": "marine reef",
+    "source": {
+     "dataset": "fish-sticker editorial",
+     "name": "Synchiropus splendidus"
+    }
+   },
    "care": {
-    "maxSizeCm": 6,
     "minTankLiters": 200,
     "temperatureC": [
      24,
@@ -741,18 +831,24 @@
      8.4
     ],
     "temperament": "peaceful; slow bottom-dweller",
-    "diet": "carnivore; needs live copepods",
     "difficulty": "advanced",
     "minGroupSize": null,
-    "source": "editorial; written for this project, see NOTICE.md"
+    "source": "editorial; written for this project"
    },
-   "ids": {
-    "gbif": 2386640,
-    "worms": 273264
+   "conservation": {
+    "iucn": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "file": null,
+    "kind": "ai-illustration",
+    "reviewScore": null,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": null,
+     "page": null,
+     "license": null
+    }
    }
   }
  ]

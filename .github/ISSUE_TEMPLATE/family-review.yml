@@ -1,0 +1,18 @@
+name: Family review / 整科复核
+description: You keep or study this family and can review its stickers as a set / 你养过或研究过这一科，可以整科复核贴纸
+labels: [family-review]
+body:
+  - type: input
+    id: family
+    attributes:
+      label: Family / 科
+      placeholder: Cichlidae
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: What you found / 复核发现
+      description: Species by species, what is right, what is off / 逐种说明对错
+    validations:
+      required: true

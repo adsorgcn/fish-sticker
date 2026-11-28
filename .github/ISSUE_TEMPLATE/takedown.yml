@@ -1,0 +1,23 @@
+name: Reference takedown / 参考照片下架
+description: You are a photographer and object to a sticker derived from your photograph / 你是摄影师，要求处理以你的照片为参考的贴纸
+labels: [takedown]
+body:
+  - type: input
+    id: species
+    attributes:
+      label: Species / sticker concerned / 涉及的物种或贴纸
+    validations:
+      required: true
+  - type: input
+    id: photo
+    attributes:
+      label: Your photograph / 你的照片链接
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Your request / 你的要求
+      description: Regenerate from other references, or remove the sticker / 用其他参考重新生成，或删除该贴纸。我们会在 7 天内处理。We act within 7 days.
+    validations:
+      required: true

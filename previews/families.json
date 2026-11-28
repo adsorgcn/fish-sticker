@@ -1,0 +1,53 @@
+{
+ "Osphronemidae": {
+  "file": "previews/families/osphronemidae.webp",
+  "count": 1,
+  "species": [
+   "Betta_splendens"
+  ]
+ },
+ "Poeciliidae": {
+  "file": "previews/families/poeciliidae.webp",
+  "count": 1,
+  "species": [
+   "Poecilia_reticulata"
+  ]
+ },
+ "Characidae": {
+  "file": "previews/families/characidae.webp",
+  "count": 1,
+  "species": [
+   "Paracheirodon_innesi"
+  ]
+ },
+ "Cichlidae": {
+  "file": "previews/families/cichlidae.webp",
+  "count": 2,
+  "species": [
+   "Pterophyllum_scalare",
+   "Mikrogeophagus_ramirezi"
+  ]
+ },
+ "Cyprinidae": {
+  "file": "previews/families/cyprinidae.webp",
+  "count": 2,
+  "species": [
+   "Carassius_auratus",
+   "Danio_rerio"
+  ]
+ },
+ "Callichthyidae": {
+  "file": "previews/families/callichthyidae.webp",
+  "count": 1,
+  "species": [
+   "Corydoras_aeneus"
+  ]
+ },
+ "Pomacentridae": {
+  "file": "previews/families/pomacentridae.webp",
+  "count": 1,
+  "species": [
+   "Amphiprion_ocellaris"
+  ]
+ }
+}

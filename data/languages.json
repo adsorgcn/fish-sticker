@@ -1,0 +1,14 @@
+[
+ {
+  "code": "en",
+  "name": "English"
+ },
+ {
+  "code": "zh-Hans",
+  "name": "Simplified Chinese"
+ },
+ {
+  "code": "zh-Hant",
+  "name": "Traditional Chinese"
+ }
+]

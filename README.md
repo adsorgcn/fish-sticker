@@ -1,64 +1,165 @@
-# fish-sticker
+# Fish stickers for the world's ornamental fish species
 
-**Open stickers of the world's ornamental fish — one AI-generated sticker for every aquarium fish species, with structured care data.**
+<img src="previews/header.webp" alt="fish-sticker: the pilot set — betta, guppy, neon tetra, angelfish, goldfish, zebrafish, ram, corydoras, clownfish" width="100%">
 
-**Status: v0.1.0 — project scaffold and pilot batch.** The pipeline, data schema and licensing are in place; the first 12 pilot species are in the data files, and sticker production is starting with them. Coverage numbers below are live counts from `data/`, not targets dressed up as results.
+**adsorgcn 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。[中文说明 →](README.zh-Hans.md)**
 
-**简体中文**：[README.zh-Hans.md](README.zh-Hans.md) · **Website**：[fishalbum.com](https://fishalbum.com)
+**English** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
----
+<a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
+
+**See the whole library in use at [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album is a free fish guide built on these stickers: look up any species by name, see what tank, water and tankmates it needs, and check its care data before you buy it.
+
+**New every day: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** One short fish story a day, built on these stickers: look-alike pairs and how to tell them apart, the fish behind a name, what a species actually needs in a home tank.
+
+By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Every species in the data has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
+
+> **Pilot release (v0.2.0).** 12 species are in the data; 9 stickers are made (8 reviewed `final`, 1 `draft`). The counts in this README are the real counts in [`data/`](data/) today and grow with every batch. The structure, licensing and pipeline are final — only the coverage is young.
+
+![9 stickers from 6 fish orders](previews/hero.webp)
+
+**AI-generated, and every file says so.** Each sticker file carries XMP/IPTC metadata stating that it is an AI-generated illustration, not a photograph (IPTC Digital Source Type `trainedAlgorithmicMedia`), that it was reviewed against reference photographs by an AI reviewer and may contain errors, the license, and a link back to this repository.
+
+**License in short:** the stickers are licensed under [CC BY 4.0](LICENSE.md): use them for anything, including commercial work, editing and redistribution, as long as you credit fish-sticker with a link to this repository. The data is MIT, and third-party parts are listed in [NOTICE](NOTICE.md).
 
 ## Use a sticker in one line
 
+Every sticker is served by the jsDelivr CDN (CORS enabled), so you can put it straight into a page:
+
 ```html
-<img src="https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp" alt="Betta splendens">
+<img src="https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp" alt="Siamese fighting fish" width="240">
 ```
 
-Every sticker is a transparent-background WebP (long edge ≈ 1000 px) with a white die-cut outline, served free over the jsDelivr CDN (CORS enabled). Sticker paths follow taxonomy:
+To look a fish up by name, load [`data/stickers.json`](data/stickers.json) (scientific, English and Chinese name, file path and the species page on fishalbum.com for each species). Names in all available languages are in [`data/names.csv`](data/names.csv).
 
+```js
+const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/data/stickers.json")).json();
+const s = idx.stickers.find(x => x.en === "Neon tetra");
+const url = idx.cdn + s.file;  // the sticker URL
 ```
-stickers/<Order>/<Family>/<Genus>_<species>.webp
+
+## Fish of the day
+
+A new fish on your GitHub profile, blog or Notion page every day. Paste this line into any Markdown file:
+
+```markdown
+[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
 ```
+
+(The `today.svg` endpoint goes live with the fishalbum.com site; the daily pick already rotates through the finished stickers.)
+
+## Gallery
+
+### Cichlids · *Cichlidae* — 2 species
+
+<img src="previews/families/cichlidae.webp" alt="Cichlid stickers" width="100%">
+
+### Carps and minnows · *Cyprinidae* — 2 species
+
+<img src="previews/families/cyprinidae.webp" alt="Cyprinid stickers" width="100%">
+
+### Gouramis · *Osphronemidae* — 1 species
+
+<img src="previews/families/osphronemidae.webp" alt="Gourami stickers" width="100%">
+
+### Livebearers · *Poeciliidae* — 1 species
+
+<img src="previews/families/poeciliidae.webp" alt="Livebearer stickers" width="100%">
+
+### Characins · *Characidae* — 1 species
+
+<img src="previews/families/characidae.webp" alt="Characin stickers" width="100%">
+
+### Armored catfishes · *Callichthyidae* — 1 species
+
+<img src="previews/families/callichthyidae.webp" alt="Armored catfish stickers" width="100%">
+
+### Damselfishes · *Pomacentridae* — 1 species
+
+<img src="previews/families/pomacentridae.webp" alt="Damselfish stickers" width="100%">
+
+### One from each order
+
+<img src="previews/orders.webp" alt="One sticker from each of the 6 orders" width="100%">
 
 ## What's inside
 
-| Path | What it is |
+| | |
 |---|---|
-| `stickers/` | The stickers, one per species, organized by order and family |
-| `data/species.json` | Full structured data: taxonomy, names, origin, and care data (tank size, temperature, pH, temperament, diet, difficulty) |
-| `data/stickers.json` | Lightweight sticker index (id, path, status, license) |
-| `data/names.csv` | Common names by language (English and Simplified Chinese so far; the schema is built to grow) |
-| `docs/` | [How the stickers are made](docs/how-the-stickers-are-made.md) · [Data sources and licensing](docs/data-sources-and-licensing.md) |
+| `stickers/<Order>/<Family>/<Genus_species>.webp` | One transparent sticker per species with a white outline, about 1,000 px on the long side |
+| `data/species.json` | One record per species, the complete dataset: taxonomy, names, IDs, range, traits, care data, conservation status, sticker and its source. Field reference: [data/README.md](data/README.md) |
+| `data/species.csv` | The same, flattened for spreadsheets |
+| `data/names.csv` | Names in every language the dataset has (English, Simplified and Traditional Chinese so far — the column set grows with the data) |
+| `data/languages.json` | The language codes used in the names data |
+| `data/care-guide.zh-Hans.json` | Chinese care-guide notes (look, keeping, tankmates, watch-outs) for every species in the dataset, CC BY-SA 4.0 |
+
+A record looks like this (names shortened):
+
+```json
+{
+  "id": "Betta_splendens",
+  "scientificName": "Betta splendens",
+  "authority": "Regan, 1909",
+  "taxonomy": {"system": "Catalogue of Life / GBIF Backbone", "seq": 1, "order": "Perciformes", "family": "Osphronemidae", "familyEnglish": "Gouramis", "genus": "Betta"},
+  "names": {"en": "Siamese fighting fish", "zh-Hans": "暹罗斗鱼", "zh-Hant": "暹羅鬥魚"},
+  "ids": {"gbif": "2393998", "worms": null},
+  "range": {"text": "Thailand and Indochina; shallow rice paddies and slow waters"},
+  "traits": {"maxLengthCm": 6, "habitat": "rice paddies, slow streams and shallow ponds", "trophicNiche": "carnivore", "primaryLifestyle": "freshwater"},
+  "care": {"minTankLiters": 20, "temperatureC": [24, 28], "ph": [6.0, 7.5], "temperament": "aggressive; males must be kept singly", "difficulty": "beginner", "minGroupSize": null},
+  "conservation": {"iucn": null},
+  "sticker": {
+    "file": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 90,
+    "meetsQualityBar": false,
+    "license": "CC-BY-4.0",
+    "reference": {"type": "none", "page": null, "license": null}
+  }
+}
+```
 
 ## Coverage
 
-- **12 pilot species** in the data files (freshwater and marine), chosen as the most-kept aquarium fish — betta, guppy, neon tetra, angelfish, goldfish, clownfish, blue tang and friends.
-- Sticker production runs species by species from this list; `data/stickers.json` shows the honest status of every sticker (`pending` / `draft` / `final`).
+- **12 species** in the data: 8 freshwater, 4 marine; 6 orders, 9 families.
+- **9 stickers made**: 8 `final` (passed review), 1 `draft` (the betta — generated before the reference-board step existed, kept as draft until it is redone with photographs).
+- **3 species waiting**: blue tang, blue-green chromis, mandarinfish.
+- Names in **3 languages** so far; the names table is built to grow exactly like the bird library's did.
 
-The long-term goal mirrors the structure of the bird project that inspired this one: a complete, open sticker for every ornamental fish species in the trade, backed by data an aquarist can actually use.
+## How the stickers were made, and how good they are
 
-## Why care data, not just names
+Each sticker is generated from a board of reference photographs of the real species (CC-licensed iNaturalist observations), in a standard side-profile pose on a green screen, then keyed out, given its white outline, and scored by a second AI reviewer against the photographs on five points: identification (must be perfect), pattern, color, shape, and craft. The 8 finished stickers score 90–100 of 100, averaging 96 — and the reviewer is an AI, not an ichthyologist, so the scores mean "checked", not "certified". One generation in nine so far was rejected outright (a goldfish drawn as the wrong body form) and remade. The full method, the actual prompts, and what we learned are in [docs/how-the-stickers-are-made.md](docs/how-the-stickers-are-made.md).
 
-A bird sticker needs a name. A fish sticker needs to answer the questions a keeper actually asks before buying: How big does it get? What tank does it need? What water? Will it fight its tankmates? Every species record therefore carries editorial care fields written for this project — see `data/README.md` for the field reference.
+## About the reference photos
 
-## How the stickers are made
+Reference photographs are not part of this repository. Each sticker's data record names the observation its board came from, the photographer, and the photo's license. If you are a photographer and believe a sticker is derived from your photograph in a way you object to, open a takedown issue — the sticker will be regenerated from other references or removed within 7 days.
 
-Each sticker is AI-generated from reference photographs of the real species, checked against the species' diagnostic features (fin shape, pattern, markings), cut out, given a uniform white outline, and reviewed before it is marked `final`. The full method — reference policy, standard pose, review rubric, and how to report a wrong fish — is in [docs/how-the-stickers-are-made.md](docs/how-the-stickers-are-made.md).
+## Use it
 
-These are illustrations, not field-guide plates. If a sticker misidentifies a feature of your fish, please open a [sticker correction issue](../../issues) — corrections are how this library gets better.
+Raw files can be loaded directly:
 
-## License
+```
+https://raw.githubusercontent.com/adsorgcn/fish-sticker/main/stickers/Perciformes/Osphronemidae/Betta_splendens.webp
+```
 
-- **Stickers: CC BY 4.0.** Use them commercially, in apps, in videos, anywhere — with attribution to this repository. Full text: [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt).
-- **Data: MIT**, except fields drawn from CC BY sources, which stay CC BY 4.0. Per-source terms and attributions: [NOTICE.md](NOTICE.md).
-- Every sticker file carries an embedded XMP/IPTC statement that it is AI-generated.
+```python
+import json
+species = json.load(open("data/species.json"))["species"]
+by_name = {s["scientificName"]: s for s in species}
+print(by_name["Betta splendens"]["names"]["zh-Hans"], by_name["Betta splendens"]["sticker"]["file"])
+```
 
-## Data sources, briefly
+The repository is about 6 MB in this pilot. To fetch only the data and a few stickers:
 
-Taxonomy is anchored on the GBIF Backbone / Catalogue of Life (CC BY 4.0) and cross-checked against Eschmeyer's Catalog of Fishes, the authority for fish names; marine species also carry WoRMS AphiaIDs (CC BY). Care data is original editorial writing of this project. FishBase is linked as a reference only — its CC BY-NC license is not compatible with redistribution here, so no FishBase data is republished. Details: [docs/data-sources-and-licensing.md](docs/data-sources-and-licensing.md).
+```bash
+git clone --filter=blob:none --sparse https://github.com/adsorgcn/fish-sticker
+cd fish-sticker && git sparse-checkout set data stickers/Perciformes
+```
 
-## Credits and takedown
+## Used by
 
-Reference photographs are not stored in this repository; each sticker records its reference sources in the data files. If you are a photographer and believe a sticker is derived from your photograph in a way you object to, open a [reference takedown issue](../../issues) — we will replace the sticker within 7 days.
+- [fishalbum.com](https://fishalbum.com) — the companion guide, built on this library.
+- Using these stickers in your app, site, book or video? Open an issue and we will list you here — with credit to the bird library below, whose "Used by" list is what an open sticker library grows into.
 
-Inspired by [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker), the open bird sticker library by 花叔 (alchaincyf). This project follows the same open structure for fish, with care data added for aquarists.
+## Credits
+
+Structure, licensing model and open-distribution approach follow [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) by [Huashu (花叔)](https://github.com/alchaincyf) — the bird library this project is a fish counterpart to, built with thanks and with no content copied. Taxonomy: Catalogue of Life / GBIF (CC BY 4.0), cross-checked against Eschmeyer's Catalog of Fishes (California Academy of Sciences); marine IDs: WoRMS (CC BY 4.0). Reference photographs: iNaturalist observers, credited per sticker in the data. Care data: written for this project.

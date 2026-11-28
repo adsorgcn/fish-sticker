@@ -1,133 +1,104 @@
 {
- "version": "0.1.0",
- "updated": "2026-11-28",
+ "version": "0.2.0",
+ "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
+ "credit": "Fish stickers: fish-sticker by adsorgcn, CC BY 4.0",
  "count": 12,
  "stickers": [
   {
-   "id": "betta-splendens",
+   "id": "Betta_splendens",
    "scientificName": "Betta splendens",
-   "path": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
-   "status": "draft",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 661
+   "en": "Siamese fighting fish",
+   "zh": "暹罗斗鱼",
+   "file": "stickers/Perciformes/Osphronemidae/Betta_splendens.webp",
+   "page": "https://fishalbum.com/fish/betta-splendens/"
   },
   {
-   "id": "poecilia-reticulata",
+   "id": "Poecilia_reticulata",
    "scientificName": "Poecilia reticulata",
-   "path": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 530
+   "en": "Guppy",
+   "zh": "孔雀鱼",
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_reticulata.webp",
+   "page": "https://fishalbum.com/fish/poecilia-reticulata/"
   },
   {
-   "id": "paracheirodon-innesi",
+   "id": "Paracheirodon_innesi",
    "scientificName": "Paracheirodon innesi",
-   "path": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 459
+   "en": "Neon tetra",
+   "zh": "霓虹灯鱼",
+   "file": "stickers/Characiformes/Characidae/Paracheirodon_innesi.webp",
+   "page": "https://fishalbum.com/fish/paracheirodon-innesi/"
   },
   {
-   "id": "pterophyllum-scalare",
+   "id": "Pterophyllum_scalare",
    "scientificName": "Pterophyllum scalare",
-   "path": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 781,
-   "height": 1000
+   "en": "Angelfish",
+   "zh": "神仙鱼",
+   "file": "stickers/Perciformes/Cichlidae/Pterophyllum_scalare.webp",
+   "page": "https://fishalbum.com/fish/pterophyllum-scalare/"
   },
   {
-   "id": "carassius-auratus",
+   "id": "Carassius_auratus",
    "scientificName": "Carassius auratus",
-   "path": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 426
+   "en": "Goldfish",
+   "zh": "金鱼",
+   "file": "stickers/Cypriniformes/Cyprinidae/Carassius_auratus.webp",
+   "page": "https://fishalbum.com/fish/carassius-auratus/"
   },
   {
-   "id": "danio-rerio",
+   "id": "Danio_rerio",
    "scientificName": "Danio rerio",
-   "path": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 410
+   "en": "Zebrafish",
+   "zh": "斑马鱼",
+   "file": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
+   "page": "https://fishalbum.com/fish/danio-rerio/"
   },
   {
-   "id": "mikrogeophagus-ramirezi",
+   "id": "Mikrogeophagus_ramirezi",
    "scientificName": "Mikrogeophagus ramirezi",
-   "path": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 749
+   "en": "German blue ram",
+   "zh": "荷兰凤凰",
+   "file": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
+   "page": "https://fishalbum.com/fish/mikrogeophagus-ramirezi/"
   },
   {
-   "id": "corydoras-aeneus",
+   "id": "Corydoras_aeneus",
    "scientificName": "Corydoras aeneus",
-   "path": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 517
+   "en": "Bronze corydoras",
+   "zh": "青铜鼠鱼",
+   "file": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
+   "page": "https://fishalbum.com/fish/corydoras-aeneus/"
   },
   {
-   "id": "amphiprion-ocellaris",
+   "id": "Amphiprion_ocellaris",
    "scientificName": "Amphiprion ocellaris",
-   "path": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
-   "status": "final",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true,
-   "width": 1000,
-   "height": 625
+   "en": "Common clownfish",
+   "zh": "公子小丑鱼",
+   "file": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
+   "page": "https://fishalbum.com/fish/amphiprion-ocellaris/"
   },
   {
-   "id": "paracanthurus-hepatus",
+   "id": "Paracanthurus_hepatus",
    "scientificName": "Paracanthurus hepatus",
-   "path": null,
-   "status": "pending",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true
+   "en": "Blue tang",
+   "zh": "蓝吊",
+   "file": null,
+   "page": "https://fishalbum.com/fish/paracanthurus-hepatus/"
   },
   {
-   "id": "chromis-viridis",
+   "id": "Chromis_viridis",
    "scientificName": "Chromis viridis",
-   "path": null,
-   "status": "pending",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true
+   "en": "Blue-green chromis",
+   "zh": "青魔",
+   "file": null,
+   "page": "https://fishalbum.com/fish/chromis-viridis/"
   },
   {
-   "id": "synchiropus-splendidus",
+   "id": "Synchiropus_splendidus",
    "scientificName": "Synchiropus splendidus",
-   "path": null,
-   "status": "pending",
-   "format": "webp",
-   "license": "CC BY 4.0",
-   "aiGenerated": true
+   "en": "Mandarinfish",
+   "zh": "绿麒麟",
+   "file": null,
+   "page": "https://fishalbum.com/fish/synchiropus-splendidus/"
   }
  ]
 }

@@ -1,13 +1,13 @@
-scientificName,en,zh-Hans
-Betta splendens,Siamese fighting fish,暹罗斗鱼
-Poecilia reticulata,Guppy,孔雀鱼
-Paracheirodon innesi,Neon tetra,霓虹灯鱼
-Pterophyllum scalare,Angelfish,神仙鱼
-Carassius auratus,Goldfish,金鱼
-Danio rerio,Zebrafish,斑马鱼
-Mikrogeophagus ramirezi,German blue ram,荷兰凤凰
-Corydoras aeneus,Bronze corydoras,青铜鼠鱼
-Amphiprion ocellaris,Common clownfish,公子小丑鱼
-Paracanthurus hepatus,Blue tang,蓝吊
-Chromis viridis,Blue-green chromis,青魔
-Synchiropus splendidus,Mandarinfish,绿麒麟
+id,scientific_name,en,zh-Hans,zh-Hant
+Betta_splendens,Betta splendens,Siamese fighting fish,暹罗斗鱼,暹羅鬥魚
+Poecilia_reticulata,Poecilia reticulata,Guppy,孔雀鱼,孔雀魚
+Paracheirodon_innesi,Paracheirodon innesi,Neon tetra,霓虹灯鱼,霓虹燈魚
+Pterophyllum_scalare,Pterophyllum scalare,Angelfish,神仙鱼,神仙魚
+Carassius_auratus,Carassius auratus,Goldfish,金鱼,金魚
+Danio_rerio,Danio rerio,Zebrafish,斑马鱼,斑馬魚
+Mikrogeophagus_ramirezi,Mikrogeophagus ramirezi,German blue ram,荷兰凤凰,荷蘭鳳凰
+Corydoras_aeneus,Corydoras aeneus,Bronze corydoras,青铜鼠鱼,青銅鼠魚
+Amphiprion_ocellaris,Amphiprion ocellaris,Common clownfish,公子小丑鱼,公子小丑魚
+Paracanthurus_hepatus,Paracanthurus hepatus,Blue tang,蓝吊,藍吊
+Chromis_viridis,Chromis viridis,Blue-green chromis,青魔,青魔
+Synchiropus_splendidus,Synchiropus splendidus,Mandarinfish,绿麒麟,綠麒麟

@@ -1,33 +1,28 @@
-# NOTICE — third-party sources and attributions
+# Notice / 第三方来源说明
 
-This project builds on the sources below. Each source keeps its own license; this file records what is used, how, and under what terms. Full reasoning: [docs/data-sources-and-licensing.md](docs/data-sources-and-licensing.md).
+This project builds on the sources below. Each source keeps its own license; this file records what is used, how, and under what terms. The full audit is in [docs/data-sources-and-licensing.md](docs/data-sources-and-licensing.md).
 
-## Taxonomy backbone — GBIF / Catalogue of Life (CC BY 4.0)
+本项目使用了下列第三方来源，各来源保留各自的授权；本文件记录用了什么、怎么用、按什么条款。完整审计见 docs/data-sources-and-licensing.md。
 
-- **Used for:** accepted scientific names, classification (order / family / genus), and the `gbif` identifier in each species record.
-- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
-- **Attribution:** GBIF Secretariat. GBIF Backbone Taxonomy. https://www.gbif.org — Catalogue of Life. https://www.catalogueoflife.org
-- The fish sector of the Catalogue of Life is itself sourced largely from Eschmeyer's Catalog of Fishes (below).
+## Taxonomy and names / 分类与鱼名
 
-## Fish name authority — Eschmeyer's Catalog of Fishes (facts, cited)
+- **GBIF Backbone Taxonomy / Catalogue of Life** — accepted names, classification (order / family / genus) and the `gbif` identifier in each record. **CC BY 4.0.** GBIF Secretariat, https://www.gbif.org · Catalogue of Life, https://www.catalogueoflife.org. The fish sector of the Catalogue of Life is itself sourced largely from Eschmeyer's Catalog of Fishes.
+- **Eschmeyer's Catalog of Fishes** (California Academy of Sciences) — the authority used to cross-check that fish names are valid and current. Only facts (names, authorship, validity) are recorded, with citation; no text or database content is copied. Fricke, R., Eschmeyer, W. N. & Van der Laan, R. (eds), https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp
+- **WoRMS** (World Register of Marine Species) — the `worms` (AphiaID) identifier on marine records, via the WoRMS REST API. Text **CC BY 4.0**; this project stores per-species identifiers for its own curated list only and does not redistribute the WoRMS database. WoRMS Editorial Board, https://www.marinespecies.org
 
-- **Used for:** cross-checking that a name is valid and current. Only facts (names, authorship, validity) are recorded; no text or database content is copied. Facts are not copyrighted, but the Catalog is cited as the authority wherever a name was verified against it.
-- **Citation:** Fricke, R., Eschmeyer, W. N. & Van der Laan, R. (eds). Eschmeyer's Catalog of Fishes. California Academy of Sciences. https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp
+## Traits, conservation and care / 形态生态、保护与饲养数据
 
-## Marine species — WoRMS (CC BY 4.0)
+- **Care data** (tank size, temperature, pH, temperament, diet, difficulty) is written by this project's contributors from general aquarium-keeping knowledge. It is original editorial content, not copied from any database, and is covered by the data license (MIT).
+- **FishBase** (Froese, R. and D. Pauly, eds., https://www.fishbase.org) is **CC BY-NC 4.0 (NonCommercial)** and is therefore **not** a data source of this repository: no FishBase text, tables or images are included. FishBase pages may be linked as further reading.
+- Conservation status (`conservation.iucn`) is left empty until each value is verified against the IUCN Red List; an empty value means "not yet recorded", not "not threatened".
 
-- **Used for:** the `worms` (AphiaID) identifier on marine species records, via the WoRMS REST API.
-- **License:** CC BY 4.0 for WoRMS text content. This project does **not** redistribute the WoRMS database; it stores per-species identifiers for its own curated species list only.
-- **Attribution:** WoRMS Editorial Board. World Register of Marine Species. https://www.marinespecies.org
+## Reference photos / 参考照片
 
-## Reference only — FishBase (CC BY-NC 4.0; NOT redistributed)
+- Stickers are generated with reference boards assembled from photographs of the real species, chiefly CC-licensed observation photographs from **iNaturalist** (licenses CC0 / CC BY / CC BY-NC, recorded per sticker in `data/species.json` under `sticker.reference`, with the photographer's attribution).
+- Reference photographs are **not stored in this repository** and no rights in them are granted. Photographers who object to a sticker derived from their photograph can open a takedown issue; the sticker will be regenerated from other references or removed within 7 days.
 
-- FishBase (Froese, R. and D. Pauly, eds., https://www.fishbase.org) is licensed **CC BY-NC 4.0 (NonCommercial)**. That license is incompatible with this project's open, commercial-use redistribution, so **no FishBase text, data tables, or images are included in this repository**. FishBase pages may be linked as further reading for individual species.
+## Inspiration / 结构来源
 
-## Care data — original to this project
+Repository structure and open-distribution model follow [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) by Huashu (花叔) — stickers CC BY 4.0, data MIT. No content from that repository is included here; the debt is structural and is acknowledged with thanks.
 
-Tank size, temperature, pH, temperament, diet and difficulty fields are written by this project's contributors from general aquarium-keeping knowledge. They are editorial guidance, not measurements copied from any database, and they carry the repository's data license (MIT).
-
-## Inspiration
-
-Repository structure and open-distribution model follow [huashu-bird-sticker](https://github.com/alchaincyf/huashu-bird-sticker) by alchaincyf (stickers CC BY 4.0, data MIT). No content from that repository is included here; the debt is structural and is acknowledged with thanks.
+本仓库的结构与开放分发模式对标花叔的 huashu-bird-sticker；本仓库不包含该仓库的任何内容，此处致谢。

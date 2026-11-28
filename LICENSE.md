@@ -1,24 +1,17 @@
 # License
 
-This repository contains two kinds of work under two licenses.
+This repository has two kinds of content under two licenses.
 
-## Stickers — CC BY 4.0
+| Content | License |
+|---|---|
+| AI-illustrated stickers (`stickers/`, `previews/`) | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| Data compiled by this project (`data/`) | [MIT](LICENSES/MIT.txt) |
+| Third-party material (Catalogue of Life / GBIF, WoRMS, …) | Its own terms, see [NOTICE](NOTICE.md) |
 
-All sticker images under `stickers/` (and previews under `previews/`) are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+**In plain words:** you may use, copy, modify and share the stickers for any purpose, including commercial ones, as long as you give credit. **Credit:** for example, "Fish stickers: fish-sticker by adsorgcn, CC BY 4.0", with a link to https://github.com/adsorgcn/fish-sticker. This summary is for convenience; the license text is what counts.
 
-You may share and adapt them for any purpose, including commercial use, provided you give appropriate credit to this repository (fish-sticker, https://github.com/adsorgcn/fish-sticker) and indicate if changes were made.
+**简单说：** 贴纸可以用于任何用途，包括商用、复制、修改和再分发，只要署名。**署名：** 例如「鱼贴纸：fish-sticker（adsorgcn），CC BY 4.0」，并附上仓库链接 https://github.com/adsorgcn/fish-sticker。以上只是便于理解的概括，以许可证原文为准。
 
-Full legal text: [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt)
+Rights in the reference photographs remain with their photographers; the photographs are not part of this repository (see [NOTICE](NOTICE.md)).
 
-Every sticker is AI-generated; each file carries an embedded XMP/IPTC statement to that effect.
-
-## Data — MIT, with CC BY components
-
-The data files under `data/` are licensed under the **MIT License** ([LICENSES/MIT.txt](LICENSES/MIT.txt)), **except** fields drawn from CC BY 4.0 sources (taxonomy and identifiers from GBIF / Catalogue of Life / WoRMS), which remain **CC BY 4.0** and require attribution to those sources as set out in [NOTICE.md](NOTICE.md).
-
-Care data (tank size, temperature, pH, temperament, diet, difficulty) is original editorial content written for this project and is covered by the MIT license above.
-
-## What is NOT granted
-
-- Reference photographs are not part of this repository and no rights in them are granted or implied.
-- FishBase data is **not** included in this repository. FishBase is licensed CC BY-NC; this project links to FishBase pages as references only. See [NOTICE.md](NOTICE.md).
+Copyright (c) 2026 adsorgcn, https://github.com/adsorgcn/fish-sticker

@@ -1,0 +1,24 @@
+name: Name or data mistake / 名称或数据错误
+description: A name, taxonomy placement, ID or care value is wrong / 名称、分类位置、ID 或饲养数据不对
+labels: [name-error]
+body:
+  - type: input
+    id: species
+    attributes:
+      label: Scientific name / 学名
+      placeholder: Betta splendens
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field / 字段
+      placeholder: names.zh-Hans / taxonomy.family / care.minTankLiters …
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: Correct value and source / 正确值与出处
+    validations:
+      required: true
