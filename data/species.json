@@ -379,8 +379,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120735744/medium.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Dave Holland, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/73912535"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248587826/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Amatya Sharma, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/144792157"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 4,
+     "shape": 4,
+     "stickerQuality": 4
+    },
+    "note": "Five dark horizontal stripes run body and tail, as in references."
    }
   },
   {
@@ -423,8 +450,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631589867/medium.jpg",
+     "license": "cc0",
+     "attribution": "no rights reserved",
+     "observation": "https://www.inaturalist.org/observations/346482212"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249113680/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) wildlife2007, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/145076141"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 4,
+     "shape": 4,
+     "stickerQuality": 4
+    },
+    "note": "Golden head, blue rear, eye stripe and mid-body spot all match references."
    }
   },
   {
@@ -467,8 +521,35 @@
     "worms": null
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685632635/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Aquatic Ecosystem Health, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/375079544"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463828136/medium.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) catta, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/258514515"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 3,
+     "shape": 4,
+     "stickerQuality": 4
+    },
+    "note": "Armor plates and barbels correct; fins more orange than the pale fins of wild fish."
    }
   },
   {
@@ -511,8 +592,35 @@
     "worms": 278400
    },
    "sticker": {
-    "path": null,
-    "status": "pending"
+    "path": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
+    "status": "final"
+   },
+   "reference": [
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10288037/medium.jpeg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Francesco Ricciardi, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/7819475"
+    },
+    {
+     "source": "iNaturalist",
+     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6466409/medium.jpg",
+     "license": "cc-by-nc",
+     "attribution": "(c) Kimberly Tripp Randal, some rights reserved (CC BY-NC)",
+     "observation": "https://www.inaturalist.org/observations/5230975"
+    }
+   ],
+   "review": {
+    "reviewer": "Muse (AI)",
+    "scores": {
+     "identification": 4,
+     "pattern": 4,
+     "color": 4,
+     "shape": 4,
+     "stickerQuality": 4
+    },
+    "note": "Three white black-edged stripes in the right positions."
    }
   },
   {

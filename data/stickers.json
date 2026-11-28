@@ -61,38 +61,46 @@
   {
    "id": "danio-rerio",
    "scientificName": "Danio rerio",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Cypriniformes/Cyprinidae/Danio_rerio.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 410
   },
   {
    "id": "mikrogeophagus-ramirezi",
    "scientificName": "Mikrogeophagus ramirezi",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Perciformes/Cichlidae/Mikrogeophagus_ramirezi.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 749
   },
   {
    "id": "corydoras-aeneus",
    "scientificName": "Corydoras aeneus",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Siluriformes/Callichthyidae/Corydoras_aeneus.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 517
   },
   {
    "id": "amphiprion-ocellaris",
    "scientificName": "Amphiprion ocellaris",
-   "path": null,
-   "status": "pending",
+   "path": "stickers/Perciformes/Pomacentridae/Amphiprion_ocellaris.webp",
+   "status": "final",
    "format": "webp",
    "license": "CC BY 4.0",
-   "aiGenerated": true
+   "aiGenerated": true,
+   "width": 1000,
+   "height": 625
   },
   {
    "id": "paracanthurus-hepatus",
