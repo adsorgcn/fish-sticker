@@ -1,8 +1,8 @@
 {
- "version": "0.2.0",
+ "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by adsorgcn, CC BY 4.0",
- "count": 12,
+ "count": 26,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -99,6 +99,118 @@
    "zh": "绿麒麟",
    "file": "stickers/Perciformes/Callionymidae/Synchiropus_splendidus.webp",
    "page": "https://fishalbum.com/fish/synchiropus-splendidus/"
+  },
+  {
+   "id": "Alfaro_cultratus",
+   "scientificName": "Alfaro cultratus",
+   "en": "knife livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Alfaro_cultratus.webp",
+   "page": "https://fishalbum.com/fish/alfaro-cultratus/"
+  },
+  {
+   "id": "Alfaro_huberi",
+   "scientificName": "Alfaro huberi",
+   "en": "Huber’s Knife Livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Alfaro_huberi.webp",
+   "page": "https://fishalbum.com/fish/alfaro-huberi/"
+  },
+  {
+   "id": "Belonesox_belizanus",
+   "scientificName": "Belonesox belizanus",
+   "en": "Pike killifish",
+   "zh": "墨西哥魣鱂",
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Belonesox_belizanus.webp",
+   "page": "https://fishalbum.com/fish/belonesox-belizanus/"
+  },
+  {
+   "id": "Brachyrhaphis_episcopi",
+   "scientificName": "Brachyrhaphis episcopi",
+   "en": "Bishop",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_episcopi.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-episcopi/"
+  },
+  {
+   "id": "Brachyrhaphis_hartwegi",
+   "scientificName": "Brachyrhaphis hartwegi",
+   "en": "Soconusco Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_hartwegi.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-hartwegi/"
+  },
+  {
+   "id": "Brachyrhaphis_hessfeldi",
+   "scientificName": "Brachyrhaphis hessfeldi",
+   "en": "Hessfeld's Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_hessfeldi.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-hessfeldi/"
+  },
+  {
+   "id": "Brachyrhaphis_holdridgei",
+   "scientificName": "Brachyrhaphis holdridgei",
+   "en": "Holdridges Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_holdridgei.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-holdridgei/"
+  },
+  {
+   "id": "Brachyrhaphis_olomina",
+   "scientificName": "Brachyrhaphis olomina",
+   "en": "Olomina Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_olomina.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-olomina/"
+  },
+  {
+   "id": "Brachyrhaphis_parismina",
+   "scientificName": "Brachyrhaphis parismina",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_parismina.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-parismina/"
+  },
+  {
+   "id": "Brachyrhaphis_rhabdophora",
+   "scientificName": "Brachyrhaphis rhabdophora",
+   "en": "Lace Brachy",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_rhabdophora.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-rhabdophora/"
+  },
+  {
+   "id": "Brachyrhaphis_roseni",
+   "scientificName": "Brachyrhaphis roseni",
+   "en": "Cardinal Brachy",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_roseni.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-roseni/"
+  },
+  {
+   "id": "Brachyrhaphis_roswithae",
+   "scientificName": "Brachyrhaphis roswithae",
+   "en": "Roswitha's Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_roswithae.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-roswithae/"
+  },
+  {
+   "id": "Brachyrhaphis_terrabensis",
+   "scientificName": "Brachyrhaphis terrabensis",
+   "en": "Térraba Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_terrabensis.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-terrabensis/"
+  },
+  {
+   "id": "Cnesterodon_brevirostratus",
+   "scientificName": "Cnesterodon brevirostratus",
+   "en": "Livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_brevirostratus.webp",
+   "page": "https://fishalbum.com/fish/cnesterodon-brevirostratus/"
   }
  ]
 }

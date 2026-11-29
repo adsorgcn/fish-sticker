@@ -196425,7 +196425,20 @@
     "gbifKey": 2349754
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Alfaro_cultratus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/179632037",
+     "author": "(c) Valentin de Mazancourt, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "knife livebearer"
    }
   },
   {
@@ -196441,7 +196454,20 @@
     "gbifKey": 2349761
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Alfaro_huberi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/384229401",
+     "author": "(c) Lucas Scott, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Huber’s Knife Livebearer"
    }
   },
   {
@@ -197408,8 +197434,22 @@
     "gbifKey": 2350149
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Belonesox_belizanus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/255413693",
+     "author": "(c) Nick Tobler (Cowturtle), some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Pike killifish"
+   },
+   "zh": "墨西哥魣鱂"
   },
   {
    "id": "Xiphophorus_andersi",
@@ -198144,7 +198184,20 @@
     "gbifKey": 2350282
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_rhabdophora.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/68232259",
+     "author": "(c) Diego Lobo Montoya, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Lace Brachy"
    }
   },
   {
@@ -198160,7 +198213,20 @@
     "gbifKey": 2350286
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_olomina.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/167639325",
+     "author": "(c) judew00, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Olomina Toothcarp"
    }
   },
   {
@@ -198176,7 +198242,20 @@
     "gbifKey": 2350288
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_terrabensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/281373601",
+     "author": "(c) Brian Hofstetter, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Térraba Toothcarp"
    }
   },
   {
@@ -198192,7 +198271,20 @@
     "gbifKey": 2350291
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_hessfeldi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/262830901",
+     "author": "(c) Roman Burkardt, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Hessfeld's Toothcarp"
    }
   },
   {
@@ -198208,7 +198300,20 @@
     "gbifKey": 2350292
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_roswithae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/338800796",
+     "author": "(c) shardintx, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Roswitha's Toothcarp"
    }
   },
   {
@@ -198224,7 +198329,20 @@
     "gbifKey": 2350293
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_hartwegi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/70712711",
+     "author": "(c) Rene Villanueva, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Soconusco Gambusia"
    }
   },
   {
@@ -198240,7 +198358,17 @@
     "gbifKey": 2350294
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_parismina.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/168887285",
+     "author": "(c) tiafordham29, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -198272,7 +198400,20 @@
     "gbifKey": 2350299
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_episcopi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/264173687",
+     "author": "(c) mintren, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Bishop"
    }
   },
   {
@@ -198288,7 +198429,20 @@
     "gbifKey": 2350303
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_holdridgei.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/265091177",
+     "author": "(c) IHUNTA, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Holdridges Toothcarp"
    }
   },
   {
@@ -198304,7 +198458,20 @@
     "gbifKey": 2350304
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_roseni.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/278813388",
+     "author": "(c) IHUNTA, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cardinal Brachy"
    }
   },
   {
@@ -198512,7 +198679,20 @@
     "gbifKey": 2350401
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_brevirostratus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/296573671",
+     "author": "(c) amandapmarcon, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
