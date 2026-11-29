@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.0 — 2026-11-28
+
+- Full skeleton first, fill-ins second (project owner's standing rule): `data/species.json` now carries every accepted fish species in the GBIF Backbone — **47,216 species, 63 orders, 760 families** — each as a placeholder record (taxonomy, GBIF key, `sticker.status: pending`) waiting to be filled family by family. The 12 pilot species keep their full records and stickers verbatim. 67 GBIF hybrid records without a canonical name were excluded.
+- `data/species.csv` and `data/names.csv` expanded to all 47,216 species (common names filled only where written so far). `.zenodo.json` version and notes updated.
+- README counts updated in English and Simplified Chinese; the other 10 language READMEs are refreshed in batches.
+- Note: `data/species.json` is now ~21 MB, above jsDelivr's 20 MB per-file serving limit; use the GitHub raw URL or the repository itself for the full file until it is split per order.
+
 ## v0.2.1 — 2026-11-28
 
 - Pilot set complete: the last 3 stickers (blue tang, blue-green chromis, mandarinfish) produced with iNaturalist references and reviewed `final` (100 / 95 / 100). 12 of 12 pilot species now have stickers: 11 `final`, 1 `draft` (betta).

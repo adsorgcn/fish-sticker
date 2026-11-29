@@ -1,1 +1,36 @@
-{"creators":[{"name":"adsorgcn"}],"description":"<p>One AI-generated sticker for each ornamental aquarium fish species, with structured data: taxonomy following the Catalogue of Life / GBIF Backbone and cross-checked against Eschmeyer's Catalog of Fishes, common names, cross-database IDs (GBIF, WoRMS), origin, and editorial aquarium care data (tank size, temperature, pH, temperament, diet, difficulty). Stickers are CC BY 4.0; data is MIT except CC BY components listed in NOTICE.md. Companion site: fishalbum.com. Structure follows huashu-bird-sticker by Huashu.</p>","keywords":["ornamental fish","aquarium","fishkeeping","stickers","ai-generated","taxonomy","open data","biodiversity","ichthyology"],"license":"cc-by-4.0","notes":"Pilot release: 12 species in the data, 9 stickers produced (8 final, 1 draft). Counts in this record describe the pilot, not the project's full scope.","related_identifiers":[{"identifier":"https://github.com/adsorgcn/fish-sticker","relation":"isSupplementTo","resource_type":"software"},{"identifier":"https://fishalbum.com","relation":"isSupplementedBy","resource_type":"other"}],"title":"fish-sticker: AI-generated stickers for ornamental aquarium fish species","upload_type":"dataset","version":"0.2.0"}
+{
+ "creators": [
+  {
+   "name": "adsorgcn"
+  }
+ ],
+ "description": "<p>One AI-generated sticker for each ornamental aquarium fish species, with structured data: taxonomy following the Catalogue of Life / GBIF Backbone and cross-checked against Eschmeyer's Catalog of Fishes, common names, cross-database IDs (GBIF, WoRMS), origin, and editorial aquarium care data (tank size, temperature, pH, temperament, diet, difficulty). Stickers are CC BY 4.0; data is MIT except CC BY components listed in NOTICE.md. Companion site: fishalbum.com. Structure follows huashu-bird-sticker by Huashu.</p>",
+ "keywords": [
+  "ornamental fish",
+  "aquarium",
+  "fishkeeping",
+  "stickers",
+  "ai-generated",
+  "taxonomy",
+  "open data",
+  "biodiversity",
+  "ichthyology"
+ ],
+ "license": "cc-by-4.0",
+ "notes": "v0.3.0: full GBIF Backbone fish skeleton in the data — 47,216 species (63 orders, 760 families); 12 pilot species fully filled with stickers (11 final, 1 draft), the remaining species are pending placeholders filled family by family.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/adsorgcn/fish-sticker",
+   "relation": "isSupplementTo",
+   "resource_type": "software"
+  },
+  {
+   "identifier": "https://fishalbum.com",
+   "relation": "isSupplementedBy",
+   "resource_type": "other"
+  }
+ ],
+ "title": "fish-sticker: AI-generated stickers for ornamental aquarium fish species",
+ "upload_type": "dataset",
+ "version": "0.3.0"
+}

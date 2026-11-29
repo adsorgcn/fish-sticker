@@ -12,9 +12,9 @@
 
 **每天更新：[今日一鱼](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish)。** 每天一篇基于这些贴纸的短文：长得像的鱼怎么分、一个名字背后的来历、一个物种在家庭缸里真正需要什么。
 
-由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。数据里的每个物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
+由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。自 v0.3.0 起，数据里还铺满了全量鱼类骨架——GBIF Backbone 全部已接受鱼类物种，共 47,216 种——先占位，再按科逐个填空。填完的物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
 
-> **试点版（v0.2.1）。** 数据里有 12 种，贴纸 12 张全做完（11 张审核通过 `final`，1 张 `draft`）。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。结构、授权与管线已定型——年轻的只有覆盖量。
+> **骨架版（v0.3.0）。** 数据里有 47,216 种——GBIF Backbone 全量鱼类骨架（63 目、760 科）。其中 12 种已完整填好并配贴纸（11 张审核通过 `final`，1 张 `draft`），其余为待填占位。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。
 
 ![6 个目的 12 张贴纸](previews/hero.webp)
 
@@ -128,7 +128,7 @@ const url = idx.cdn + s.file;  // 贴纸 URL
 
 ## 覆盖进度
 
-- 数据里有 **12 种**：淡水 8 种、海水 4 种；6 目 9 科。
+- 数据里有 **47,216 种**：GBIF Backbone 全量鱼类骨架，63 目、760 科。其中 12 种已完整填好（淡水 8 种、海水 4 种；6 目 9 科）并配贴纸；其余 47,204 种为待填占位（分类、GBIF key、贴纸状态）。
 - 已做 **12 张贴纸**：11 张 `final`（审核通过），1 张 `draft`（斗鱼——在参考照片板流程建立之前生成的，标 draft，等配照片重做）。试点集已完整。
 - 名称目前有 **3 个语种**；名称表的结构就是按鸟类库的长法预留的。
 

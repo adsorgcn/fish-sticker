@@ -12,9 +12,9 @@
 
 **New every day: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** One short fish story a day, built on these stickers: look-alike pairs and how to tell them apart, the fish behind a name, what a species actually needs in a home tank.
 
-By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Every species in the data has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
+By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Since v0.3.0 the data also carries the full fish skeleton — every accepted fish species in the GBIF Backbone, 47,216 species — as pending placeholders that are filled in family by family. Every filled species has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
 
-> **Pilot release (v0.2.1).** 12 species are in the data; all 12 stickers are made (11 reviewed `final`, 1 `draft`). The counts in this README are the real counts in [`data/`](data/) today and grow with every batch. The structure, licensing and pipeline are final — only the coverage is young.
+> **Skeleton release (v0.3.0).** 47,216 species are in the data — the complete GBIF Backbone fish skeleton (63 orders, 760 families). 12 species are fully filled with stickers (11 reviewed `final`, 1 `draft`); the rest are pending placeholders. The counts in this README are the real counts in [`data/`](data/) today and grow with every batch.
 
 ![12 stickers from 6 fish orders](previews/hero.webp)
 
@@ -128,7 +128,7 @@ A record looks like this (names shortened):
 
 ## Coverage
 
-- **12 species** in the data: 8 freshwater, 4 marine; 6 orders, 9 families.
+- **47,216 species** in the data: the complete GBIF Backbone fish skeleton, 63 orders, 760 families. 12 species are fully filled (8 freshwater, 4 marine; 6 orders, 9 families) with stickers; the remaining 47,204 are pending placeholders (taxonomy, GBIF key, sticker status).
 - **12 stickers made**: 11 `final` (passed review), 1 `draft` (the betta — generated before the reference-board step existed, kept as draft until it is redone with photographs). The pilot set is complete.
 - Names in **3 languages** so far; the names table is built to grow exactly like the bird library's did.
 
