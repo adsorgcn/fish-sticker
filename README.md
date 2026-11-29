@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**See the whole library in use at [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album is a free fish guide built on these stickers: look up any species by name, see what tank, water and tankmates it needs, and check its care data before you buy it.
+**Companion site: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** The Fish Album site is under construction; today the library lives here, in this repository.
 
-**New every day: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** One short fish story a day, built on these stickers: look-alike pairs and how to tell them apart, the fish behind a name, what a species actually needs in a home tank.
 
 By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Since v0.3.0 the data also carries the full fish skeleton — every accepted fish species in the GBIF Backbone, 47,216 species — as pending placeholders that are filled in family by family. Every filled species has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## Fish of the day
-
-A new fish on your GitHub profile, blog or Notion page every day. Paste this line into any Markdown file:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(The `today.svg` endpoint goes live with the fishalbum.com site; the daily pick already rotates through the finished stickers.)
 
 ## Gallery
 
@@ -164,7 +153,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## Used by
 
-- [fishalbum.com](https://fishalbum.com) — the companion guide, built on this library.
+- [fishalbum.com](https://fishalbum.com) — the companion site, under construction.
 - Using these stickers in your app, site, book or video? Open an issue and we will list you here — with credit to the bird library below, whose "Used by" list is what an open sticker library grows into.
 
 ## Credits

@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**ライブラリ全体の活用例は [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker) で。** Fish Album はこれらのステッカーを基に作られた無料の魚ガイドです。名前でどの種でも検索でき、必要な水槽・水質・混泳相手を確認し、購入前に飼育データをチェックできます。
+**コンパニオンサイト：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album サイトは準備中です。現在、ライブラリはこのリポジトリにあります。
 
-**毎日更新：[Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish)。** これらのステッカーを基にした、1日1本の短い魚の物語：そっくりなペアの見分け方、名前の由来になった魚、その種が家庭の水槽で実際に必要とするもの。
 
 [adsorgcn](https://github.com/adsorgcn) によるプロジェクト。本ライブラリは [Catalogue of Life](https://www.catalogueoflife.org/)（GBIF Backbone 経由）に従い、すべての魚名を魚類の学名の権威である [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) と照合しながら、1種ずつ構築しています。これは鳥類における AviList と同じ役割です。パイロットセットは、淡水と海水にまたがる、最もよく飼育される水槽魚 12 種（6目9科）を収録しています。データ内のすべての種には、分類・名前・データベース横断 ID・原産地、そしてアクアリストが使える飼育データという構造化データがあり、完成した種にはすべてステッカーがあります。
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## 今日の魚
-
-GitHub プロフィール、ブログ、Notion ページに、毎日新しい魚を。この行を任意の Markdown ファイルに貼るだけです：
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-（`today.svg` エンドポイントは fishalbum.com サイトと同時に公開されます。日替わりの選出はすでに完成済みステッカーの中でローテーションしています。）
 
 ## ギャラリー
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## 利用例
 
-- [fishalbum.com](https://fishalbum.com) — このライブラリを基に作られたコンパニオンガイド。
+- [fishalbum.com](https://fishalbum.com) — コンパニオンサイト、準備中。
 - あなたのアプリ、サイト、本、動画でこれらのステッカーを使っていますか？ issue を開いていただければ、ここに掲載します。下の鳥ライブラリに感謝を込めて — その「利用例」リストこそ、オープンなステッカーライブラリが成長していく姿です。
 
 ## クレジット

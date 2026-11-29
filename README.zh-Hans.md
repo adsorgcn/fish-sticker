@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum-zh.webp" alt="Fish Album：每种观赏鱼，一张贴纸。fishalbum.com" width="100%"></a>
 
-**在 [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker) 看整个库的用法。** Fish Album 是基于这套贴纸的免费观赏鱼图鉴：按名字查任何物种，看它需要多大的缸、什么水、能和谁混养，买之前先核对饲养数据。
+**配套站点：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album 站点还在建设中；目前整个库就在这个仓库里。
 
-**每天更新：[今日一鱼](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish)。** 每天一篇基于这些贴纸的短文：长得像的鱼怎么分、一个名字背后的来历、一个物种在家庭缸里真正需要什么。
 
 由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。自 v0.3.0 起，数据里还铺满了全量鱼类骨架——GBIF Backbone 全部已接受鱼类物种，共 47,216 种——先占位，再按科逐个填空。填完的物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // 贴纸 URL
 ```
-
-## 今日一鱼
-
-把下面这行贴进任何 Markdown 文件，你的 GitHub 主页、博客或 Notion 上每天一条新鱼：
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-（`today.svg` 接口随 fishalbum.com 站点一同上线；每日一鱼已在已完成的贴纸中轮换。）
 
 ## 图库
 
@@ -164,7 +153,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## 谁在用
 
-- [fishalbum.com](https://fishalbum.com)——配套图鉴站，建在本库之上。
+- [fishalbum.com](https://fishalbum.com) — 配套站点，建设中。
 - 在你的 App、网站、书或视频里用了这些贴纸？提个 issue，我们会把你列在这里——下方致谢的鸟类库，它的「谁在用」名单就是一个开放贴纸库长成的样子。
 
 ## 致谢

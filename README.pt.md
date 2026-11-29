@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**Veja a biblioteca completa em uso em [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album é um guia gratuito de peixes construído sobre estes autocolantes: procure qualquer espécie pelo nome, veja de que aquário, água e companheiros de aquário ela precisa, e verifique os seus dados de manutenção antes de a comprar.
+**Site complementar: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** O site Fish Album está em construção; hoje a biblioteca vive aqui, neste repositório.
 
-**Novo todos os dias: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** Uma pequena história de peixes por dia, construída sobre estes autocolantes: pares de espécies parecidas e como distingui-las, o peixe por trás de um nome, o que uma espécie realmente precisa num aquário doméstico.
 
 Por [adsorgcn](https://github.com/adsorgcn). Esta biblioteca está a ser construída espécie a espécie, seguindo o [Catalogue of Life](https://www.catalogueoflife.org/) (através do GBIF Backbone), com cada nome de peixe verificado em confronto com o [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), a autoridade para os nomes dos peixes — o mesmo papel que a AviList desempenha para as aves. O conjunto piloto cobre 12 das espécies de aquário mais mantidas, distribuídas por 6 ordens e 9 famílias, de água doce e marinhas. Cada espécie nos dados tem dados estruturados: taxonomia, nomes, IDs de várias bases de dados, origem e dados de manutenção que um aquarista pode usar; cada espécie terminada tem um autocolante.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## Peixe do dia
-
-Um peixe novo no seu perfil do GitHub, blog ou página do Notion todos os dias. Cole esta linha em qualquer ficheiro Markdown:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(O endpoint `today.svg` entra em funcionamento com o site fishalbum.com; a escolha diária já roda pelos autocolantes terminados.)
 
 ## Galeria
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## Usado por
 
-- [fishalbum.com](https://fishalbum.com) — o guia complementar, construído sobre esta biblioteca.
+- [fishalbum.com](https://fishalbum.com) — o site complementar, em construção.
 - Está a usar estes autocolantes na sua app, site, livro ou vídeo? Abra uma issue e listá-lo-emos aqui — com crédito à biblioteca de aves abaixo, cuja lista «Usado por» é aquilo em que uma biblioteca aberta de autocolantes se transforma ao crescer.
 
 ## Créditos

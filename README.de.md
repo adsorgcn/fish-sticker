@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: jeder Zierfisch, je ein Sticker. fishalbum.com" width="100%"></a>
 
-**Sehen Sie die ganze Bibliothek im Einsatz auf [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album ist ein kostenloser Fischführer, der auf diesen Stickern aufbaut: Schlagen Sie jede Art nach Namen nach, sehen Sie, welches Becken, Wasser und welche Mitbewohner sie braucht, und prüfen Sie ihre Pflegedaten, bevor Sie sie kaufen.
+**Begleitwebsite: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Die Fish-Album-Website ist im Aufbau; die Bibliothek lebt heute hier, in diesem Repository.
 
-**Jeden Tag neu: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** Jeden Tag eine kurze Fischgeschichte, aufgebaut auf diesen Stickern: Doppelgänger-Paare und wie man sie unterscheidet, der Fisch hinter einem Namen, was eine Art in einem Heimaquarium wirklich braucht.
 
 Von [adsorgcn](https://github.com/adsorgcn). Diese Bibliothek wird Art für Art aufgebaut, nach dem [Catalogue of Life](https://www.catalogueoflife.org/) (über die GBIF Backbone), wobei jeder Fischname mit [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) abgeglichen wird, der Autorität für Fischnamen — dieselbe Rolle, die AviList für Vögel spielt. Das Pilot-Set umfasst 12 der am häufigsten gehaltenen Aquarienarten aus 6 Ordnungen und 9 Familien, Süßwasser und marin. Jede Art in den Daten hat strukturierte Daten: Taxonomie, Namen, datenbankübergreifende IDs, Herkunft und Pflegedaten, die ein Aquarianer nutzen kann; jede fertige Art hat einen Sticker.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## Fisch des Tages
-
-Jeden Tag ein neuer Fisch auf Ihrem GitHub-Profil, Blog oder Ihrer Notion-Seite. Fügen Sie diese Zeile in eine beliebige Markdown-Datei ein:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(Der `today.svg`-Endpunkt geht mit der Website fishalbum.com live; die tägliche Auswahl rotiert bereits durch die fertigen Sticker.)
 
 ## Galerie
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## Genutzt von
 
-- [fishalbum.com](https://fishalbum.com) — der begleitende Führer, aufgebaut auf dieser Bibliothek.
+- [fishalbum.com](https://fishalbum.com) — die Begleitwebsite, im Aufbau.
 - Nutzen Sie diese Sticker in Ihrer App, Website, Ihrem Buch oder Video? Öffnen Sie ein Issue, und wir listen Sie hier — mit Dank an die Vogelbibliothek unten, deren „Genutzt von“-Liste das ist, wozu eine offene Sticker-Bibliothek heranwächst.
 
 ## Danksagungen

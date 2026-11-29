@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**在 [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker) 看整個貼紙庫的實際應用。** Fish Album 是以這些貼紙為基礎的免費魚類指南：按名字查詢任何物種，查看它需要什麼魚缸、水質和混養夥伴，並在購買前核對它的飼養數據。
+**配套網站：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album 網站仍在建設中；目前整個庫就在這個倉庫裡。
 
-**每天更新：[Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish)。** 每天一篇簡短的魚類故事，以這些貼紙為基礎：長得相像的魚對子以及如何分辨它們、一個名字背後的魚、一個物種在家庭魚缸裡真正需要什麼。
 
 由 [adsorgcn](https://github.com/adsorgcn) 製作。本庫逐種建立，遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（經由 GBIF Backbone），每個魚名都與魚類學名的權威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核對——它扮演的正是 AviList 對鳥類的角色。試點集涵蓋 12 種最常飼養的水族物種，跨 6 目 9 科，含淡水與海水。每個物種的數據都包含結構化數據：分類、名稱、跨資料庫 ID、原產地，以及魚友能用的飼養數據；每個已完成的物種都有一張貼紙。
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## 每日一魚
-
-每天在你的 GitHub 主頁、部落格或 Notion 頁面上換一條新魚。把這行貼進任何 Markdown 檔案：
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-（`today.svg` 端點隨 fishalbum.com 網站上線；每日精選已經在已完成的貼紙中輪換。）
 
 ## 圖庫
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## 使用者
 
-- [fishalbum.com](https://fishalbum.com) — 以本庫為基礎的配套指南。
+- [fishalbum.com](https://fishalbum.com) — 配套網站，建設中。
 - 在你的 App、網站、書或影片中使用這些貼紙？提一個 issue，我們會把你列在這裡——並向下面的鳥類庫致意，它的「使用者」列表正是一個開放貼紙庫成長的樣子。
 
 ## 致謝

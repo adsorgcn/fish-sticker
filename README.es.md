@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: cada pez ornamental, una pegatina cada uno. fishalbum.com" width="100%"></a>
 
-**Ve toda la biblioteca en uso en [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album es una guía gratuita de peces construida sobre estas pegatinas: busca cualquier especie por nombre, descubre qué acuario, agua y compañeros necesita, y consulta sus datos de cuidado antes de comprarla.
+**Sitio complementario: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** El sitio Fish Album está en construcción; hoy la biblioteca vive aquí, en este repositorio.
 
-**Nuevo cada día: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** Una breve historia de peces al día, construida sobre estas pegatinas: pares de especies parecidas y cómo distinguirlas, el pez detrás de un nombre, lo que una especie realmente necesita en un acuario doméstico.
 
 Por [adsorgcn](https://github.com/adsorgcn). Esta biblioteca se está construyendo especie por especie, siguiendo el [Catalogue of Life](https://www.catalogueoflife.org/) (a través del GBIF Backbone), con cada nombre de pez contrastado con [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), la autoridad en nombres de peces — el mismo papel que AviList desempeña para las aves. El conjunto piloto cubre 12 de las especies de acuario más mantenidas, repartidas en 6 órdenes y 9 familias, de agua dulce y marinas. Cada especie de los datos tiene datos estructurados: taxonomía, nombres, identificadores entre bases de datos, origen y datos de cuidado que un acuarista puede usar; cada especie terminada tiene una pegatina.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## Pez del día
-
-Un pez nuevo en tu perfil de GitHub, blog o página de Notion cada día. Pega esta línea en cualquier archivo Markdown:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(El endpoint `today.svg` se activa con el sitio fishalbum.com; la selección diaria ya rota entre las pegatinas terminadas.)
 
 ## Galería
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## Usado por
 
-- [fishalbum.com](https://fishalbum.com) — la guía complementaria, construida sobre esta biblioteca.
+- [fishalbum.com](https://fishalbum.com) — el sitio complementario, en construcción.
 - ¿Usas estas pegatinas en tu app, sitio, libro o video? Abre un issue y te listaremos aquí — con crédito a la biblioteca de aves de abajo, cuya lista de «Usado por» es aquello en lo que se convierte una biblioteca abierta de pegatinas.
 
 ## Créditos

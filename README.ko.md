@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**라이브러리 전체가 실제로 쓰이는 모습은 [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)에서 보세요.** Fish Album은 이 스티커들을 기반으로 만든 무료 물고기 가이드입니다. 이름으로 어떤 종이든 검색하고, 필요한 수조·수질·합사 상대를 확인하며, 구매 전에 사육 데이터를 점검할 수 있습니다.
+**컴패니언 사이트: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album 사이트는 준비 중입니다. 현재 라이브러리는 이 저장소에 있습니다.
 
-**매일 새로 올라옵니다: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** 이 스티커들을 기반으로 한 하루 한 편의 짧은 물고기 이야기: 닮은꼴 쌍을 구별하는 법, 이름 뒤에 숨은 물고기, 그 종이 가정 수조에서 실제로 필요로 하는 것.
 
 [adsorgcn](https://github.com/adsorgcn)이 만들었습니다. 이 라이브러리는 [Catalogue of Life](https://www.catalogueoflife.org/)(GBIF Backbone 경유)를 따르고, 모든 물고기 이름을 어류 학명의 권위인 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp)와 대조하면서 종 단위로 구축되고 있습니다. 조류에서 AviList가 맡는 바로 그 역할입니다. 파일럿 세트는 담수와 해수를 아울러 가장 많이 길러지는 수조 어종 12종(6목 9과)을 다룹니다. 데이터의 모든 종에는 분류, 이름, 데이터베이스 간 ID, 원산지, 그리고 아쿠아리스트가 쓸 수 있는 사육 데이터라는 구조화된 데이터가 있고, 완성된 종마다 스티커가 있습니다.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## 오늘의 물고기
-
-GitHub 프로필, 블로그, Notion 페이지에 매일 새로운 물고기를. 이 줄을 아무 Markdown 파일에 붙여 넣으세요:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(`today.svg` 엔드포인트는 fishalbum.com 사이트와 함께 공개됩니다. 오늘의 픽은 이미 완성된 스티커들 사이에서 순환하고 있습니다.)
 
 ## 갤러리
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## 사용처
 
-- [fishalbum.com](https://fishalbum.com) — 이 라이브러리를 기반으로 만든 동반 가이드.
+- [fishalbum.com](https://fishalbum.com) — 컴패니언 사이트, 준비 중.
 - 당신의 앱, 사이트, 책, 영상에서 이 스티커들을 쓰고 있나요? issue를 열어 주시면 여기에 올려 드립니다. 아래 조류 라이브러리에 감사를 전하며 — 그 "사용처" 목록이야말로 열린 스티커 라이브러리가 자라나는 모습입니다.
 
 ## 크레딧

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.1 — 2026-11-28
+
+- Correction: removed claims copied from the bird library that described site features fishalbum.com does not have — the "Fish of the day" section (`today.svg` / `/today/`), the "Today in Fish" daily column line, and guide-style descriptions of the companion site — from all 11 READMEs. fishalbum.com is a registered domain with no live site yet; the READMEs now say so plainly ("under construction"), and the "Used by" entry was corrected to match.
+
 ## v0.3.0 — 2026-11-28
 
 - Full skeleton first, fill-ins second (project owner's standing rule): `data/species.json` now carries every accepted fish species in the GBIF Backbone — **47,216 species, 63 orders, 760 families** — each as a placeholder record (taxonomy, GBIF key, `sticker.status: pending`) waiting to be filled family by family. The 12 pilot species keep their full records and stickers verbatim. 67 GBIF hybrid records without a canonical name were excluded.

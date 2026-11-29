@@ -8,9 +8,8 @@
 
 <a href="https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker"><img src="previews/fishalbum.webp" alt="Fish Album: every ornamental fish, one sticker each. fishalbum.com" width="100%"></a>
 
-**شاهد المكتبة كاملة قيد الاستخدام في [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** ‏Fish Album هو دليل أسماك مجاني مبني على هذه الملصقات: ابحث عن أي نوع بالاسم، واعرف ما يحتاجه من حوض وماء ورفقاء في الحوض، وتحقق من بيانات تربيته قبل أن تشتريه.
+**الموقع المصاحب: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** موقع Fish Album قيد الإنشاء؛ تعيش المكتبة اليوم هنا، في هذا المستودع.
 
-**جديد كل يوم: [Today in Fish](https://fishalbum.com/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-fish).** قصة قصيرة واحدة عن الأسماك كل يوم، مبنية على هذه الملصقات: أزواج الأنواع المتشابهة وكيف تفرق بينها، والسمكة وراء الاسم، وما يحتاجه النوع فعليًا في حوض منزلي.
 
 بواسطة [adsorgcn](https://github.com/adsorgcn). تُبنى هذه المكتبة نوعًا تلو الآخر، باتباع [Catalogue of Life](https://www.catalogueoflife.org/) (عبر GBIF Backbone)، مع التحقق من كل اسم سمكة مقابل [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp)، المرجع المعتمد لأسماء الأسماك — وهو الدور نفسه الذي تؤديه AviList للطيور. تغطي المجموعة التجريبية 12 نوعًا من أكثر أنواع أسماك الأحواض اقتناءً، موزعة على 6 رتب و9 فصائل، من المياه العذبة والبحرية. لكل نوع في البيانات بيانات منظمة: التصنيف، والأسماء، ومعرفات قواعد البيانات المتقاطعة، والموطن الأصلي، وبيانات تربية يمكن لهاوي الأسماك استخدامها؛ ولكل نوع مكتمل ملصق.
 
@@ -37,16 +36,6 @@ const idx = await (await fetch("https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticke
 const s = idx.stickers.find(x => x.en === "Neon tetra");
 const url = idx.cdn + s.file;  // the sticker URL
 ```
-
-## سمكة اليوم
-
-سمكة جديدة على ملفك في GitHub أو مدونتك أو صفحة Notion كل يوم. الصق هذا السطر في أي ملف Markdown:
-
-```markdown
-[![Fish of the day](https://fishalbum.com/today.svg)](https://fishalbum.com/today/)
-```
-
-(يبدأ عمل نقطة النهاية `today.svg` مع موقع fishalbum.com؛ والاختيار اليومي يتناوب بالفعل بين الملصقات المكتملة.)
 
 ## المعرض
 
@@ -157,7 +146,7 @@ cd fish-sticker && git sparse-checkout set data stickers/Perciformes
 
 ## يستخدمها
 
-- [fishalbum.com](https://fishalbum.com) — الدليل المرافق، المبني على هذه المكتبة.
+- [fishalbum.com](https://fishalbum.com) — الموقع المصاحب، قيد الإنشاء.
 - تستخدم هذه الملصقات في تطبيقك أو موقعك أو كتابك أو فيديوك؟ افتح طلبًا (issue) وسندرجك هنا — مع الشكر لمكتبة الطيور أدناه، التي تُظهر قائمتها «يستخدمها» ما تصبح عليه مكتبة ملصقات مفتوحة حين تنمو.
 
 ## الشكر والتقدير
