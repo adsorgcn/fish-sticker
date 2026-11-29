@@ -196233,7 +196233,20 @@
     "gbifKey": 2349704
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Hypsopanchax_platysternus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/33936084",
+     "author": "(c) Tobit Liyandja, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Zaire lampeye"
    }
   },
   {
@@ -196249,7 +196262,20 @@
     "gbifKey": 2349709
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lamprichthys_tanganicanus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/194291879",
+     "author": "(c) Ad Konings, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Tanganyika Killifhish"
    }
   },
   {
@@ -196579,7 +196605,20 @@
     "gbifKey": 2349809
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_pfaffi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/266962816",
+     "author": "(c) Dale Kindler, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Pfaff's Lampeye"
    }
   },
   {
@@ -196611,7 +196650,20 @@
     "gbifKey": 2349848
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_pumilus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/340917224",
+     "author": "(c) janarve, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Tanganyika Lampeye"
    }
   },
   {
@@ -196643,7 +196695,20 @@
     "gbifKey": 2349875
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_antinorii.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "http://www.inaturalist.org/observations/625565",
+     "author": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Black Lampeye"
    }
   },
   {
@@ -196659,7 +196724,20 @@
     "gbifKey": 2349884
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_johnstoni.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/92295357",
+     "author": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Johnston's Lampeye"
    }
   },
   {
@@ -196755,7 +196833,20 @@
     "gbifKey": 2349953
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_loati.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/198982994",
+     "author": "(c) Ken Omollo, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Nile Jewel Cichlid"
    }
   },
   {
@@ -196803,7 +196894,20 @@
     "gbifKey": 2349968
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Heterandria_formosa.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/344126925",
+     "author": "(c) Connor Gordon, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Dwarf Top Minnow"
    }
   },
   {
@@ -196835,7 +196939,17 @@
     "gbifKey": 2349986
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Heterandria_tuxtlaensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/65023476",
+     "author": "(c) Francisco Jose Gomez Marin, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -198535,7 +198649,20 @@
     "gbifKey": 2350352
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Girardinus_uninotatus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/136175688",
+     "author": "(c) James Bailey, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "singlespot topminnow"
    }
   },
   {
@@ -198551,7 +198678,20 @@
     "gbifKey": 2350354
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Girardinus_microdactylus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/136315025",
+     "author": "(c) James Bailey, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "smallfinger topminnow"
    }
   },
   {
@@ -198615,7 +198755,20 @@
     "gbifKey": 2350394
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_decemmaculatus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/239979496",
+     "author": "(c) Ezequiel, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
@@ -198647,7 +198800,20 @@
     "gbifKey": 2350399
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_raddai.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/238511926",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Live-bearing Killifish"
    }
   },
   {
@@ -198964,7 +199130,20 @@
     "gbifKey": 2350441
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Fluviphylax_simplex.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/332617527",
+     "author": "(c) portioid, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Miniature killifish"
    }
   },
   {
@@ -199572,7 +199751,20 @@
     "gbifKey": 2350552
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_rhizophorae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/257885431",
+     "author": "(c) Cody Cox, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "mangrove gambusia"
    }
   },
   {
@@ -199588,7 +199780,20 @@
     "gbifKey": 2350553
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_puncticulata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/165575364",
+     "author": "(c) Isaac Martinez Costas, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Caribbean gambusia"
    }
   },
   {
@@ -199604,7 +199809,20 @@
     "gbifKey": 2350562
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_nobilis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/322095036",
+     "author": "(c) Kenneth Bader, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Pecos gambusia"
    }
   },
   {
@@ -199620,7 +199838,20 @@
     "gbifKey": 2350564
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_pseudopunctata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/32985914",
+     "author": "(c) Martin Reith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Tiburon Peninsula Gambusia"
    }
   },
   {
@@ -199652,7 +199883,20 @@
     "gbifKey": 2350566
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_wrayi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/327569182",
+     "author": "(c) Sheldon Logan, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Jamaica Mosquitofish"
    }
   },
   {
@@ -199684,7 +199928,20 @@
     "gbifKey": 2350569
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_luma.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/273313931",
+     "author": "(c) arthurlk11, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Sleek Mosquitofish"
    }
   },
   {
@@ -199700,7 +199957,20 @@
     "gbifKey": 2350570
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_holbrooki.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/77809178",
+     "author": "(c) Luke Smith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Eastern mosquitofish"
    }
   },
   {
@@ -199748,7 +200018,20 @@
     "gbifKey": 2350597
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_sexradiata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/194954830",
+     "author": "(c) Antonio Vega Páez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Teardrop Mosquito"
    }
   },
   {
@@ -199764,7 +200047,20 @@
     "gbifKey": 2350599
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_clarkhubbsi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/380943111",
+     "author": "(c) Micah Shively, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "San Felipe gambusia"
    }
   },
   {
@@ -199796,7 +200092,20 @@
     "gbifKey": 2350601
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_beebei.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/145773952",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Miragoane Gambusia"
    }
   },
   {
@@ -199828,7 +200137,20 @@
     "gbifKey": 2350603
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_manni.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/102872071",
+     "author": "(c) Tom Kennedy, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Bahama gambusia"
    }
   },
   {
@@ -199844,7 +200166,20 @@
     "gbifKey": 2350605
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_vittata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/9385986",
+     "author": "(c) Salvador Luna Vargas, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Gulf Gambusia"
    }
   },
   {
@@ -199940,7 +200275,20 @@
     "gbifKey": 2350614
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_geiseri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/112267819",
+     "author": "(c) Clifton Ladd, C.W.B., some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "largespring gambusia"
    }
   },
   {
@@ -199956,7 +200304,20 @@
     "gbifKey": 2350615
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_nicaraguensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/111268412",
+     "author": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Mosquito fish"
    }
   },
   {
@@ -199972,7 +200333,20 @@
     "gbifKey": 2350621
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_regani.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/136100282",
+     "author": "(c) Ken A. Thompson, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Forlon gambusia"
    }
   },
   {
@@ -199988,7 +200362,20 @@
     "gbifKey": 2350622
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_panuco.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/196493377",
+     "author": "(c) Jesús Manuel Martínez-Calderas, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Panuco gambusia"
    }
   },
   {
@@ -200036,7 +200423,20 @@
     "gbifKey": 2350626
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_senilis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/90813726",
+     "author": "(c) Esteban Hernández, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Blotched Gambusia"
    }
   },
   {
@@ -200068,7 +200468,20 @@
     "gbifKey": 2350629
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_speciosa.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/412070890",
+     "author": "(c) Micah Shively, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Tex-Mex Gambusia"
    }
   },
   {
@@ -200132,7 +200545,20 @@
     "gbifKey": 2350634
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_punctata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/136175628",
+     "author": "(c) James Bailey, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cuban gambusia"
    }
   },
   {
@@ -200148,7 +200574,20 @@
     "gbifKey": 2350636
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_krumholzi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/380943111",
+     "author": "(c) Micah Shively, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "San Felipe Gambusia"
    }
   },
   {
@@ -200164,7 +200603,20 @@
     "gbifKey": 2350637
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_xanthosoma.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/194633406",
+     "author": "(c) Sequoia Janirella Wrens, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cayman Gambusia"
    }
   },
   {
@@ -200180,7 +200632,20 @@
     "gbifKey": 2350638
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_gaigei.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/143840072",
+     "author": "(c) James Bailey, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Big Bend gambusia"
    }
   },
   {
@@ -200196,7 +200661,20 @@
     "gbifKey": 2350639
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_marshi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/247179488",
+     "author": "(c) Martin Gil Gallo, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "robust gambusia"
    }
   },
   {
@@ -200212,7 +200690,20 @@
     "gbifKey": 2350642
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_hispaniolae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/167642642",
+     "author": "(c) Zac Peterson, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Hispaniolan Gambusia"
    }
   },
   {
@@ -200244,7 +200735,20 @@
     "gbifKey": 2350647
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_yucatana.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/353594718",
+     "author": "(c) Evangelina Camargo R, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Yucatan gambusia"
    }
   },
   {
@@ -200628,7 +201132,20 @@
     "gbifKey": 4284409
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_kongoranensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/8778687",
+     "author": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Kongoro Lampeye"
    }
   },
   {
@@ -200660,7 +201177,17 @@
     "gbifKey": 4284411
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_myaposae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/44586574",
+     "author": "(c) Mahomed Desai, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
    }
   },
   {
@@ -200692,7 +201219,20 @@
     "gbifKey": 4284413
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_centralis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/303714041",
+     "author": "(c) Gina Walsh, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Central East African lampeye"
    }
   },
   {
@@ -200724,7 +201264,20 @@
     "gbifKey": 4284415
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_lacustris.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/340917227",
+     "author": "(c) janarve, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Kibiti Lampeye"
    }
   },
   {
@@ -200804,7 +201357,20 @@
     "gbifKey": 4284421
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_katangae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/11030911",
+     "author": "(c) Ricky Taylor, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Lulua River lampeye"
    }
   },
   {
@@ -203044,7 +203610,20 @@
     "gbifKey": 5203831
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_vittata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/93854612",
+     "author": "(c) uwkwaj, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cuban limia"
    }
   },
   {
@@ -203124,7 +203703,20 @@
     "gbifKey": 5203839
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_perugiae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/36340709",
+     "author": "(c) Martin Reith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Perugia’s Limia"
    }
   },
   {
@@ -203172,7 +203764,17 @@
     "gbifKey": 5203846
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_dominicensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/32985479",
+     "author": "(c) Martin Reith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -203204,7 +203806,20 @@
     "gbifKey": 5203848
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_melanonotata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/16245932",
+     "author": "(c) Debbie Baker, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Blackbanded Limia"
    }
   },
   {
@@ -203252,7 +203867,20 @@
     "gbifKey": 5203852
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_zonata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/12230618",
+     "author": "(c) Patricia Torres Pineda, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Striped Limia"
    }
   },
   {
@@ -203268,7 +203896,20 @@
     "gbifKey": 5203853
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_nigrofasciata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/27269207",
+     "author": "(c) Patricia Torres Pineda, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Humpback Limia"
    }
   },
   {
@@ -203316,7 +203957,20 @@
     "gbifKey": 5203858
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_pauciradiata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/265528060",
+     "author": "(c) Patrick, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Few-Rayed Limia"
    }
   },
   {
@@ -203364,7 +204018,20 @@
     "gbifKey": 5203861
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_sulphurophila.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/101209302",
+     "author": "(c) katherine_marie_perez_taveras, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Sulphur Limia"
    }
   },
   {
@@ -203924,7 +204591,20 @@
     "gbifKey": 5852207
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_zarskei.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/84356231",
+     "author": "(c) Leonardo Hernández Escudero, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Chihuahua Mosquitofish"
    }
   },
   {
@@ -207300,7 +207980,17 @@
     "gbifKey": 7871277
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Hylopanchax_paucisquamatus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/225933282",
+     "author": "(c) Gwili Gibbon, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -209060,7 +209750,20 @@
     "gbifKey": 9238411
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_bukobanus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "http://www.inaturalist.org/observations/625561",
+     "author": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Bukoba lampeye"
    }
   },
   {
@@ -211348,7 +212051,20 @@
     "gbifKey": 11170507
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_pygmaeus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/30227912",
+     "author": "(c) Wilderness Safaris Botswana - Conservation Team, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Pygmy topminnow"
    }
   },
   {

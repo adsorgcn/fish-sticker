@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by adsorgcn, CC BY 4.0",
- "count": 26,
+ "count": 82,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -211,6 +211,454 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_brevirostratus.webp",
    "page": "https://fishalbum.com/fish/cnesterodon-brevirostratus/"
+  },
+  {
+   "id": "Cnesterodon_decemmaculatus",
+   "scientificName": "Cnesterodon decemmaculatus",
+   "en": "Livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_decemmaculatus.webp",
+   "page": "https://fishalbum.com/fish/cnesterodon-decemmaculatus/"
+  },
+  {
+   "id": "Cnesterodon_raddai",
+   "scientificName": "Cnesterodon raddai",
+   "en": "Live-bearing Killifish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Cnesterodon_raddai.webp",
+   "page": "https://fishalbum.com/fish/cnesterodon-raddai/"
+  },
+  {
+   "id": "Fluviphylax_simplex",
+   "scientificName": "Fluviphylax simplex",
+   "en": "Miniature killifish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Fluviphylax_simplex.webp",
+   "page": "https://fishalbum.com/fish/fluviphylax-simplex/"
+  },
+  {
+   "id": "Gambusia_beebei",
+   "scientificName": "Gambusia beebei",
+   "en": "Miragoane Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_beebei.webp",
+   "page": "https://fishalbum.com/fish/gambusia-beebei/"
+  },
+  {
+   "id": "Gambusia_clarkhubbsi",
+   "scientificName": "Gambusia clarkhubbsi",
+   "en": "San Felipe gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_clarkhubbsi.webp",
+   "page": "https://fishalbum.com/fish/gambusia-clarkhubbsi/"
+  },
+  {
+   "id": "Gambusia_gaigei",
+   "scientificName": "Gambusia gaigei",
+   "en": "Big Bend gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_gaigei.webp",
+   "page": "https://fishalbum.com/fish/gambusia-gaigei/"
+  },
+  {
+   "id": "Gambusia_geiseri",
+   "scientificName": "Gambusia geiseri",
+   "en": "largespring gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_geiseri.webp",
+   "page": "https://fishalbum.com/fish/gambusia-geiseri/"
+  },
+  {
+   "id": "Gambusia_hispaniolae",
+   "scientificName": "Gambusia hispaniolae",
+   "en": "Hispaniolan Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_hispaniolae.webp",
+   "page": "https://fishalbum.com/fish/gambusia-hispaniolae/"
+  },
+  {
+   "id": "Gambusia_holbrooki",
+   "scientificName": "Gambusia holbrooki",
+   "en": "Eastern mosquitofish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_holbrooki.webp",
+   "page": "https://fishalbum.com/fish/gambusia-holbrooki/"
+  },
+  {
+   "id": "Gambusia_krumholzi",
+   "scientificName": "Gambusia krumholzi",
+   "en": "San Felipe Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_krumholzi.webp",
+   "page": "https://fishalbum.com/fish/gambusia-krumholzi/"
+  },
+  {
+   "id": "Gambusia_luma",
+   "scientificName": "Gambusia luma",
+   "en": "Sleek Mosquitofish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_luma.webp",
+   "page": "https://fishalbum.com/fish/gambusia-luma/"
+  },
+  {
+   "id": "Gambusia_manni",
+   "scientificName": "Gambusia manni",
+   "en": "Bahama gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_manni.webp",
+   "page": "https://fishalbum.com/fish/gambusia-manni/"
+  },
+  {
+   "id": "Gambusia_marshi",
+   "scientificName": "Gambusia marshi",
+   "en": "robust gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_marshi.webp",
+   "page": "https://fishalbum.com/fish/gambusia-marshi/"
+  },
+  {
+   "id": "Gambusia_nicaraguensis",
+   "scientificName": "Gambusia nicaraguensis",
+   "en": "Mosquito fish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_nicaraguensis.webp",
+   "page": "https://fishalbum.com/fish/gambusia-nicaraguensis/"
+  },
+  {
+   "id": "Gambusia_nobilis",
+   "scientificName": "Gambusia nobilis",
+   "en": "Pecos gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_nobilis.webp",
+   "page": "https://fishalbum.com/fish/gambusia-nobilis/"
+  },
+  {
+   "id": "Gambusia_panuco",
+   "scientificName": "Gambusia panuco",
+   "en": "Panuco gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_panuco.webp",
+   "page": "https://fishalbum.com/fish/gambusia-panuco/"
+  },
+  {
+   "id": "Gambusia_pseudopunctata",
+   "scientificName": "Gambusia pseudopunctata",
+   "en": "Tiburon Peninsula Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_pseudopunctata.webp",
+   "page": "https://fishalbum.com/fish/gambusia-pseudopunctata/"
+  },
+  {
+   "id": "Gambusia_punctata",
+   "scientificName": "Gambusia punctata",
+   "en": "Cuban gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_punctata.webp",
+   "page": "https://fishalbum.com/fish/gambusia-punctata/"
+  },
+  {
+   "id": "Gambusia_puncticulata",
+   "scientificName": "Gambusia puncticulata",
+   "en": "Caribbean gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_puncticulata.webp",
+   "page": "https://fishalbum.com/fish/gambusia-puncticulata/"
+  },
+  {
+   "id": "Gambusia_regani",
+   "scientificName": "Gambusia regani",
+   "en": "Forlon gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_regani.webp",
+   "page": "https://fishalbum.com/fish/gambusia-regani/"
+  },
+  {
+   "id": "Gambusia_rhizophorae",
+   "scientificName": "Gambusia rhizophorae",
+   "en": "mangrove gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_rhizophorae.webp",
+   "page": "https://fishalbum.com/fish/gambusia-rhizophorae/"
+  },
+  {
+   "id": "Gambusia_senilis",
+   "scientificName": "Gambusia senilis",
+   "en": "Blotched Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_senilis.webp",
+   "page": "https://fishalbum.com/fish/gambusia-senilis/"
+  },
+  {
+   "id": "Gambusia_sexradiata",
+   "scientificName": "Gambusia sexradiata",
+   "en": "Teardrop Mosquito",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_sexradiata.webp",
+   "page": "https://fishalbum.com/fish/gambusia-sexradiata/"
+  },
+  {
+   "id": "Gambusia_speciosa",
+   "scientificName": "Gambusia speciosa",
+   "en": "Tex-Mex Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_speciosa.webp",
+   "page": "https://fishalbum.com/fish/gambusia-speciosa/"
+  },
+  {
+   "id": "Gambusia_vittata",
+   "scientificName": "Gambusia vittata",
+   "en": "Gulf Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_vittata.webp",
+   "page": "https://fishalbum.com/fish/gambusia-vittata/"
+  },
+  {
+   "id": "Gambusia_wrayi",
+   "scientificName": "Gambusia wrayi",
+   "en": "Jamaica Mosquitofish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_wrayi.webp",
+   "page": "https://fishalbum.com/fish/gambusia-wrayi/"
+  },
+  {
+   "id": "Gambusia_xanthosoma",
+   "scientificName": "Gambusia xanthosoma",
+   "en": "Cayman Gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_xanthosoma.webp",
+   "page": "https://fishalbum.com/fish/gambusia-xanthosoma/"
+  },
+  {
+   "id": "Gambusia_yucatana",
+   "scientificName": "Gambusia yucatana",
+   "en": "Yucatan gambusia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_yucatana.webp",
+   "page": "https://fishalbum.com/fish/gambusia-yucatana/"
+  },
+  {
+   "id": "Gambusia_zarskei",
+   "scientificName": "Gambusia zarskei",
+   "en": "Chihuahua Mosquitofish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Gambusia_zarskei.webp",
+   "page": "https://fishalbum.com/fish/gambusia-zarskei/"
+  },
+  {
+   "id": "Girardinus_microdactylus",
+   "scientificName": "Girardinus microdactylus",
+   "en": "smallfinger topminnow",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Girardinus_microdactylus.webp",
+   "page": "https://fishalbum.com/fish/girardinus-microdactylus/"
+  },
+  {
+   "id": "Girardinus_uninotatus",
+   "scientificName": "Girardinus uninotatus",
+   "en": "singlespot topminnow",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Girardinus_uninotatus.webp",
+   "page": "https://fishalbum.com/fish/girardinus-uninotatus/"
+  },
+  {
+   "id": "Heterandria_formosa",
+   "scientificName": "Heterandria formosa",
+   "en": "Dwarf Top Minnow",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Heterandria_formosa.webp",
+   "page": "https://fishalbum.com/fish/heterandria-formosa/"
+  },
+  {
+   "id": "Heterandria_tuxtlaensis",
+   "scientificName": "Heterandria tuxtlaensis",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Heterandria_tuxtlaensis.webp",
+   "page": "https://fishalbum.com/fish/heterandria-tuxtlaensis/"
+  },
+  {
+   "id": "Hylopanchax_paucisquamatus",
+   "scientificName": "Hylopanchax paucisquamatus",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Hylopanchax_paucisquamatus.webp",
+   "page": "https://fishalbum.com/fish/hylopanchax-paucisquamatus/"
+  },
+  {
+   "id": "Hypsopanchax_platysternus",
+   "scientificName": "Hypsopanchax platysternus",
+   "en": "Zaire lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Hypsopanchax_platysternus.webp",
+   "page": "https://fishalbum.com/fish/hypsopanchax-platysternus/"
+  },
+  {
+   "id": "Lacustricola_bukobanus",
+   "scientificName": "Lacustricola bukobanus",
+   "en": "Bukoba lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_bukobanus.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-bukobanus/"
+  },
+  {
+   "id": "Lacustricola_centralis",
+   "scientificName": "Lacustricola centralis",
+   "en": "Central East African lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_centralis.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-centralis/"
+  },
+  {
+   "id": "Lacustricola_katangae",
+   "scientificName": "Lacustricola katangae",
+   "en": "Lulua River lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_katangae.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-katangae/"
+  },
+  {
+   "id": "Lacustricola_kongoranensis",
+   "scientificName": "Lacustricola kongoranensis",
+   "en": "Kongoro Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_kongoranensis.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-kongoranensis/"
+  },
+  {
+   "id": "Lacustricola_lacustris",
+   "scientificName": "Lacustricola lacustris",
+   "en": "Kibiti Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_lacustris.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-lacustris/"
+  },
+  {
+   "id": "Lacustricola_myaposae",
+   "scientificName": "Lacustricola myaposae",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_myaposae.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-myaposae/"
+  },
+  {
+   "id": "Lacustricola_pumilus",
+   "scientificName": "Lacustricola pumilus",
+   "en": "Tanganyika Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_pumilus.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-pumilus/"
+  },
+  {
+   "id": "Lacustricola_pygmaeus",
+   "scientificName": "Lacustricola pygmaeus",
+   "en": "Pygmy topminnow",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_pygmaeus.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-pygmaeus/"
+  },
+  {
+   "id": "Lamprichthys_tanganicanus",
+   "scientificName": "Lamprichthys tanganicanus",
+   "en": "Tanganyika Killifhish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lamprichthys_tanganicanus.webp",
+   "page": "https://fishalbum.com/fish/lamprichthys-tanganicanus/"
+  },
+  {
+   "id": "Limia_dominicensis",
+   "scientificName": "Limia dominicensis",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_dominicensis.webp",
+   "page": "https://fishalbum.com/fish/limia-dominicensis/"
+  },
+  {
+   "id": "Limia_melanonotata",
+   "scientificName": "Limia melanonotata",
+   "en": "Blackbanded Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_melanonotata.webp",
+   "page": "https://fishalbum.com/fish/limia-melanonotata/"
+  },
+  {
+   "id": "Limia_nigrofasciata",
+   "scientificName": "Limia nigrofasciata",
+   "en": "Humpback Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_nigrofasciata.webp",
+   "page": "https://fishalbum.com/fish/limia-nigrofasciata/"
+  },
+  {
+   "id": "Limia_pauciradiata",
+   "scientificName": "Limia pauciradiata",
+   "en": "Few-Rayed Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_pauciradiata.webp",
+   "page": "https://fishalbum.com/fish/limia-pauciradiata/"
+  },
+  {
+   "id": "Limia_perugiae",
+   "scientificName": "Limia perugiae",
+   "en": "Perugia’s Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_perugiae.webp",
+   "page": "https://fishalbum.com/fish/limia-perugiae/"
+  },
+  {
+   "id": "Limia_sulphurophila",
+   "scientificName": "Limia sulphurophila",
+   "en": "Sulphur Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_sulphurophila.webp",
+   "page": "https://fishalbum.com/fish/limia-sulphurophila/"
+  },
+  {
+   "id": "Limia_vittata",
+   "scientificName": "Limia vittata",
+   "en": "Cuban limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_vittata.webp",
+   "page": "https://fishalbum.com/fish/limia-vittata/"
+  },
+  {
+   "id": "Limia_zonata",
+   "scientificName": "Limia zonata",
+   "en": "Striped Limia",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Limia_zonata.webp",
+   "page": "https://fishalbum.com/fish/limia-zonata/"
+  },
+  {
+   "id": "Micropanchax_antinorii",
+   "scientificName": "Micropanchax antinorii",
+   "en": "Black Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_antinorii.webp",
+   "page": "https://fishalbum.com/fish/micropanchax-antinorii/"
+  },
+  {
+   "id": "Micropanchax_johnstoni",
+   "scientificName": "Micropanchax johnstoni",
+   "en": "Johnston's Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_johnstoni.webp",
+   "page": "https://fishalbum.com/fish/micropanchax-johnstoni/"
+  },
+  {
+   "id": "Micropanchax_loati",
+   "scientificName": "Micropanchax loati",
+   "en": "Nile Jewel Cichlid",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_loati.webp",
+   "page": "https://fishalbum.com/fish/micropanchax-loati/"
+  },
+  {
+   "id": "Micropanchax_pfaffi",
+   "scientificName": "Micropanchax pfaffi",
+   "en": "Pfaff's Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropanchax_pfaffi.webp",
+   "page": "https://fishalbum.com/fish/micropanchax-pfaffi/"
   }
  ]
 }
