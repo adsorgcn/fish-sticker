@@ -196387,7 +196387,20 @@
     "gbifKey": 2349742
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phallichthys_amates.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/332037909",
+     "author": "(c) Jo Jiménez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Merry Widow"
    }
   },
   {
@@ -196403,7 +196416,20 @@
     "gbifKey": 2349749
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phallichthys_fairweatheri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/6299860",
+     "author": "(c) nicolaesofiabossi, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Picotee Livebearer"
    }
   },
   {
@@ -197068,7 +197094,20 @@
     "gbifKey": 2350099
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_elachistos.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/140409993",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Córrego Toothcarp"
    }
   },
   {
@@ -197148,7 +197187,20 @@
     "gbifKey": 2350104
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_reisi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/309156384",
+     "author": "(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
@@ -197164,7 +197216,20 @@
     "gbifKey": 2350105
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_caudimaculatus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/411532710",
+     "author": "(c) Tom Ferguson, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Caudo"
    }
   },
   {
@@ -197196,7 +197261,20 @@
     "gbifKey": 2350109
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_harpagos.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/156165368",
+     "author": "(c) Jean Martins, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Brazilian Livebearer"
    }
   },
   {
@@ -197260,7 +197338,20 @@
     "gbifKey": 2350113
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_spiloura.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/190859109",
+     "author": "(c) Rony Ristow, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
@@ -197356,7 +197447,20 @@
     "gbifKey": 2350119
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloceros_anisophallos.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/29997788",
+     "author": "(c) Diogo Luiz, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
@@ -197388,7 +197492,20 @@
     "gbifKey": 2350122
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Phalloptychus_januarius.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/195125821",
+     "author": "(c) mavc, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Barred Millionfish"
    }
   },
   {
@@ -198122,7 +198239,17 @@
     "gbifKey": 2350238
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Plataplochilus_cabindae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/203742755",
+     "author": "(c) Gina Walsh, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -198954,7 +199081,20 @@
     "gbifKey": 2350408
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Neoheterandria_tridentiger.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/168432913",
+     "author": "(c) Mabelin, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Nail Toothcarp"
    }
   },
   {
@@ -198986,7 +199126,20 @@
     "gbifKey": 2350411
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Neoheterandria_cana.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/417707719",
+     "author": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cana Toothcarp"
    }
   },
   {
@@ -199255,7 +199408,20 @@
     "gbifKey": 2350458
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_retropinna.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/259391778",
+     "author": "(c) Amy Deacon, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Buroca Toothcarp"
    }
   },
   {
@@ -199271,7 +199437,20 @@
     "gbifKey": 2350460
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_pleurospilus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/70712486",
+     "author": "(c) Rene Villanueva, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Largespot Livebearer"
    }
   },
   {
@@ -199287,7 +199466,20 @@
     "gbifKey": 2350462
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_monacha.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/319296356",
+     "author": "(c) jorgeortizv, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Headwater Livebearer"
    }
   },
   {
@@ -199351,7 +199543,20 @@
     "gbifKey": 2350470
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_occidentalis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/377287576",
+     "author": "(c) josephrlee, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Gila topminnow"
    }
   },
   {
@@ -199367,7 +199572,20 @@
     "gbifKey": 2350473
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_presidionis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/211062449",
+     "author": "(c) Sinaloa Silvestre, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Sinaloa Livebearer"
    }
   },
   {
@@ -199383,7 +199601,20 @@
     "gbifKey": 2350476
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_balsas.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/146577105",
+     "author": "(c) Miguel Garcia, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Balsas Livebearer"
    }
   },
   {
@@ -199399,7 +199630,20 @@
     "gbifKey": 2350479
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_prolifica.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/344750791",
+     "author": "(c) Marco Polo amarillas vargas, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "blackstripe livebearer"
    }
   },
   {
@@ -199415,7 +199659,20 @@
     "gbifKey": 2350480
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_catemaco.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/61267345",
+     "author": "(c) Francisco Jose Gomez Marin, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Catemaco Livebearer"
    }
   },
   {
@@ -199447,7 +199704,20 @@
     "gbifKey": 2350484
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_fasciata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/220162184",
+     "author": "(c) Kevin Meza, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "San Jeronimo livebearer"
    }
   },
   {
@@ -199495,7 +199765,20 @@
     "gbifKey": 2350489
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_latidens.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/330521408",
+     "author": "(c) José Ramón Velázquez Granados, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "lowland livebearer"
    }
   },
   {
@@ -199527,7 +199810,20 @@
     "gbifKey": 2350493
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_paucimaculata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/255663350",
+     "author": "(c) Lukas Zangl, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Few-spotted Toothcarp"
    }
   },
   {
@@ -199543,7 +199839,20 @@
     "gbifKey": 2350494
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_baenschi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/401330669",
+     "author": "(c) ELENA JAZIRY LARIOS TORRES, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Golden Livebearer"
    }
   },
   {
@@ -199559,7 +199868,20 @@
     "gbifKey": 2350495
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_santaelena.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/357948416",
+     "author": "(c) Jo Jiménez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Santa Elena Livebearer"
    }
   },
   {
@@ -199575,7 +199897,20 @@
     "gbifKey": 2350496
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_elongata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/388684098",
+     "author": "(c) jawn, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Elongate Toothcarp"
    }
   },
   {
@@ -199591,7 +199926,20 @@
     "gbifKey": 2350500
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_infans.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/304380486",
+     "author": "(c) Jesús Moreno Navarro, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Lerma Livebearer"
    }
   },
   {
@@ -199607,7 +199955,20 @@
     "gbifKey": 2350503
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_gracilis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/380110462",
+     "author": "(c) Iván Trinidad Ahumada Carrillo, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Porthole Livebearer"
    }
   },
   {
@@ -199623,7 +199984,20 @@
     "gbifKey": 2350507
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_lucida.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/252042459",
+     "author": "(c) Jorge H. Valdez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Clearfin Livebearer"
    }
   },
   {
@@ -203114,7 +203488,20 @@
     "gbifKey": 5203742
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_caucana.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/143369045",
+     "author": "(c) Miguel Diaz Anaya, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cauca Molly"
    }
   },
   {
@@ -203146,7 +203533,20 @@
     "gbifKey": 5203744
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_maylandi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/221941095",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Balsas Molly"
    }
   },
   {
@@ -203162,8 +203562,22 @@
     "gbifKey": 5203748
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_sphenops.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/334578712",
+     "author": "(c) Daniel Pineda Vera, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Balloon Molly"
+   },
+   "zh": "黑花鱂"
   },
   {
    "id": "Poecilia_teresae",
@@ -203194,8 +203608,22 @@
     "gbifKey": 5203752
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_latipinna.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/73872796",
+     "author": "(c) Kai Squires, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Dalmatian Lyretail Molly"
+   },
+   "zh": "摩利魚"
   },
   {
    "id": "Poecilia_velifera",
@@ -203210,8 +203638,22 @@
     "gbifKey": 5203757
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_velifera.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/327446623",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Mexican sailfin molly"
+   },
+   "zh": "帆鰭花鱂"
   },
   {
    "id": "Poecilia_orri",
@@ -203226,7 +203668,20 @@
     "gbifKey": 5203768
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_orri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/25838607",
+     "author": "(c) Christine Loew, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "mangrove molly"
    }
   },
   {
@@ -203258,7 +203713,20 @@
     "gbifKey": 5203780
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_latipunctata.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/395140930",
+     "author": "(c) Juan C. Reyes C., some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Broadspotted Molly"
    }
   },
   {
@@ -203274,7 +203742,20 @@
     "gbifKey": 5203781
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_gillii.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/335752945",
+     "author": "(c) Bradley Rasmussen, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Gill's Molly"
    }
   },
   {
@@ -203290,7 +203771,20 @@
     "gbifKey": 5203783
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_formosa.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/254441410",
+     "author": "(c) Jon McIntyre, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Amazon molly"
    }
   },
   {
@@ -203306,7 +203800,20 @@
     "gbifKey": 5203785
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_butleri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/24411440",
+     "author": "(c) Gilberto Ponce Tejeda, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Pacific Molly"
    }
   },
   {
@@ -203354,7 +203861,20 @@
     "gbifKey": 5203788
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_salvatoris.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/362677030",
+     "author": "(c) David Rodríguez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Liberty Molly"
    }
   },
   {
@@ -203370,7 +203890,20 @@
     "gbifKey": 5203789
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_wingei.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/104178975",
+     "author": "(c) Aleksandr_Levon, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Campoma Guppy"
    }
   },
   {
@@ -203386,7 +203919,20 @@
     "gbifKey": 5203790
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_elegans.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/18697899",
+     "author": "(c) Patricia Torres Pineda, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Elegant Molly"
    }
   },
   {
@@ -203402,7 +203948,20 @@
     "gbifKey": 5203791
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_hispaniolana.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/48227818",
+     "author": "(c) Patricia Torres Pineda, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Hispaniola molly"
    }
   },
   {
@@ -203514,7 +204073,20 @@
     "gbifKey": 5203800
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_koperi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/416568355",
+     "author": "(c) José Riera, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Curipe Toothcarp"
    }
   },
   {
@@ -203530,7 +204102,20 @@
     "gbifKey": 5203801
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_catemaconis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/149181859",
+     "author": "(c) Sergio Tellez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Bicolor Molly"
    }
   },
   {
@@ -203562,7 +204147,20 @@
     "gbifKey": 5203803
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_vandepolli.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/30310154",
+     "author": "(c) Eric Knight, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Island Molly"
    }
   },
   {
@@ -203578,7 +204176,20 @@
     "gbifKey": 5203804
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_kykesis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/219514694",
+     "author": "(c) Ethan Christopher, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Topknot Molly"
    }
   },
   {
@@ -203790,7 +204401,20 @@
     "gbifKey": 5203847
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_dominicensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/32985479",
+     "author": "(c) Martin Reith, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "domingo molly"
    }
   },
   {
@@ -204111,7 +204735,17 @@
     "gbifKey": 5203900
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropoecilia_bifurca.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/396231042",
+     "author": "(c) BOILEDIEU, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -204143,7 +204777,17 @@
     "gbifKey": 5203905
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Micropoecilia_picta.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/400100173",
+     "author": "(c) Saifudeen Muhammad, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -204159,7 +204803,20 @@
     "gbifKey": 5203911
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_parae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/367572892",
+     "author": "(c) David Zipper, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Two-spot Live Bearer"
    }
   },
   {
@@ -204652,7 +205309,20 @@
     "gbifKey": 5962354
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_sarrafae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/322420178",
+     "author": "(c) parnaibensis, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Jandira Toothcarp"
    }
   },
   {
@@ -205068,7 +205738,20 @@
     "gbifKey": 6165439
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_hondurensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/365952231",
+     "author": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Honduran Molly"
    }
   },
   {
@@ -208566,7 +209249,20 @@
     "gbifKey": 8341124
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_vivipara.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/272799045",
+     "author": "(c) thiagolyra, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Livebearer"
    }
   },
   {
@@ -208694,7 +209390,20 @@
     "gbifKey": 8400492
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poecilia_mexicana.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/250865867",
+     "author": "(c) Fabián A. Sibaja Araya, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cave Molly"
    }
   },
   {
@@ -211315,7 +212024,20 @@
     "gbifKey": 10800771
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_jackschultzi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/32031868",
+     "author": "(c) Eric Hough, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Rio Concepcion Topminnow"
    }
   },
   {
