@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker: the pilot set — betta, guppy, neon tetra, angelfish, goldfish, zebrafish, ram, corydoras, clownfish" width="100%">
 
-**adsorgcn が公開する世界の観賞魚ステッカーライブラリ：世界の統一分類（Catalogue of Life）に沿って整理した観賞魚を、1種につき1枚の白フチステッカーにし、多言語の魚名と分布・習性・飼育データを付けたもの。[中文說明 →](README.zh-Hans.md)**
+**iLang Inc. が公開する世界の観賞魚ステッカーライブラリ：世界の統一分類（Catalogue of Life）に沿って整理した観賞魚を、1種につき1枚の白フチステッカーにし、多言語の魚名と分布・習性・飼育データを付けたもの。[中文說明 →](README.zh-Hans.md)**
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **コンパニオンサイト：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album サイトは準備中です。現在、ライブラリはこのリポジトリにあります。
 
 
-[adsorgcn](https://github.com/adsorgcn) によるプロジェクト。本ライブラリは [Catalogue of Life](https://www.catalogueoflife.org/)（GBIF Backbone 経由）に従い、すべての魚名を魚類の学名の権威である [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) と照合しながら、1種ずつ構築しています。これは鳥類における AviList と同じ役割です。パイロットセットは、淡水と海水にまたがる、最もよく飼育される水槽魚 12 種（6目9科）を収録しています。データ内のすべての種には、分類・名前・データベース横断 ID・原産地、そしてアクアリストが使える飼育データという構造化データがあり、完成した種にはすべてステッカーがあります。
+[iLang Inc.](https://ilang.ai) によるプロジェクト。本ライブラリは [Catalogue of Life](https://www.catalogueoflife.org/)（GBIF Backbone 経由）に従い、すべての魚名を魚類の学名の権威である [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) と照合しながら、1種ずつ構築しています。これは鳥類における AviList と同じ役割です。パイロットセットは、淡水と海水にまたがる、最もよく飼育される水槽魚 12 種（6目9科）を収録しています。データ内のすべての種には、分類・名前・データベース横断 ID・原産地、そしてアクアリストが使える飼育データという構造化データがあり、完成した種にはすべてステッカーがあります。
 
 > **パイロットリリース（v0.2.0）。** データには 12 種が収録され、ステッカーは 9 枚完成しています（レビュー済みの `final` が 8 枚、`draft` が 1 枚）。この README の数値は、今日の [`data/`](data/) の実数であり、バッチごとに増えていきます。構造・ライセンス・パイプラインは確定済みで、若いのはカバー範囲だけです。
 

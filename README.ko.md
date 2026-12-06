@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker: the pilot set — betta, guppy, neon tetra, angelfish, goldfish, zebrafish, ram, corydoras, clownfish" width="100%">
 
-**adsorgcn이 공개한 세계 관상어 스티커 라이브러리: 세계 통일 분류(Catalogue of Life)에 따라 정리한 관상어를 종마다 흰 테두리 스티커 한 장으로 만들고, 다국어 물고기 이름과 분포·습성·사육 데이터를 붙였다. [中文說明 →](README.zh-Hans.md)**
+**iLang Inc.에서 공개한 세계 관상어 스티커 라이브러리: 세계 통일 분류(Catalogue of Life)에 따라 정리한 관상어를 종마다 흰 테두리 스티커 한 장으로 만들고, 다국어 물고기 이름과 분포·습성·사육 데이터를 붙였다. [中文說明 →](README.zh-Hans.md)**
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **컴패니언 사이트: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Fish Album 사이트는 준비 중입니다. 현재 라이브러리는 이 저장소에 있습니다.
 
 
-[adsorgcn](https://github.com/adsorgcn)이 만들었습니다. 이 라이브러리는 [Catalogue of Life](https://www.catalogueoflife.org/)(GBIF Backbone 경유)를 따르고, 모든 물고기 이름을 어류 학명의 권위인 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp)와 대조하면서 종 단위로 구축되고 있습니다. 조류에서 AviList가 맡는 바로 그 역할입니다. 파일럿 세트는 담수와 해수를 아울러 가장 많이 길러지는 수조 어종 12종(6목 9과)을 다룹니다. 데이터의 모든 종에는 분류, 이름, 데이터베이스 간 ID, 원산지, 그리고 아쿠아리스트가 쓸 수 있는 사육 데이터라는 구조화된 데이터가 있고, 완성된 종마다 스티커가 있습니다.
+[iLang Inc.](https://ilang.ai)에서 만들었습니다. 이 라이브러리는 [Catalogue of Life](https://www.catalogueoflife.org/)(GBIF Backbone 경유)를 따르고, 모든 물고기 이름을 어류 학명의 권위인 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp)와 대조하면서 종 단위로 구축되고 있습니다. 조류에서 AviList가 맡는 바로 그 역할입니다. 파일럿 세트는 담수와 해수를 아울러 가장 많이 길러지는 수조 어종 12종(6목 9과)을 다룹니다. 데이터의 모든 종에는 분류, 이름, 데이터베이스 간 ID, 원산지, 그리고 아쿠아리스트가 쓸 수 있는 사육 데이터라는 구조화된 데이터가 있고, 완성된 종마다 스티커가 있습니다.
 
 > **파일럿 릴리스(v0.2.0).** 데이터에는 12종이 들어 있고, 스티커는 9장이 만들어졌습니다(검토를 통과한 `final` 8장, `draft` 1장). 이 README의 숫자는 오늘 [`data/`](data/)에 있는 실제 숫자이며 배치마다 늘어납니다. 구조, 라이선스, 파이프라인은 확정됐고, 어린 것은 커버리지뿐입니다.
 

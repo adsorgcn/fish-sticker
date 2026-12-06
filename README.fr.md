@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker : l'ensemble pilote — betta, guppy, tétra néon, scalaire, poisson rouge, danio zébré, ramirezi, corydoras, poisson-clown" width="100%">
 
-**La bibliothèque ouverte d'autocollants de poissons d'ornement du monde entier par adsorgcn : des poissons d'ornement organisés selon la classification mondiale unifiée (Catalogue of Life), un autocollant à bord blanc par espèce, avec des noms de poissons en plusieurs langues et des données sur la répartition, le comportement et l'entretien. [Description en chinois →](README.zh-Hans.md)**
+**La bibliothèque ouverte d'autocollants de poissons d'ornement du monde entier par iLang Inc. : des poissons d'ornement organisés selon la classification mondiale unifiée (Catalogue of Life), un autocollant à bord blanc par espèce, avec des noms de poissons en plusieurs langues et des données sur la répartition, le comportement et l'entretien. [Description en chinois →](README.zh-Hans.md)**
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **Site compagnon : [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Le site Fish Album est en construction ; aujourd'hui, la bibliothèque vit ici, dans ce dépôt.
 
 
-Par [adsorgcn](https://github.com/adsorgcn). Cette bibliothèque se construit espèce par espèce, en suivant le [Catalogue of Life](https://www.catalogueoflife.org/) (via le GBIF Backbone), chaque nom de poisson étant recoupé avec [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), l'autorité pour les noms de poissons — le même rôle qu'AviList joue pour les oiseaux. L'ensemble pilote couvre 12 des espèces d'aquarium les plus maintenues, réparties sur 6 ordres et 9 familles, d'eau douce et marines. Chaque espèce des données dispose de données structurées : taxonomie, noms, identifiants inter-bases, origine et données d'entretien utilisables par un aquariophile ; chaque espèce terminée a un autocollant.
+Par [iLang Inc.](https://ilang.ai). Cette bibliothèque se construit espèce par espèce, en suivant le [Catalogue of Life](https://www.catalogueoflife.org/) (via le GBIF Backbone), chaque nom de poisson étant recoupé avec [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), l'autorité pour les noms de poissons — le même rôle qu'AviList joue pour les oiseaux. L'ensemble pilote couvre 12 des espèces d'aquarium les plus maintenues, réparties sur 6 ordres et 9 familles, d'eau douce et marines. Chaque espèce des données dispose de données structurées : taxonomie, noms, identifiants inter-bases, origine et données d'entretien utilisables par un aquariophile ; chaque espèce terminée a un autocollant.
 
 > **Version pilote (v0.2.0).** 12 espèces sont dans les données ; 9 autocollants sont réalisés (8 examinés `final`, 1 `draft`). Les chiffres de ce README sont les chiffres réels présents aujourd'hui dans [`data/`](data/) et ils grandissent à chaque lot. La structure, les licences et le pipeline sont définitifs — seule la couverture est jeune.
 

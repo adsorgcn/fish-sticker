@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker: the pilot set — betta, guppy, neon tetra, angelfish, goldfish, zebrafish, ram, corydoras, clownfish" width="100%">
 
-**adsorgcn 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。[中文说明 →](README.zh-Hans.md)**
+**iLang Inc. 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。[中文说明 →](README.zh-Hans.md)**
 
 **English** · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **Companion site: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** The Fish Album site is under construction; today the library lives here, in this repository.
 
 
-By [adsorgcn](https://github.com/adsorgcn). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Since v0.3.0 the data also carries the full fish skeleton — every accepted fish species in the GBIF Backbone, 47,216 species — as pending placeholders that are filled in family by family. Every filled species has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
+By [iLang Inc.](https://ilang.ai). This library is being built species by species, following the [Catalogue of Life](https://www.catalogueoflife.org/) (via the GBIF Backbone), with every fish name cross-checked against [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp), the authority for fish names — the same role AviList plays for birds. The pilot set covers 12 of the most-kept aquarium species across 6 orders and 9 families, freshwater and marine. Since v0.3.0 the data also carries the full fish skeleton — every accepted fish species in the GBIF Backbone, 47,216 species — as pending placeholders that are filled in family by family. Every filled species has structured data: taxonomy, names, cross-database IDs, origin, and care data an aquarist can use; every finished species has a sticker.
 
 > **Skeleton release (v0.3.0).** 47,216 species are in the data — the complete GBIF Backbone fish skeleton (63 orders, 760 families). 12 species are fully filled with stickers (11 reviewed `final`, 1 `draft`); the rest are pending placeholders. The counts in this README are the real counts in [`data/`](data/) today and grow with every batch.
 

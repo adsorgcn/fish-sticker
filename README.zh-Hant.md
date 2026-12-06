@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker: the pilot set — betta, guppy, neon tetra, angelfish, goldfish, zebrafish, ram, corydoras, clownfish" width="100%">
 
-**adsorgcn 開源的全球觀賞魚貼紙庫：按全球統一分類（Catalogue of Life）整理的觀賞魚，每種一張白邊貼紙，附多語種魚名和分布、習性、飼養數據。[中文說明 →](README.zh-Hans.md)**
+**iLang Inc. 開源的全球觀賞魚貼紙庫：按全球統一分類（Catalogue of Life）整理的觀賞魚，每種一張白邊貼紙，附多語種魚名和分布、習性、飼養數據。[中文說明 →](README.zh-Hans.md)**
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **配套網站：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album 網站仍在建設中；目前整個庫就在這個倉庫裡。
 
 
-由 [adsorgcn](https://github.com/adsorgcn) 製作。本庫逐種建立，遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（經由 GBIF Backbone），每個魚名都與魚類學名的權威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核對——它扮演的正是 AviList 對鳥類的角色。試點集涵蓋 12 種最常飼養的水族物種，跨 6 目 9 科，含淡水與海水。每個物種的數據都包含結構化數據：分類、名稱、跨資料庫 ID、原產地，以及魚友能用的飼養數據；每個已完成的物種都有一張貼紙。
+由 [iLang Inc.](https://ilang.ai) 製作。本庫逐種建立，遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（經由 GBIF Backbone），每個魚名都與魚類學名的權威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核對——它扮演的正是 AviList 對鳥類的角色。試點集涵蓋 12 種最常飼養的水族物種，跨 6 目 9 科，含淡水與海水。每個物種的數據都包含結構化數據：分類、名稱、跨資料庫 ID、原產地，以及魚友能用的飼養數據；每個已完成的物種都有一張貼紙。
 
 > **試點發布（v0.2.0）。** 數據中已有 12 個物種；已製作 9 張貼紙（8 張審核通過的 `final`、1 張 `draft`）。本 README 中的數量是今天 [`data/`](data/) 裡的真實數量，隨每個批次增長。結構、授權與管線已經定案——只有覆蓋量還年輕。
 

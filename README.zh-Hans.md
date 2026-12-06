@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker 试点集：斗鱼、孔雀鱼、霓虹灯鱼、神仙鱼、金鱼、斑马鱼、荷兰凤凰、鼠鱼、小丑鱼" width="100%">
 
-**adsorgcn 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。**
+**iLang Inc. 开源的全球观赏鱼贴纸库：按全球统一分类（Catalogue of Life）整理的观赏鱼，每种一张白边贴纸，附多语种鱼名和分布、习性、饲养数据。**
 
 [English](README.md) · **简体中文** · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **配套站点：[fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker)。** Fish Album 站点还在建设中；目前整个库就在这个仓库里。
 
 
-由 [adsorgcn](https://github.com/adsorgcn) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。自 v0.3.0 起，数据里还铺满了全量鱼类骨架——GBIF Backbone 全部已接受鱼类物种，共 47,216 种——先占位，再按科逐个填空。填完的物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
+由 [iLang Inc.](https://ilang.ai) 维护。本库逐种建设，分类遵循 [Catalogue of Life](https://www.catalogueoflife.org/)（经 GBIF Backbone），每个学名都与鱼类学名的权威 [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) 交叉核对——相当于鸟类项目里 AviList 的角色。试点集收录 12 种最常见的观赏鱼，跨 6 目 9 科，淡水海水都有。自 v0.3.0 起，数据里还铺满了全量鱼类骨架——GBIF Backbone 全部已接受鱼类物种，共 47,216 种——先占位，再按科逐个填空。填完的物种都有结构化数据：分类、多语种名、跨库 ID、原产地和能直接用的饲养数据；做完的物种都有贴纸。
 
 > **骨架版（v0.3.0）。** 数据里有 47,216 种——GBIF Backbone 全量鱼类骨架（63 目、760 科）。其中 12 种已完整填好并配贴纸（11 张审核通过 `final`，1 张 `draft`），其余为待填占位。本页所有数字都是 [`data/`](data/) 里今天的真实计数，随每批生产增长。
 

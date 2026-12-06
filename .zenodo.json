@@ -1,7 +1,7 @@
 {
  "creators": [
   {
-   "name": "adsorgcn"
+   "name": "iLang Inc."
   }
  ],
  "description": "<p>One AI-generated sticker for each ornamental aquarium fish species, with structured data: taxonomy following the Catalogue of Life / GBIF Backbone and cross-checked against Eschmeyer's Catalog of Fishes, common names, cross-database IDs (GBIF, WoRMS), origin, and editorial aquarium care data (tank size, temperature, pH, temperament, diet, difficulty). Stickers are CC BY 4.0; data is MIT except CC BY components listed in NOTICE.md. Companion site: fishalbum.com. Structure follows huashu-bird-sticker by Huashu.</p>",

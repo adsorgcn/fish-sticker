@@ -2,7 +2,7 @@
 
 <img src="previews/header.webp" alt="fish-sticker: das Pilot-Set — Kampffisch, Guppy, Neonsalmler, Skalar, Goldfisch, Zebrabärbling, Zwergbuntbarsch, Panzerwels, Clownfisch" width="100%">
 
-**adsorgcns offene Sticker-Bibliothek der Zierfische der Welt: Zierfische, geordnet nach der weltweit einheitlichen Klassifikation (Catalogue of Life), ein Sticker mit weißem Rand pro Art, mit Fischnamen in mehreren Sprachen sowie Daten zu Verbreitung, Verhalten und Pflege. [Beschreibung auf Chinesisch →](README.zh-Hans.md)**
+**Die offene Sticker-Bibliothek der Zierfische der Welt von iLang Inc.: Zierfische, geordnet nach der weltweit einheitlichen Klassifikation (Catalogue of Life), ein Sticker mit weißem Rand pro Art, mit Fischnamen in mehreren Sprachen sowie Daten zu Verbreitung, Verhalten und Pflege. [Beschreibung auf Chinesisch →](README.zh-Hans.md)**
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch** · [Português](README.pt.md) · [Русский](README.ru.md) · [العربية](README.ar.md)
 
@@ -11,7 +11,7 @@
 **Begleitwebsite: [fishalbum.com](https://fishalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=fish-sticker).** Die Fish-Album-Website ist im Aufbau; die Bibliothek lebt heute hier, in diesem Repository.
 
 
-Von [adsorgcn](https://github.com/adsorgcn). Diese Bibliothek wird Art für Art aufgebaut, nach dem [Catalogue of Life](https://www.catalogueoflife.org/) (über die GBIF Backbone), wobei jeder Fischname mit [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) abgeglichen wird, der Autorität für Fischnamen — dieselbe Rolle, die AviList für Vögel spielt. Das Pilot-Set umfasst 12 der am häufigsten gehaltenen Aquarienarten aus 6 Ordnungen und 9 Familien, Süßwasser und marin. Jede Art in den Daten hat strukturierte Daten: Taxonomie, Namen, datenbankübergreifende IDs, Herkunft und Pflegedaten, die ein Aquarianer nutzen kann; jede fertige Art hat einen Sticker.
+Von [iLang Inc.](https://ilang.ai). Diese Bibliothek wird Art für Art aufgebaut, nach dem [Catalogue of Life](https://www.catalogueoflife.org/) (über die GBIF Backbone), wobei jeder Fischname mit [Eschmeyer's Catalog of Fishes](https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp) abgeglichen wird, der Autorität für Fischnamen — dieselbe Rolle, die AviList für Vögel spielt. Das Pilot-Set umfasst 12 der am häufigsten gehaltenen Aquarienarten aus 6 Ordnungen und 9 Familien, Süßwasser und marin. Jede Art in den Daten hat strukturierte Daten: Taxonomie, Namen, datenbankübergreifende IDs, Herkunft und Pflegedaten, die ein Aquarianer nutzen kann; jede fertige Art hat einen Sticker.
 
 > **Pilot-Version (v0.2.0).** 12 Arten sind in den Daten; 9 Sticker sind gemacht (8 geprüft `final`, 1 `draft`). Die Zahlen in diesem README sind die tatsächlichen Zahlen, die heute in [`data/`](data/) stehen, und sie wachsen mit jeder Charge. Struktur, Lizenzierung und Pipeline sind endgültig — nur die Abdeckung ist jung.
 
