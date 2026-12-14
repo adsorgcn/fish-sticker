@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 138,
+ "count": 142,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1107,6 +1107,38 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_santaelena.webp",
    "page": "https://fishalbum.com/fish/poeciliopsis-santaelena/"
+  },
+  {
+   "id": "Poeciliopsis_sonoriensis",
+   "scientificName": "Poeciliopsis sonoriensis",
+   "en": "Sonora Topminnow",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_sonoriensis.webp",
+   "page": "https://fishalbum.com/fish/poeciliopsis-sonoriensis/"
+  },
+  {
+   "id": "Poeciliopsis_turneri",
+   "scientificName": "Poeciliopsis turneri",
+   "en": "Blackspotted Livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_turneri.webp",
+   "page": "https://fishalbum.com/fish/poeciliopsis-turneri/"
+  },
+  {
+   "id": "Poeciliopsis_turrubarensis",
+   "scientificName": "Poeciliopsis turrubarensis",
+   "en": "barred livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_turrubarensis.webp",
+   "page": "https://fishalbum.com/fish/poeciliopsis-turrubarensis/"
+  },
+  {
+   "id": "Poeciliopsis_viriosa",
+   "scientificName": "Poeciliopsis viriosa",
+   "en": "Chubby Livebearer",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_viriosa.webp",
+   "page": "https://fishalbum.com/fish/poeciliopsis-viriosa/"
   }
  ]
 }

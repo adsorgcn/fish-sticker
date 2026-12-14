@@ -199511,7 +199511,20 @@
     "gbifKey": 2350464
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_turrubarensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/202921210",
+     "author": "(c) Drew, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "barred livebearer"
    }
   },
   {
@@ -199688,7 +199701,20 @@
     "gbifKey": 2350481
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_sonoriensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/75485977",
+     "author": "(c) stevemerkley, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Sonora Topminnow"
    }
   },
   {
@@ -199749,7 +199775,20 @@
     "gbifKey": 2350488
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_turneri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/52388763",
+     "author": "(c) Jorge Vargas Ramírez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Blackspotted Livebearer"
    }
   },
   {
@@ -199794,7 +199833,20 @@
     "gbifKey": 2350492
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_viriosa.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/21184842",
+     "author": "(c) conabio-pj010, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Chubby Livebearer"
    }
   },
   {
