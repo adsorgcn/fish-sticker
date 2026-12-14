@@ -196660,7 +196660,20 @@
     "gbifKey": 2349816
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Aplocheilichthys_spilauchen.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/248837432",
+     "author": "(c) Curtis Hart, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "banded lampeye"
    }
   },
   {
@@ -196779,7 +196792,20 @@
     "gbifKey": 2349901
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poropanchax_normani.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/356062211",
+     "author": "(c) Khethokuhle Hlatshwayo, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Norman's Lampeye"
    }
   },
   {
@@ -197617,7 +197643,20 @@
     "gbifKey": 2350144
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapella_chamulae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/222167382",
+     "author": "(c) Ethan Christopher, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Sapphire Toothcarp"
    }
   },
   {
@@ -197649,7 +197688,20 @@
     "gbifKey": 2350147
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapella_compressa.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "http://conabio.inaturalist.org/observations/1104409",
+     "author": "(c) León Felipe, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Palenque priapella"
    }
   },
   {
@@ -198728,7 +198780,17 @@
     "gbifKey": 2350305
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_cascajalensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/247641141",
+     "author": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {
@@ -201767,7 +201829,20 @@
     "gbifKey": 4284419
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_vitschumbaensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "http://www.inaturalist.org/observations/625566",
+     "author": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Bitschumbi Lampeye"
    }
   },
   {

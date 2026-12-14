@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 142,
+ "count": 148,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1139,6 +1139,54 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Poeciliopsis_viriosa.webp",
    "page": "https://fishalbum.com/fish/poeciliopsis-viriosa/"
+  },
+  {
+   "id": "Aplocheilichthys_spilauchen",
+   "scientificName": "Aplocheilichthys spilauchen",
+   "en": "banded lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Aplocheilichthys_spilauchen.webp",
+   "page": "https://fishalbum.com/fish/aplocheilichthys-spilauchen/"
+  },
+  {
+   "id": "Brachyrhaphis_cascajalensis",
+   "scientificName": "Brachyrhaphis cascajalensis",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Brachyrhaphis_cascajalensis.webp",
+   "page": "https://fishalbum.com/fish/brachyrhaphis-cascajalensis/"
+  },
+  {
+   "id": "Lacustricola_vitschumbaensis",
+   "scientificName": "Lacustricola vitschumbaensis",
+   "en": "Bitschumbi Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Lacustricola_vitschumbaensis.webp",
+   "page": "https://fishalbum.com/fish/lacustricola-vitschumbaensis/"
+  },
+  {
+   "id": "Poropanchax_normani",
+   "scientificName": "Poropanchax normani",
+   "en": "Norman's Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Poropanchax_normani.webp",
+   "page": "https://fishalbum.com/fish/poropanchax-normani/"
+  },
+  {
+   "id": "Priapella_chamulae",
+   "scientificName": "Priapella chamulae",
+   "en": "Sapphire Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapella_chamulae.webp",
+   "page": "https://fishalbum.com/fish/priapella-chamulae/"
+  },
+  {
+   "id": "Priapella_compressa",
+   "scientificName": "Priapella compressa",
+   "en": "Palenque priapella",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapella_compressa.webp",
+   "page": "https://fishalbum.com/fish/priapella-compressa/"
   }
  ]
 }
