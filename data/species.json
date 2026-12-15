@@ -197595,7 +197595,20 @@
     "gbifKey": 2350136
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudopoecilia_festae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/191860209",
+     "author": "(c) Prefectura del Guayas, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Festa toothcarp"
    }
   },
   {
@@ -199281,7 +199294,20 @@
     "gbifKey": 2350430
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapichthys_panamensis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/267138913",
+     "author": "(c) Buckelkopfcichlide, some rights reserved (CC BY)",
+     "license": "cc-by"
+    }
+   },
+   "names": {
+    "en": "Panama Toothcarp"
    }
   },
   {
@@ -199313,7 +199339,20 @@
     "gbifKey": 2350435
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapichthys_puetzi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/339486495",
+     "author": "(c) signumnaturae, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Pütz's Toothcarp"
    }
   },
   {
@@ -204798,7 +204837,20 @@
     "gbifKey": 5203867
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Procatopus_similis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/161148444",
+     "author": "(c) Frank M. Greco, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Yellow Lampeye"
    }
   },
   {
@@ -211447,7 +211499,20 @@
     "gbifKey": 9655963
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_litoperas.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/337698845",
+     "author": "no rights reserved",
+     "license": "cc0"
+    }
+   },
+   "names": {
+    "en": "Cahabón toothcarp"
    }
   },
   {
@@ -211511,7 +211576,20 @@
     "gbifKey": 9736974
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_anzuetoi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/414206192",
+     "author": "(c) Jamy García, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Blue spotted Guatamala toothcarp"
    }
   },
   {
@@ -211607,7 +211685,20 @@
     "gbifKey": 9785958
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_jonesii.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/136091460",
+     "author": "(c) Ken A. Thompson, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Barred Killifish"
    }
   },
   {

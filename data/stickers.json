@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 148,
+ "count": 155,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1187,6 +1187,62 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapella_compressa.webp",
    "page": "https://fishalbum.com/fish/priapella-compressa/"
+  },
+  {
+   "id": "Priapichthys_panamensis",
+   "scientificName": "Priapichthys panamensis",
+   "en": "Panama Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapichthys_panamensis.webp",
+   "page": "https://fishalbum.com/fish/priapichthys-panamensis/"
+  },
+  {
+   "id": "Priapichthys_puetzi",
+   "scientificName": "Priapichthys puetzi",
+   "en": "Pütz's Toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Priapichthys_puetzi.webp",
+   "page": "https://fishalbum.com/fish/priapichthys-puetzi/"
+  },
+  {
+   "id": "Procatopus_similis",
+   "scientificName": "Procatopus similis",
+   "en": "Yellow Lampeye",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Procatopus_similis.webp",
+   "page": "https://fishalbum.com/fish/procatopus-similis/"
+  },
+  {
+   "id": "Pseudopoecilia_festae",
+   "scientificName": "Pseudopoecilia festae",
+   "en": "Festa toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudopoecilia_festae.webp",
+   "page": "https://fishalbum.com/fish/pseudopoecilia-festae/"
+  },
+  {
+   "id": "Pseudoxiphophorus_anzuetoi",
+   "scientificName": "Pseudoxiphophorus anzuetoi",
+   "en": "Blue spotted Guatamala toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_anzuetoi.webp",
+   "page": "https://fishalbum.com/fish/pseudoxiphophorus-anzuetoi/"
+  },
+  {
+   "id": "Pseudoxiphophorus_jonesii",
+   "scientificName": "Pseudoxiphophorus jonesii",
+   "en": "Barred Killifish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_jonesii.webp",
+   "page": "https://fishalbum.com/fish/pseudoxiphophorus-jonesii/"
+  },
+  {
+   "id": "Pseudoxiphophorus_litoperas",
+   "scientificName": "Pseudoxiphophorus litoperas",
+   "en": "Cahabón toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_litoperas.webp",
+   "page": "https://fishalbum.com/fish/pseudoxiphophorus-litoperas/"
   }
  ]
 }
