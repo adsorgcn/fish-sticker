@@ -196323,7 +196323,20 @@
     "gbifKey": 2349719
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Tomeurus_gracilis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/273985991",
+     "author": "(c) BOILEDIEU, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Guppy"
    }
   },
   {
@@ -200166,7 +200179,20 @@
     "gbifKey": 2350509
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xenodexia_ctenolepis.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/355047220",
+     "author": "(c) David Rodríguez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Grijalva Studfish"
    }
   },
   {
@@ -205946,7 +205972,20 @@
     "gbifKey": 7193281
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_obliquus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/302165619",
+     "author": "(c) bqb_biosfera, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Usumacinta toothcarp"
    }
   },
   {
@@ -212383,7 +212422,17 @@
     "gbifKey": 11084349
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Rhexipanchax_schiotzi.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/420330587",
+     "author": "(c) janarve, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
    }
   },
   {

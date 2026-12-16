@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 155,
+ "count": 159,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1243,6 +1243,38 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_litoperas.webp",
    "page": "https://fishalbum.com/fish/pseudoxiphophorus-litoperas/"
+  },
+  {
+   "id": "Pseudoxiphophorus_obliquus",
+   "scientificName": "Pseudoxiphophorus obliquus",
+   "en": "Usumacinta toothcarp",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Pseudoxiphophorus_obliquus.webp",
+   "page": "https://fishalbum.com/fish/pseudoxiphophorus-obliquus/"
+  },
+  {
+   "id": "Rhexipanchax_schiotzi",
+   "scientificName": "Rhexipanchax schiotzi",
+   "en": null,
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Rhexipanchax_schiotzi.webp",
+   "page": "https://fishalbum.com/fish/rhexipanchax-schiotzi/"
+  },
+  {
+   "id": "Tomeurus_gracilis",
+   "scientificName": "Tomeurus gracilis",
+   "en": "Guppy",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Tomeurus_gracilis.webp",
+   "page": "https://fishalbum.com/fish/tomeurus-gracilis/"
+  },
+  {
+   "id": "Xenodexia_ctenolepis",
+   "scientificName": "Xenodexia ctenolepis",
+   "en": "Grijalva Studfish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xenodexia_ctenolepis.webp",
+   "page": "https://fishalbum.com/fish/xenodexia-ctenolepis/"
   }
  ]
 }
