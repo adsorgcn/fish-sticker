@@ -197837,7 +197837,20 @@
     "gbifKey": 2350159
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_gordoni.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/77148387",
+     "author": "(c) ornelas_4, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cuatro Cienegas platyfish"
    }
   },
   {
@@ -197901,8 +197914,22 @@
     "gbifKey": 2350164
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_maculatus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/328030547",
+     "author": "(c) Oskar King, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Gold Twinbar Platy"
+   },
+   "zh": "紅劍"
   },
   {
    "id": "Xiphophorus_montezumae",
@@ -197933,7 +197960,20 @@
     "gbifKey": 2350179
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_malinche.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/165642601",
+     "author": "(c) alerosa, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Highland Swordtail"
    }
   },
   {
@@ -198013,7 +198053,20 @@
     "gbifKey": 2350186
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_mayae.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/373166368",
+     "author": "(c) David Rodríguez, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Mayan Swordtail"
    }
   },
   {
@@ -209371,8 +209424,22 @@
     "gbifKey": 8246728
    },
    "sticker": {
-    "status": "pending"
-   }
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_hellerii.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/7086955",
+     "author": "(c) pmk00001, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Green swordtail"
+   },
+   "zh": "劍尾魚"
   },
   {
    "id": "Anablepsoides_roraima",

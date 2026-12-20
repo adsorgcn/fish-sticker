@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 159,
+ "count": 164,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1275,6 +1275,46 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xenodexia_ctenolepis.webp",
    "page": "https://fishalbum.com/fish/xenodexia-ctenolepis/"
+  },
+  {
+   "id": "Xiphophorus_gordoni",
+   "scientificName": "Xiphophorus gordoni",
+   "en": "Cuatro Cienegas platyfish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_gordoni.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-gordoni/"
+  },
+  {
+   "id": "Xiphophorus_hellerii",
+   "scientificName": "Xiphophorus hellerii",
+   "en": "Green swordtail",
+   "zh": "劍尾魚",
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_hellerii.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-hellerii/"
+  },
+  {
+   "id": "Xiphophorus_maculatus",
+   "scientificName": "Xiphophorus maculatus",
+   "en": "Gold Twinbar Platy",
+   "zh": "紅劍",
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_maculatus.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-maculatus/"
+  },
+  {
+   "id": "Xiphophorus_malinche",
+   "scientificName": "Xiphophorus malinche",
+   "en": "Highland Swordtail",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_malinche.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-malinche/"
+  },
+  {
+   "id": "Xiphophorus_mayae",
+   "scientificName": "Xiphophorus mayae",
+   "en": "Mayan Swordtail",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_mayae.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-mayae/"
   }
  ]
 }
