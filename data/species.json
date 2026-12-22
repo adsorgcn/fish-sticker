@@ -25908,7 +25908,20 @@
     "gbifKey": 2411638
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Atheriniformes/Melanotaeniidae/Cairnsichthys_rhombosomoides.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/329501074",
+     "author": "(c) Tse Chung Yi, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Cairns Rainbowfish"
    }
   },
   {
@@ -26820,7 +26833,20 @@
     "gbifKey": 2411731
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Atheriniformes/Melanotaeniidae/Chilatherina_bleheri.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/140890531",
+     "author": "(c) thepigeongirl, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Bleher's Rainbowfish"
    }
   },
   {
@@ -198146,7 +198172,20 @@
     "gbifKey": 2350195
    },
    "sticker": {
-    "status": "pending"
+    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_pygmaeus.webp",
+    "kind": "ai-illustration",
+    "reviewScore": 88,
+    "meetsQualityBar": true,
+    "license": "CC-BY-4.0",
+    "reference": {
+     "type": "photo",
+     "page": "https://www.inaturalist.org/observations/19268569",
+     "author": "(c) Josep Vilet, some rights reserved (CC BY-NC)",
+     "license": "cc-by-nc"
+    }
+   },
+   "names": {
+    "en": "Pygmy Platyfish"
    }
   },
   {

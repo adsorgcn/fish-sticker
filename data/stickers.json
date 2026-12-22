@@ -2,7 +2,7 @@
  "version": "0.3.0",
  "cdn": "https://cdn.jsdelivr.net/gh/adsorgcn/fish-sticker@main/",
  "credit": "Fish stickers: fish-sticker by iLang Inc., CC BY 4.0",
- "count": 164,
+ "count": 167,
  "stickers": [
   {
    "id": "Betta_splendens",
@@ -1315,6 +1315,30 @@
    "zh": null,
    "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_mayae.webp",
    "page": "https://fishalbum.com/fish/xiphophorus-mayae/"
+  },
+  {
+   "id": "Xiphophorus_pygmaeus",
+   "scientificName": "Xiphophorus pygmaeus",
+   "en": "Pygmy Platyfish",
+   "zh": null,
+   "file": "stickers/Cyprinodontiformes/Poeciliidae/Xiphophorus_pygmaeus.webp",
+   "page": "https://fishalbum.com/fish/xiphophorus-pygmaeus/"
+  },
+  {
+   "id": "Cairnsichthys_rhombosomoides",
+   "scientificName": "Cairnsichthys rhombosomoides",
+   "en": "Cairns Rainbowfish",
+   "zh": null,
+   "file": "stickers/Atheriniformes/Melanotaeniidae/Cairnsichthys_rhombosomoides.webp",
+   "page": "https://fishalbum.com/fish/cairnsichthys-rhombosomoides/"
+  },
+  {
+   "id": "Chilatherina_bleheri",
+   "scientificName": "Chilatherina bleheri",
+   "en": "Bleher's Rainbowfish",
+   "zh": null,
+   "file": "stickers/Atheriniformes/Melanotaeniidae/Chilatherina_bleheri.webp",
+   "page": "https://fishalbum.com/fish/chilatherina-bleheri/"
   }
  ]
 }
